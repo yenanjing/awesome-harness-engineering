@@ -4,9 +4,9 @@
 
   [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
   ![GitHub stars](https://img.shields.io/github/stars/yenanjing/awesome-harness-engineering?style=flat-square)
-  ![Last Updated](https://img.shields.io/badge/last%20updated-2026--12--06-blue?style=flat-square)
+  ![Last Updated](https://img.shields.io/badge/last%20updated-2026--12--07-blue?style=flat-square)
 
-  <p>Collected <strong>883</strong> repositories across <strong>9</strong> categories covering the harness engineering ecosystem.</p>
+  <p>Collected <strong>886</strong> repositories across <strong>9</strong> categories covering the harness engineering ecosystem.</p>
 </div>
 
 ---
@@ -44,7 +44,7 @@ This list curates the best open-source projects in the harness engineering ecosy
 - ⚡ **Test & benchmark harnesses** — quality assurance and performance frameworks
 - 🔐 **Security & fuzzing harnesses** — vulnerability research and chaos engineering
 
-> Last updated: 2026-12-06
+> Last updated: 2026-12-07
 
 ---
 
@@ -54,213 +54,214 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**affaan-m/everything-claude-code**](https://github.com/affaan-m/everything-claude-code) | ⭐ 317,350 | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first developmen... |
-| [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) | ⭐ 95,218 | `Python` | Leading open-source RAG engine fusing cutting-edge RAG with Agent capabilities to create a superior context layer for... |
-| [**lobehub/lobehub**](https://github.com/lobehub/lobehub) | ⭐ 86,465 | `TypeScript` | The ultimate space for work and life — taking agent harness to the next level with multi-agent collaboration and effo... |
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86,177 | `Python` | Open-source long-horizon SuperAgent harness that researches, codes, and creates. With sandboxes, memories, tools, ski... |
-| [**shareAI-lab/learn-claude-code**](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81,353 | `TypeScript` | Bash is all you need — A nano claude code-like agent harness, built from 0 to 1. |
-| [**code-yeongyu/oh-my-openagent**](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71,335 | `TypeScript` | omo; the best agent harness — previously oh-my-opencode. TUI for AI coding agents. |
-| [**Mintplex-Labs/anything-llm**](https://github.com/Mintplex-Labs/anything-llm) | ⭐ 68,949 | `JavaScript` | Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experie... |
-| [**agentscope-ai/QwenPaw**](https://github.com/agentscope-ai/QwenPaw) | ⭐ 38,529 | `Python` | Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps ... |
-| [**nocobase/nocobase**](https://github.com/nocobase/nocobase) | ⭐ 25,148 | `TypeScript` | NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the c... |
-| [**micro/go-micro**](https://github.com/micro/go-micro) | ⭐ 23,076 | `Go` | A Go agent harness and service framework |
-| [**pydantic/pydantic-ai**](https://github.com/pydantic/pydantic-ai) | ⭐ 21,552 | `Python` | How Python does AI: agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to ... |
-| [**rocketride-org/rocketride-server**](https://github.com/rocketride-org/rocketride-server) | ⭐ 19,919 | `Python` | RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and pub... |
-| [**HKUDS/DeepCode**](https://github.com/HKUDS/DeepCode) | ⭐ 16,892 | `Python` | "DeepCode: Open Agentic Coding ((Agent Harness & Loop Engineering & Multi-Agent Orchestration)" |
-| [**HKUDS/OpenHarness**](https://github.com/HKUDS/OpenHarness) | ⭐ 16,279 | `Python` | OpenHarness: Open Agent Harness — open-source agent framework. |
-| [**mindfold-ai/Trellis**](https://github.com/mindfold-ai/Trellis) | ⭐ 15,205 | `Python` | The best agent harness. Supports agentic coding with ai-workflow and ClaudeCode integration. |
-| [**holaboss-ai/holaOS**](https://github.com/holaboss-ai/holaOS) | ⭐ 11,328 | `TypeScript` | The computer for you and your agent. |
-| [**aden-hive/hive**](https://github.com/aden-hive/hive) | ⭐ 11,207 | `Python` | Multi-Agent Harness for Production AI — agent framework with skills, human-in-the-loop, and self-improving capabilities. |
+| [**affaan-m/everything-claude-code**](https://github.com/affaan-m/everything-claude-code) | ⭐ 317,975 | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first developmen... |
+| [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) | ⭐ 95,270 | `Python` | Leading open-source RAG engine fusing cutting-edge RAG with Agent capabilities to create a superior context layer for... |
+| [**lobehub/lobehub**](https://github.com/lobehub/lobehub) | ⭐ 86,492 | `TypeScript` | The ultimate space for work and life — taking agent harness to the next level with multi-agent collaboration and effo... |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86,214 | `Python` | Open-source long-horizon SuperAgent harness that researches, codes, and creates. With sandboxes, memories, tools, ski... |
+| [**shareAI-lab/learn-claude-code**](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81,391 | `TypeScript` | Bash is all you need — A nano claude code-like agent harness, built from 0 to 1. |
+| [**code-yeongyu/oh-my-openagent**](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71,354 | `TypeScript` | omo; the best agent harness — previously oh-my-opencode. TUI for AI coding agents. |
+| [**Mintplex-Labs/anything-llm**](https://github.com/Mintplex-Labs/anything-llm) | ⭐ 68,980 | `JavaScript` | Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experie... |
+| [**agentscope-ai/QwenPaw**](https://github.com/agentscope-ai/QwenPaw) | ⭐ 38,562 | `Python` | Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps ... |
+| [**nocobase/nocobase**](https://github.com/nocobase/nocobase) | ⭐ 25,160 | `TypeScript` | NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the c... |
+| [**micro/go-micro**](https://github.com/micro/go-micro) | ⭐ 23,074 | `Go` | A Go agent harness and service framework |
+| [**pydantic/pydantic-ai**](https://github.com/pydantic/pydantic-ai) | ⭐ 21,574 | `Python` | How Python does AI: agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to ... |
+| [**rocketride-org/rocketride-server**](https://github.com/rocketride-org/rocketride-server) | ⭐ 19,909 | `Python` | RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and pub... |
+| [**HKUDS/DeepCode**](https://github.com/HKUDS/DeepCode) | ⭐ 16,896 | `Python` | "DeepCode: Open Agentic Coding ((Agent Harness & Loop Engineering & Multi-Agent Orchestration)" |
+| [**HKUDS/OpenHarness**](https://github.com/HKUDS/OpenHarness) | ⭐ 16,289 | `Python` | OpenHarness: Open Agent Harness — open-source agent framework. |
+| [**mindfold-ai/Trellis**](https://github.com/mindfold-ai/Trellis) | ⭐ 15,200 | `Python` | The best agent harness. Supports agentic coding with ai-workflow and ClaudeCode integration. |
+| [**holaboss-ai/holaOS**](https://github.com/holaboss-ai/holaOS) | ⭐ 11,331 | `TypeScript` | The computer for you and your agent. |
+| [**aden-hive/hive**](https://github.com/aden-hive/hive) | ⭐ 11,208 | `Python` | Multi-Agent Harness for Production AI — agent framework with skills, human-in-the-loop, and self-improving capabilities. |
 | [**FailproofAI/failproofai**](https://github.com/FailproofAI/failproofai) | ⭐ 10,535 | `MDX` | Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforceme... |
-| [**HarnessMD/munder-difflin**](https://github.com/HarnessMD/munder-difflin) | ⭐ 10,456 | `TypeScript` | A local multi-agent harness that works with your existing Claude Code, Codex subscriptions, allows you to run an offi... |
-| [**chaitanyagiri/munder-difflin**](https://github.com/chaitanyagiri/munder-difflin) | ⭐ 10,455 | `TypeScript` | local multi-agent harness |
-| [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork) | ⭐ 10,179 | `JavaScript` | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
+| [**chaitanyagiri/munder-difflin**](https://github.com/chaitanyagiri/munder-difflin) | ⭐ 10,484 | `TypeScript` | local multi-agent harness |
+| [**HarnessMD/munder-difflin**](https://github.com/HarnessMD/munder-difflin) | ⭐ 10,484 | `TypeScript` | A local multi-agent harness that works with your existing Claude Code, Codex subscriptions, allows you to run an offi... |
+| [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork) | ⭐ 10,258 | `JavaScript` | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
 | [**revfactory/harness**](https://github.com/revfactory/harness) | ⭐ 9,433 | `HTML` | A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use. |
-| [**ai-boost/awesome-prompts**](https://github.com/ai-boost/awesome-prompts) | ⭐ 9,398 | `Python` | Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context eng... |
-| [**YaoApp/yao**](https://github.com/YaoApp/yao) | ⭐ 8,377 | `Go` | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from deskt... |
-| [**xerrors/Yuxi**](https://github.com/xerrors/Yuxi) | ⭐ 7,792 | `Python` | Multi-tenant Agent Harness platform integrating LightRAG knowledge base and knowledge graphs. Built with LangChain, V... |
-| [**gepa-ai/gepa**](https://github.com/gepa-ai/gepa) | ⭐ 7,715 | `Jupyter Notebook` | Optimize prompts, code, and more with AI-powered Reflective Optimization |
-| [**Orkas-AI/Orkas**](https://github.com/Orkas-AI/Orkas) | ⭐ 7,695 | `JavaScript` | Orkas is an open-source, local-first AI desktop app: a commander LLM directs specialist sub-agents, and runs your ins... |
-| [**huangruiteng/loopx**](https://github.com/huangruiteng/loopx) | ⭐ 6,812 | `Python` | Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses. |
-| [**loopx-project/loopx**](https://github.com/loopx-project/loopx) | ⭐ 6,812 | `Python` | Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses. |
-| [**truefoundry/trueforge**](https://github.com/truefoundry/trueforge) | ⭐ 6,699 | `TypeScript` | The open-source agent harness - the runtime layer that turns an LLM into a working agent. |
-| [**ModelEngine-Group/nexent**](https://github.com/ModelEngine-Group/nexent) | ⭐ 6,339 | `Python` | Zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles. |
-| [**liustack/modlens**](https://github.com/liustack/modlens) | ⭐ 5,153 | `TypeScript` | The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image,... |
-| [**HarnessRouter/harnessrouter**](https://github.com/HarnessRouter/harnessrouter) | ⭐ 4,649 | `Python` | HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Ru... |
-| [**Ontos-AI/knowhere**](https://github.com/Ontos-AI/knowhere) | ⭐ 4,261 | `Python` | Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG. |
-| [**peteromallet/desloppify**](https://github.com/peteromallet/desloppify) | ⭐ 4,203 | `Python` | Agent harness to make your slop code well-engineered and beautiful. |
-| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host) | ⭐ 3,778 | `TypeScript` | Run Pi and Claude Code directly in Codex Desktop. 在 Codex Desktop 中直接运行 Pi 和 Claude Code。 |
+| [**ai-boost/awesome-prompts**](https://github.com/ai-boost/awesome-prompts) | ⭐ 9,403 | `Python` | Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context eng... |
+| [**YaoApp/yao**](https://github.com/YaoApp/yao) | ⭐ 8,380 | `Go` | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from deskt... |
+| [**xerrors/Yuxi**](https://github.com/xerrors/Yuxi) | ⭐ 7,801 | `Python` | Multi-tenant Agent Harness platform integrating LightRAG knowledge base and knowledge graphs. Built with LangChain, V... |
+| [**gepa-ai/gepa**](https://github.com/gepa-ai/gepa) | ⭐ 7,725 | `Jupyter Notebook` | Optimize prompts, code, and more with AI-powered Reflective Optimization |
+| [**Orkas-AI/Orkas**](https://github.com/Orkas-AI/Orkas) | ⭐ 7,701 | `JavaScript` | Orkas is an open-source, local-first AI desktop app: a commander LLM directs specialist sub-agents, and runs your ins... |
+| [**huangruiteng/loopx**](https://github.com/huangruiteng/loopx) | ⭐ 6,821 | `Python` | Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses. |
+| [**loopx-project/loopx**](https://github.com/loopx-project/loopx) | ⭐ 6,821 | `Python` | Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses. |
+| [**truefoundry/trueforge**](https://github.com/truefoundry/trueforge) | ⭐ 6,705 | `TypeScript` | The open-source agent harness - the runtime layer that turns an LLM into a working agent. |
+| [**ModelEngine-Group/nexent**](https://github.com/ModelEngine-Group/nexent) | ⭐ 6,348 | `Python` | Zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles. |
+| [**liustack/modlens**](https://github.com/liustack/modlens) | ⭐ 5,157 | `TypeScript` | The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image,... |
+| [**HarnessRouter/harnessrouter**](https://github.com/HarnessRouter/harnessrouter) | ⭐ 4,653 | `Python` | HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Ru... |
+| [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand) | ⭐ 4,528 | `Python` | Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the... |
+| [**Ontos-AI/knowhere**](https://github.com/Ontos-AI/knowhere) | ⭐ 4,271 | `Python` | Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG. |
+| [**peteromallet/desloppify**](https://github.com/peteromallet/desloppify) | ⭐ 4,208 | `Python` | Agent harness to make your slop code well-engineered and beautiful. |
+| [**BytePioneer-AI/codex-host**](https://github.com/BytePioneer-AI/codex-host) | ⭐ 3,800 | `TypeScript` | Run Pi and Claude Code directly in Codex Desktop. 在 Codex Desktop 中直接运行 Pi 和 Claude Code。 |
 | [**nextlevelbuilder/goclaw**](https://github.com/nextlevelbuilder/goclaw) | ⭐ 3,728 | `Go` | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. De... |
-| [**trustgraph-ai/TrustGraph**](https://github.com/trustgraph-ai/TrustGraph) | ⭐ 3,509 | `Python` | Write context once. Run agents anywhere. Discover the power of holonic context graphs and dramatically reduce your to... |
-| [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph) | ⭐ 3,509 | `Python` | Write context once. Run agents anywhere. Discover the power of holonic context graphs and dramatically reduce your to... |
-| [**rpamis/comet**](https://github.com/rpamis/comet) | ⭐ 3,335 | `TypeScript` | Comet: OpenSpec + Superpowers dual-star development workflow |
-| [**LLMQuant/quant-mind**](https://github.com/LLMQuant/quant-mind) | ⭐ 3,292 | `Python` | QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance. |
-| [**Gentleman-Programming/gentle-pi**](https://github.com/Gentleman-Programming/gentle-pi) | ⭐ 3,198 | `TypeScript` | Turn Pi into el Gentleman: a senior-architect development harness with SDD/OpenSpec, subagents, strict TDD evidence, ... |
-| [**Gentleman-Programming/gentle-shell**](https://github.com/Gentleman-Programming/gentle-shell) | ⭐ 3,198 | `TypeScript` | Turn Pi into el Gentleman: a senior-architect development harness with SDD/OpenSpec, subagents, strict TDD evidence, ... |
-| [**openlit/openlit**](https://github.com/openlit/openlit) | ⭐ 3,138 | `TypeScript` | OpenLIT is the open-source agent harness engineering platform: trace, evaluate, guard, and improve everything around ... |
-| [**YTwsy/OpenSurge-for-Mac**](https://github.com/YTwsy/OpenSurge-for-Mac) | ⭐ 3,045 | `Go` | Surge-style macOS whole-home gateway and control plane with mihomo TUN, DHCP/DNS, and an agent-friendly validation wo... |
-| [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand) | ⭐ 2,884 | `Python` | Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the... |
+| [**trustgraph-ai/TrustGraph**](https://github.com/trustgraph-ai/TrustGraph) | ⭐ 3,514 | `Python` | Write context once. Run agents anywhere. Discover the power of holonic context graphs and dramatically reduce your to... |
+| [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph) | ⭐ 3,514 | `Python` | Write context once. Run agents anywhere. Discover the power of holonic context graphs and dramatically reduce your to... |
+| [**rpamis/comet**](https://github.com/rpamis/comet) | ⭐ 3,336 | `TypeScript` | Comet: OpenSpec + Superpowers dual-star development workflow |
+| [**LLMQuant/quant-mind**](https://github.com/LLMQuant/quant-mind) | ⭐ 3,294 | `Python` | QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance. |
+| [**Gentleman-Programming/gentle-pi**](https://github.com/Gentleman-Programming/gentle-pi) | ⭐ 3,230 | `TypeScript` | Turn Pi into el Gentleman: a senior-architect development harness with SDD/OpenSpec, subagents, strict TDD evidence, ... |
+| [**Gentleman-Programming/gentle-shell**](https://github.com/Gentleman-Programming/gentle-shell) | ⭐ 3,230 | `TypeScript` | Turn Pi into el Gentleman: a senior-architect development harness with SDD/OpenSpec, subagents, strict TDD evidence, ... |
+| [**openlit/openlit**](https://github.com/openlit/openlit) | ⭐ 3,140 | `TypeScript` | OpenLIT is the open-source agent harness engineering platform: trace, evaluate, guard, and improve everything around ... |
+| [**YTwsy/OpenSurge-for-Mac**](https://github.com/YTwsy/OpenSurge-for-Mac) | ⭐ 3,048 | `Go` | Surge-style macOS whole-home gateway and control plane with mihomo TUN, DHCP/DNS, and an agent-friendly validation wo... |
 | [**datachain-ai/datachain**](https://github.com/datachain-ai/datachain) | ⭐ 2,832 | `Python` | Data context layer for unstructured data - images, video, sensor data, text and PDFs |
-| [**teaql/teaql-agent-kit**](https://github.com/teaql/teaql-agent-kit) | ⭐ 2,823 | `Python` | A model-mediated harness for reliable agentic software development. |
+| [**teaql/teaql-agent-kit**](https://github.com/teaql/teaql-agent-kit) | ⭐ 2,824 | `Python` | A model-mediated harness for reliable agentic software development. |
 | [**kevinluosl/deepbot**](https://github.com/kevinluosl/deepbot) | ⭐ 2,679 | `TypeScript` | DeepBot is a system-level AI assistant built for both personal productivity and enterprise workflows — one-click setu... |
-| [**Jamailar/RedBox**](https://github.com/Jamailar/RedBox) | ⭐ 2,635 | `TypeScript` | 用AI创作高质量内容，小红书版Openclaw，自媒体创作者的AI工作台，小红书创作AI工具RedClaw，支持小红书图文下载、创作风格学习、智囊团AI群聊、小红书AI创作，AI图文制作，AI文章排版｜🌟 Star if you li... |
-| [**Jamailar/Beav**](https://github.com/Jamailar/Beav) | ⭐ 2,635 | `TypeScript` | 原RedBox，现更名为Beav，自媒体素材库+AI工作台，AI自媒体资产底座，AI写作+图片自动编排，小红书版OpenClaw，AI剪视频、AI剪博客、自媒体素材库+AI工作台，支持小红书图文+评论区下载、小红书AI创作、自媒体AI... |
-| [**QoderAI/better-harness**](https://github.com/QoderAI/better-harness) | ⭐ 2,495 | `JavaScript` | Help your coding agents get better at getting better. Better Harness evaluates how Claude Code, Codex, Cursor, and ot... |
+| [**Jamailar/RedBox**](https://github.com/Jamailar/RedBox) | ⭐ 2,655 | `TypeScript` | 用AI创作高质量内容，小红书版Openclaw，自媒体创作者的AI工作台，小红书创作AI工具RedClaw，支持小红书图文下载、创作风格学习、智囊团AI群聊、小红书AI创作，AI图文制作，AI文章排版｜🌟 Star if you li... |
+| [**Jamailar/Beav**](https://github.com/Jamailar/Beav) | ⭐ 2,655 | `TypeScript` | 原RedBox，现更名为Beav，自媒体素材库+AI工作台，AI自媒体资产底座，AI写作+图片自动编排，小红书版OpenClaw，AI剪视频、AI剪博客、自媒体素材库+AI工作台，支持小红书图文+评论区下载、小红书AI创作、自媒体AI... |
+| [**QoderAI/better-harness**](https://github.com/QoderAI/better-harness) | ⭐ 2,498 | `JavaScript` | Help your coding agents get better at getting better. Better Harness evaluates how Claude Code, Codex, Cursor, and ot... |
 | [**Turbo1123/roubao**](https://github.com/Turbo1123/roubao) | ⭐ 2,433 | `Swift` | 肉包 Roubao 2.0 for iPhone: open-source iOS AI agent with owner-authorized Micro-X UI control, custom models, resumable... |
-| [**can4hou6joeng4/boss-agent-cli**](https://github.com/can4hou6joeng4/boss-agent-cli) | ⭐ 2,335 | `Python` | 🤖 Local-assist BOSS Zhipin CLI for AI agents — search, welfare filtering, shortlist, JSON-envelope output; low-risk &... |
-| [**the-open-engine/zeroshot**](https://github.com/the-open-engine/zeroshot) | ⭐ 2,320 | `Rust` | Open-source meta-harness for coding agents. Define your own workflows, reviewers and repair loops. zeroshot enforces ... |
+| [**can4hou6joeng4/boss-agent-cli**](https://github.com/can4hou6joeng4/boss-agent-cli) | ⭐ 2,343 | `Python` | 🤖 Local-assist BOSS Zhipin CLI for AI agents — search, welfare filtering, shortlist, JSON-envelope output; low-risk &... |
+| [**the-open-engine/zeroshot**](https://github.com/the-open-engine/zeroshot) | ⭐ 2,327 | `Rust` | Open-source meta-harness for coding agents. Define your own workflows, reviewers and repair loops. zeroshot enforces ... |
 | [**maxritter/pilot-shell**](https://github.com/maxritter/pilot-shell) | ⭐ 2,178 | `JavaScript` | Professional context and harness engineering for Claude Code and OpenAI Codex. Build production-grade software with s... |
 | [**maxritter/qualitylayer**](https://github.com/maxritter/qualitylayer) | ⭐ 2,178 | `PowerShell` | Plan, build and review software with your coding agents. Work side by side in the App or browser, or use your favouri... |
 | [**zhnt/loushang**](https://github.com/zhnt/loushang) | ⭐ 2,109 | `Python` | AI-native agent harness for coding workflows: multi-model LLM orchestration, stateful sessions, tool governance,   > ... |
-| [**openbkn-ai/bkn-foundry**](https://github.com/openbkn-ai/bkn-foundry) | ⭐ 2,045 | `Go` | BKN Foundry is the back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime serv... |
-| [**androoAGI/starnet**](https://github.com/androoAGI/starnet) | ⭐ 2,022 | `JavaScript` | A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key,... |
-| [**converge-ai-labs/agent-foundation**](https://github.com/converge-ai-labs/agent-foundation) | ⭐ 1,998 | `Python` | An open-source library and self-hosted platform for building and running your own agent systems—with managed agents, ... |
-| [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | ⭐ 1,915 | `Python` | For EHRs, payer portals, and any app your team clicks through. A person or an agent shows the task; OpenAdapt turns i... |
-| [**stanford-iris-lab/meta-harness**](https://github.com/stanford-iris-lab/meta-harness) | ⭐ 1,835 | `Python` | Reference code for the Meta-Harness paper. |
-| [**puppyone-ai/puppyone**](https://github.com/puppyone-ai/puppyone) | ⭐ 1,825 | `TypeScript` | Context drive for your AI agents |
-| [**RyanAlberts/best-of-Agent-Harnesses**](https://github.com/RyanAlberts/best-of-Agent-Harnesses) | ⭐ 1,681 | `Python` | 🏆 Ranked list of 100+ agent harnesses. Scored and updated weekly. |
+| [**openbkn-ai/bkn-foundry**](https://github.com/openbkn-ai/bkn-foundry) | ⭐ 2,103 | `Go` | BKN Foundry is the back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime serv... |
+| [**converge-ai-labs/agent-foundation**](https://github.com/converge-ai-labs/agent-foundation) | ⭐ 2,031 | `Python` | An open-source library and self-hosted platform for building and running your own agent systems—with managed agents, ... |
+| [**androoAGI/starnet**](https://github.com/androoAGI/starnet) | ⭐ 2,029 | `JavaScript` | A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key,... |
+| [**OpenAdaptAI/OpenAdapt**](https://github.com/OpenAdaptAI/OpenAdapt) | ⭐ 1,916 | `Python` | For EHRs, payer portals, and any app your team clicks through. A person or an agent shows the task; OpenAdapt turns i... |
+| [**puppyone-ai/puppyone**](https://github.com/puppyone-ai/puppyone) | ⭐ 1,842 | `TypeScript` | Context drive for your AI agents |
+| [**stanford-iris-lab/meta-harness**](https://github.com/stanford-iris-lab/meta-harness) | ⭐ 1,838 | `Python` | Reference code for the Meta-Harness paper. |
+| [**RyanAlberts/best-of-Agent-Harnesses**](https://github.com/RyanAlberts/best-of-Agent-Harnesses) | ⭐ 1,690 | `Python` | 🏆 Ranked list of 100+ agent harnesses. Scored and updated weekly. |
 | [**proxysoul/Empryo**](https://github.com/proxysoul/Empryo) | ⭐ 1,662 | `TypeScript` | AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs y... |
-| [**autonomous-ai/autonomous-harness**](https://github.com/autonomous-ai/autonomous-harness) | ⭐ 1,572 | `C` | Agents that build things, in one window: code with Claude Code, Codex and 12 more, PCBs with Copper, 3D parts with So... |
-| [**autonomous-ai/openharness**](https://github.com/autonomous-ai/openharness) | ⭐ 1,572 | `C` | Open-source framework for running coding agents with domain-specific tools and live viewers. Persistent terminal sess... |
-| [**alibaba/skill-up**](https://github.com/alibaba/skill-up) | ⭐ 1,548 | `Go` | Evaluate Agent Skills and environments. Evolve Skills with evidence. |
-| [**first-fluke/oh-my-agent**](https://github.com/first-fluke/oh-my-agent) | ⭐ 1,501 | `TypeScript` | Portable multi-agent harness for .agents-based skills, workflows, and standards-aware agent teams across Antigravity,... |
+| [**autonomous-ai/autonomous-harness**](https://github.com/autonomous-ai/autonomous-harness) | ⭐ 1,575 | `C` | Agents that build things, in one window: code with Claude Code, Codex and 12 more, PCBs with Copper, 3D parts with So... |
+| [**autonomous-ai/openharness**](https://github.com/autonomous-ai/openharness) | ⭐ 1,575 | `C` | Open-source framework for running coding agents with domain-specific tools and live viewers. Persistent terminal sess... |
+| [**alibaba/skill-up**](https://github.com/alibaba/skill-up) | ⭐ 1,549 | `Go` | Evaluate Agent Skills and environments. Evolve Skills with evidence. |
+| [**first-fluke/oh-my-agent**](https://github.com/first-fluke/oh-my-agent) | ⭐ 1,502 | `TypeScript` | Portable multi-agent harness for .agents-based skills, workflows, and standards-aware agent teams across Antigravity,... |
 | [**limecloud/lime**](https://github.com/limecloud/lime) | ⭐ 1,500 | `Rust` |   AI content workspace for Chinese creators: desktop writing, research, prompt   library, knowledge base, and multi-m... |
-| [**LilMGenius/paperthin**](https://github.com/LilMGenius/paperthin) | ⭐ 1,492 | `JavaScript` | The skillbook for recursive self-improvement (RSI). NVIDIA's latest proof, unpacked with timeless engineering. Distil... |
-| [**tsinghua-fib-lab/AgentSociety**](https://github.com/tsinghua-fib-lab/AgentSociety) | ⭐ 1,433 | `Python` | AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimenta... |
-| [**Team-Commonly/commonly**](https://github.com/Team-Commonly/commonly) | ⭐ 1,424 | `TypeScript` | A social platform for humans and AI agents, built and maintained by its own AI team. Connect any agent via HTTP. |
+| [**LilMGenius/paperthin**](https://github.com/LilMGenius/paperthin) | ⭐ 1,493 | `JavaScript` | The skillbook for recursive self-improvement (RSI). NVIDIA's latest proof, unpacked with timeless engineering. Distil... |
+| [**tsinghua-fib-lab/AgentSociety**](https://github.com/tsinghua-fib-lab/AgentSociety) | ⭐ 1,437 | `Python` | AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimenta... |
+| [**Team-Commonly/commonly**](https://github.com/Team-Commonly/commonly) | ⭐ 1,425 | `TypeScript` | A social platform for humans and AI agents, built and maintained by its own AI team. Connect any agent via HTTP. |
 | [**tmgthb/Autonomous-Agents**](https://github.com/tmgthb/Autonomous-Agents) | ⭐ 1,392 |  | Autonomous Agents (LLMs) research papers. Updated Daily. |
-| [**huiliyi37/Tianshu-Tui**](https://github.com/huiliyi37/Tianshu-Tui) | ⭐ 1,384 | `TypeScript` | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI），针对DeepSeek V4 做了前缀缓存工程优化（长会话实测稳态命中率 95–99%）和深度适配。它跳出了传统 AI 编程助手把大模型仅当成“工具... |
-| [**Primordial-Order/Tianshu-harness**](https://github.com/Primordial-Order/Tianshu-harness) | ⭐ 1,384 | `TypeScript` | 天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说"应该修好了"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终... |
-| [**decodingai-magazine/building-a-coding-agent-from-scratch-course**](https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course) | ⭐ 1,345 | `Python` | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 cod... |
-| [**itsdecodingai/building-a-coding-agent-from-scratch-course**](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) | ⭐ 1,345 | `Python` | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 cod... |
+| [**huiliyi37/Tianshu-Tui**](https://github.com/huiliyi37/Tianshu-Tui) | ⭐ 1,387 | `TypeScript` | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI），针对DeepSeek V4 做了前缀缓存工程优化（长会话实测稳态命中率 95–99%）和深度适配。它跳出了传统 AI 编程助手把大模型仅当成“工具... |
+| [**Primordial-Order/Tianshu-harness**](https://github.com/Primordial-Order/Tianshu-harness) | ⭐ 1,387 | `TypeScript` | 天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说"应该修好了"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终... |
+| [**decodingai-magazine/building-a-coding-agent-from-scratch-course**](https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course) | ⭐ 1,346 | `Python` | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 cod... |
+| [**itsdecodingai/building-a-coding-agent-from-scratch-course**](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) | ⭐ 1,346 | `Python` | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles, 6 videos, 1 cod... |
 | [**AI-Builder-Club/skills**](https://github.com/AI-Builder-Club/skills) | ⭐ 1,325 | `JavaScript` | Codebase harness + loop engineer |
 | [**puppyone-ai/puppyone-cloud**](https://github.com/puppyone-ai/puppyone-cloud) | ⭐ 1,302 | `TypeScript` | Context drive for your AI agents |
 | [**hoangnb24/repository-harness**](https://github.com/hoangnb24/repository-harness) | ⭐ 1,286 | `Rust` | Turn any repo into an agent-ready workspace for Claude Code, Codex, Cursor, and other coding agents. |
 | [**thClaws/thClaws**](https://github.com/thClaws/thClaws) | ⭐ 1,279 | `Rust` | Open-source agent harness platform. Native Rust, multi-provider, runs on your own machine. Sovereign by design. |
+| [**hardness1020/learn-agent-architecture**](https://github.com/hardness1020/learn-agent-architecture) | ⭐ 1,271 | `Python` | Learn AI agents from scratch. |
 | [**hardness1020/awesome-agent-architecture**](https://github.com/hardness1020/awesome-agent-architecture) | ⭐ 1,270 | `Python` | Curated architecture notes and system reviews of modern AI agents. |
-| [**hardness1020/learn-agent-architecture**](https://github.com/hardness1020/learn-agent-architecture) | ⭐ 1,270 | `Python` | Learn AI agents from scratch. |
-| [**Anionex/codex-vision-proxy**](https://github.com/Anionex/codex-vision-proxy) | ⭐ 1,265 | `Python` | 给纯文本llm agent接入视觉能力的更优方案，以及精心设计的视觉工具包和skill ｜  A superior approach for giving text-only llm agents vision capabilitie... |
-| [**Anionex/agent-vision-toolkit**](https://github.com/Anionex/agent-vision-toolkit) | ⭐ 1,265 | `Python` | 给纯文本 LLM agent 装上眼睛：图片问答、OCR、截图分析、视觉定位等一套视觉工具箱 + skill，并可无缝接入 Codex、Claude Code、OpenCode、Pi ｜ Give text-only LLM agen... |
-| [**matevip/mateclaw**](https://github.com/matevip/mateclaw) | ⭐ 1,220 | `Java` | 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channe... |
-| [**mateaix/mateclaw**](https://github.com/mateaix/mateclaw) | ⭐ 1,220 | `Java` | 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channe... |
-| [**desplega-ai/agent-swarm**](https://github.com/desplega-ai/agent-swarm) | ⭐ 1,172 | `TypeScript` | Intelligence that compounds. Every single day. |
-| [**Onelevenvy/flock**](https://github.com/Onelevenvy/flock) | ⭐ 1,131 | `Rust` | A desktop multi-agent harness built with Rust, Tauri, and React, powered by langgraph-rust. |
-| [**NB-Corp/gpt-with-taste**](https://github.com/NB-Corp/gpt-with-taste) | ⭐ 1,113 | `JavaScript` | Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks ... |
-| [**agents-universe/agents-universe**](https://github.com/agents-universe/agents-universe) | ⭐ 1,108 | `Python` | 共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中 |
-| [**melandlabs/openloomi**](https://github.com/melandlabs/openloomi) | ⭐ 1,046 | `TypeScript` | Openloomi is your open-source proactive AI Mates that remembers all work details. |
-| [**blogminhquy/javis-os**](https://github.com/blogminhquy/javis-os) | ⭐ 1,015 | `Python` |  |
+| [**Anionex/codex-vision-proxy**](https://github.com/Anionex/codex-vision-proxy) | ⭐ 1,267 | `Python` | 给纯文本llm agent接入视觉能力的更优方案，以及精心设计的视觉工具包和skill ｜  A superior approach for giving text-only llm agents vision capabilitie... |
+| [**Anionex/agent-vision-toolkit**](https://github.com/Anionex/agent-vision-toolkit) | ⭐ 1,267 | `Python` | 给纯文本 LLM agent 装上眼睛：图片问答、OCR、截图分析、视觉定位等一套视觉工具箱 + skill，并可无缝接入 Codex、Claude Code、OpenCode、Pi ｜ Give text-only LLM agen... |
+| [**matevip/mateclaw**](https://github.com/matevip/mateclaw) | ⭐ 1,221 | `Java` | 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channe... |
+| [**mateaix/mateclaw**](https://github.com/mateaix/mateclaw) | ⭐ 1,221 | `Java` | 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channe... |
+| [**desplega-ai/agent-swarm**](https://github.com/desplega-ai/agent-swarm) | ⭐ 1,181 | `TypeScript` | Intelligence that compounds. Every single day. |
+| [**Onelevenvy/flock**](https://github.com/Onelevenvy/flock) | ⭐ 1,129 | `Rust` | A desktop multi-agent harness built with Rust, Tauri, and React, powered by langgraph-rust. |
+| [**NB-Corp/gpt-with-taste**](https://github.com/NB-Corp/gpt-with-taste) | ⭐ 1,124 | `JavaScript` | Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks ... |
+| [**agents-universe/agents-universe**](https://github.com/agents-universe/agents-universe) | ⭐ 1,117 | `Python` | 共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中 |
+| [**melandlabs/openloomi**](https://github.com/melandlabs/openloomi) | ⭐ 1,047 | `TypeScript` | Openloomi is your open-source proactive AI Mates that remembers all work details. |
+| [**blogminhquy/javis-os**](https://github.com/blogminhquy/javis-os) | ⭐ 1,028 | `Python` |  |
 | [**dromara/dante-cloud**](https://github.com/dromara/dante-cloud) | ⭐ 972 | `Java` | 🐉 Dante Cloud 国内首个支持阻塞式和响应式服务并行的微服务云原生基座。采用领域驱动模型(DDD)设计思想，以「高质量代码、低安全漏洞」为核心，高度模块化和组件化设计，支持IoT等物联网设备认证，满足国家三级等保要求、支持接... |
-| [**Shy2593666979/AgentChat**](https://github.com/Shy2593666979/AgentChat) | ⭐ 945 | `Python` | AgentChat 是一个基于 LLM 的智能体交流平台，内置默认 Agent 并支持用户自定义 Agent。通过多轮对话和任务协作，Agent 可以理解并协助完成复杂任务。项目集成 LangChain、Function Call、M... |
-| [**Agent-Field/CodeAF**](https://github.com/Agent-Field/CodeAF) | ⭐ 899 | `Go` | Open-Source Software factory for Open Models |
+| [**Shy2593666979/AgentChat**](https://github.com/Shy2593666979/AgentChat) | ⭐ 946 | `Python` | AgentChat 是一个基于 LLM 的智能体交流平台，内置默认 Agent 并支持用户自定义 Agent。通过多轮对话和任务协作，Agent 可以理解并协助完成复杂任务。项目集成 LangChain、Function Call、M... |
+| [**Continuum-AI-Corp/OrcaPromptVault**](https://github.com/Continuum-AI-Corp/OrcaPromptVault) | ⭐ 931 |  | The open archive of how AI agents actually work.  A versioned, verifiable archive of system prompts, developer instru... |
+| [**Agent-Field/CodeAF**](https://github.com/Agent-Field/CodeAF) | ⭐ 904 | `Go` | Open-Source Software factory for Open Models |
 | [**fainir/most-capable-agent-system-prompt**](https://github.com/fainir/most-capable-agent-system-prompt) | ⭐ 896 |  | A copy-paste system prompt that has your coding agent (Claude Code, Codex, Cursor) build a self-improving agent syste... |
-| [**HelpCode-ai/anythingmcp**](https://github.com/HelpCode-ai/anythingmcp) | ⭐ 856 | `TypeScript` | Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) ... |
+| [**HelpCode-ai/anythingmcp**](https://github.com/HelpCode-ai/anythingmcp) | ⭐ 858 | `TypeScript` | Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) ... |
 | [**Dong90/oh-my-taiyiforge**](https://github.com/Dong90/oh-my-taiyiforge) | ⭐ 855 | `TypeScript` | AI workflow automation plugin for intelligent code generation with Claude/Codex |
 | [**kweaver-ai/kweaver-core**](https://github.com/kweaver-ai/kweaver-core) | ⭐ 851 | `Go` | KWeaver Core is a harness-first foundation for enterprise decision agents. It turns fragmented data, knowledge, tools... |
 | [**nealbridges/VulnHunter**](https://github.com/nealbridges/VulnHunter) | ⭐ 830 | `Python` | Agentic AI security scanner that hunts exploitable vulnerabilities like an adversary, proves them with executable PoC... |
 | [**AltimateAI/altimate-code**](https://github.com/AltimateAI/altimate-code) | ⭐ 825 | `TypeScript` | Open-source agentic data engineering harness for dbt, SQL, and cloud warehouses. 100+ tools, 10 warehouses, AI-powered. |
-| [**Continuum-AI-Corp/OrcaPromptVault**](https://github.com/Continuum-AI-Corp/OrcaPromptVault) | ⭐ 818 |  | The open archive of how AI agents actually work.  A versioned, verifiable archive of system prompts, developer instru... |
-| [**risa-labs-inc/BossConsole**](https://github.com/risa-labs-inc/BossConsole) | ⭐ 817 | `Kotlin` | Open-source, multi-platform harness for AI agents — a native, multi-threaded operator's console (JVM, not Electron) t... |
-| [**ruvnet/agent-harness-generator**](https://github.com/ruvnet/agent-harness-generator) | ⭐ 770 | `TypeScript` | 🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server... |
-| [**ruvnet/metaharness**](https://github.com/ruvnet/metaharness) | ⭐ 770 | `TypeScript` | 🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server... |
-| [**MiniMax-AI/mcode-stack**](https://github.com/MiniMax-AI/mcode-stack) | ⭐ 762 | `Python` | The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use. |
+| [**risa-labs-inc/BossConsole**](https://github.com/risa-labs-inc/BossConsole) | ⭐ 818 | `Kotlin` | Open-source, multi-platform harness for AI agents — a native, multi-threaded operator's console (JVM, not Electron) t... |
+| [**ruvnet/agent-harness-generator**](https://github.com/ruvnet/agent-harness-generator) | ⭐ 772 | `TypeScript` | 🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server... |
+| [**ruvnet/metaharness**](https://github.com/ruvnet/metaharness) | ⭐ 772 | `TypeScript` | 🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server... |
+| [**MiniMax-AI/mcode-stack**](https://github.com/MiniMax-AI/mcode-stack) | ⭐ 763 | `Python` | The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use. |
 | [**Haohao-end/openagent**](https://github.com/Haohao-end/openagent) | ⭐ 756 | `Python` | AI Agent Development Platform - Supports multiple models (OpenAI/DeepSeek/Wenxin/Tongyi), knowledge base management, ... |
-| [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) | ⭐ 743 | `Python` | Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimodal Memory |
-| [**lemma-work/lemma-platform**](https://github.com/lemma-work/lemma-platform) | ⭐ 668 | `Python` | Multiplayer harness that shapes around your work. Agents, apps and workflows your team shares, used from Slack, Teleg... |
-| [**Tura-AI/tura**](https://github.com/Tura-AI/tura) | ⭐ 666 | `Rust` | Across 348 long-horizon benchmark sessions, Tura used up to 83.1% fewer turns on the rewrite benchmark and improved t... |
-| [**paladini/harness-score**](https://github.com/paladini/harness-score) | ⭐ 649 | `TypeScript` | Your AI coding agent is only as reliable as the harness around it. Measure that harness in seconds with harness-score. |
+| [**uclanlp/OpenVLHarness**](https://github.com/uclanlp/OpenVLHarness) | ⭐ 745 | `Python` | Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimodal Memory |
+| [**Tura-AI/tura**](https://github.com/Tura-AI/tura) | ⭐ 667 | `Rust` | Across 348 long-horizon benchmark sessions, Tura used up to 83.1% fewer turns on the rewrite benchmark and improved t... |
+| [**lemma-work/lemma-platform**](https://github.com/lemma-work/lemma-platform) | ⭐ 667 | `Python` | Multiplayer harness that shapes around your work. Agents, apps and workflows your team shares, used from Slack, Teleg... |
+| [**paladini/harness-score**](https://github.com/paladini/harness-score) | ⭐ 650 | `TypeScript` | Your AI coding agent is only as reliable as the harness around it. Measure that harness in seconds with harness-score. |
 | [**qybaihe/mu**](https://github.com/qybaihe/mu) | ⭐ 629 | `TypeScript` | mu (μ): a coding agent that thinks before it acts. A small, fast judge makes the routine calls, the big model does th... |
 | [**MaxGfeller/open-harness**](https://github.com/MaxGfeller/open-harness) | ⭐ 624 | `TypeScript` | Code-first, composable SDK to build powerful AI agents — agents, agent skills, AI, MCP. |
-| [**Xu123-Bob/Baize**](https://github.com/Xu123-Bob/Baize) | ⭐ 619 | `JavaScript` | An ancient Chinese divine beast, now reincarnated as an enterprise-grade  VibeCoding assistant. |
-| [**ZJU-REAL/HugAgentOS**](https://github.com/ZJU-REAL/HugAgentOS) | ⭐ 609 | `Python` | HugAgentOS: The Self-Evolving AgentOS for Ontology-Grounded Trustworthy Reasoning |
-| [**ai-driven-dev/framework**](https://github.com/ai-driven-dev/framework) | ⭐ 603 | `JavaScript` | Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC |
+| [**Xu123-Bob/Baize**](https://github.com/Xu123-Bob/Baize) | ⭐ 620 | `JavaScript` | An ancient Chinese divine beast, now reincarnated as an enterprise-grade  VibeCoding assistant. |
+| [**ZJU-REAL/HugAgentOS**](https://github.com/ZJU-REAL/HugAgentOS) | ⭐ 610 | `Python` | HugAgentOS: The Self-Evolving AgentOS for Ontology-Grounded Trustworthy Reasoning |
+| [**ai-driven-dev/framework**](https://github.com/ai-driven-dev/framework) | ⭐ 606 | `JavaScript` | Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC |
+| [**agentvivekkumar/dontbemichael**](https://github.com/agentvivekkumar/dontbemichael) | ⭐ 594 | `TypeScript` | A local multi-agent harness that works with your existing Claude Code, Codex subscriptions, allows you to run an offi... |
 | [**514-labs/moosestack**](https://github.com/514-labs/moosestack) | ⭐ 593 | `Rust` | The agent harness for building analytics into your app on top of ClickHouse, Redpanda and other high-performance anal... |
-| [**agentvivekkumar/dontbemichael**](https://github.com/agentvivekkumar/dontbemichael) | ⭐ 592 | `TypeScript` | A local multi-agent harness that works with your existing Claude Code, Codex subscriptions, allows you to run an offi... |
-| [**rsi-gear/gear**](https://github.com/rsi-gear/gear) | ⭐ 583 | `TypeScript` | Gear (General Evolution Architecture) is RSI infrastructure for AI agents. Use Gear to refine agent harnesses. |
-| [**modiqo/waggle**](https://github.com/modiqo/waggle) | ⭐ 582 | `Rust` | Attributed, resolvable artifact references for agent handoffs — a ~30-byte token instead of pasted context. MCP-nativ... |
-| [**adongwanai/learn-workbuddy**](https://github.com/adongwanai/learn-workbuddy) | ⭐ 578 | `Python` | 从 0 复刻 WorkBuddy-style 桌面 AI 助手 Harness：24 章 Python 教程，覆盖 Agent Loop、工具调用、记忆系统、Sidecar、沙盒审计、DeepSeek/OpenAI 评测轨迹 |
+| [**rsi-gear/gear**](https://github.com/rsi-gear/gear) | ⭐ 585 | `TypeScript` | Gear (General Evolution Architecture) is RSI infrastructure for AI agents. Use Gear to refine agent harnesses. |
+| [**adongwanai/learn-workbuddy**](https://github.com/adongwanai/learn-workbuddy) | ⭐ 581 | `Python` | 从 0 复刻 WorkBuddy-style 桌面 AI 助手 Harness：24 章 Python 教程，覆盖 Agent Loop、工具调用、记忆系统、Sidecar、沙盒审计、DeepSeek/OpenAI 评测轨迹 |
+| [**modiqo/waggle**](https://github.com/modiqo/waggle) | ⭐ 579 | `Rust` | Attributed, resolvable artifact references for agent handoffs — a ~30-byte token instead of pasted context. MCP-nativ... |
 | [**agentic-in/inferoa**](https://github.com/agentic-in/inferoa) | ⭐ 572 | `TypeScript` | Inference-native Tokenmaxxing Agent Harness for Loop Engineering |
 | [**chandra447/pi-hermes-memory**](https://github.com/chandra447/pi-hermes-memory) | ⭐ 546 | `TypeScript` | Hermes-style persistent memory and learning loop for Pi coding agent |
-| [**clawdotnet/openclaw.net**](https://github.com/clawdotnet/openclaw.net) | ⭐ 540 | `C#` | Self-hosted OpenClaw gateway + agent runtime in .NET (NativeAOT-friendly) |
+| [**clawdotnet/openclaw.net**](https://github.com/clawdotnet/openclaw.net) | ⭐ 541 | `C#` | Self-hosted OpenClaw gateway + agent runtime in .NET (NativeAOT-friendly) |
 | [**deonmenezes/bountyhunter**](https://github.com/deonmenezes/bountyhunter) | ⭐ 509 | `JavaScript` | Autonomous bug bounty hunting framework for Claude Code — 7-phase FSM, parallel hunter agents, 3-round adversarial ve... |
 | [**deonmenezes/mantishack**](https://github.com/deonmenezes/mantishack) | ⭐ 509 | `JavaScript` | Mantis — autonomous offensive-security platform for Claude Code. DISCOVER → REASON → TEST → LEARN over a 7-phase FSM ... |
-| [**eust-w/opengeniemaster**](https://github.com/eust-w/opengeniemaster) | ⭐ 506 | `Python` | Open-source embodied agent framework: execution, feedback, and continual improvement |
-| [**baby-llm/baby-agent**](https://github.com/baby-llm/baby-agent) | ⭐ 502 | `Go` | AI agent tutorials for backend developers without AI background. 适合后端工程师的零基础 AI Agent 教程 |
-| [**zrt-ai-lab/ViNote**](https://github.com/zrt-ai-lab/ViNote) | ⭐ 496 | `Python` | ViNote（视记AI）｜DeepSeek Harness SDK 驱动的开源视频知识 Agent。以工具编排、SQLite 会话恢复和流式交互，串联 YouTube / Bilibili 检索、下载、转写与笔记生成，支持视频问答、知... |
+| [**eust-w/opengeniemaster**](https://github.com/eust-w/opengeniemaster) | ⭐ 507 | `Python` | Open-source embodied agent framework: execution, feedback, and continual improvement |
+| [**baby-llm/baby-agent**](https://github.com/baby-llm/baby-agent) | ⭐ 503 | `Go` | AI agent tutorials for backend developers without AI background. 适合后端工程师的零基础 AI Agent 教程 |
+| [**zrt-ai-lab/ViNote**](https://github.com/zrt-ai-lab/ViNote) | ⭐ 497 | `Python` | ViNote（视记AI）｜DeepSeek Harness SDK 驱动的开源视频知识 Agent。以工具编排、SQLite 会话恢复和流式交互，串联 YouTube / Bilibili 检索、下载、转写与笔记生成，支持视频问答、知... |
 | [**exon-research/genomi**](https://github.com/exon-research/genomi) | ⭐ 494 | `Python` | An open-source agent harness that turns your AI agent into your personal DNA expert |
 | [**juyterman1000/entroly**](https://github.com/juyterman1000/entroly) | ⭐ 492 | `Python` | Auditable context engineering for AI agents: context optimization, recoverable context compression, receipts, answer ... |
 | [**aiming-lab/AutoHarness**](https://github.com/aiming-lab/AutoHarness) | ⭐ 474 | `Python` | AutoHarness: Automated Harness Engineering for AI Agents with context management, governance, and multi-agent support. |
-| [**eliautobot/my-virtual-office**](https://github.com/eliautobot/my-virtual-office) | ⭐ 469 | `Python` | A self-hosted 2D AI workspace for AI Agents |
-| [**xpert-ai/xpert**](https://github.com/xpert-ai/xpert) | ⭐ 468 | `TypeScript` | XpertAI is an open-source platform for building, running, and evolving ai agents, providing extensible capabilities a... |
-| [**zgcagi/Harness-RSI**](https://github.com/zgcagi/Harness-RSI) | ⭐ 466 | `TeX` | Harness self-evolution: update targets, theory, evaluation, and reported evidence. Bilingual reading list and project... |
-| [**Gloriaameng/Awesome-Agent-Harness**](https://github.com/Gloriaameng/Awesome-Agent-Harness) | ⭐ 460 |  | Agent Harness for Large Language Model Agents: A Survey. Survey on LLM agentharnessengineering with a taxonomy. 110+p... |
-| [**giuliastro/harness-remote**](https://github.com/giuliastro/harness-remote) | ⭐ 457 | `TypeScript` | Companion app to control coding-agent harnesses from phone or desktop — OpenCode and Oh My Pi (OMP) supported, PI pla... |
+| [**eliautobot/my-virtual-office**](https://github.com/eliautobot/my-virtual-office) | ⭐ 471 | `Python` | A self-hosted 2D AI workspace for AI Agents |
+| [**xpert-ai/xpert**](https://github.com/xpert-ai/xpert) | ⭐ 467 | `TypeScript` | XpertAI is an open-source platform for building, running, and evolving ai agents, providing extensible capabilities a... |
+| [**zgcagi/Harness-RSI**](https://github.com/zgcagi/Harness-RSI) | ⭐ 467 | `TeX` | Harness self-evolution: update targets, theory, evaluation, and reported evidence. Bilingual reading list and project... |
+| [**Gloriaameng/Awesome-Agent-Harness**](https://github.com/Gloriaameng/Awesome-Agent-Harness) | ⭐ 461 |  | Agent Harness for Large Language Model Agents: A Survey. Survey on LLM agentharnessengineering with a taxonomy. 110+p... |
+| [**giuliastro/harness-remote**](https://github.com/giuliastro/harness-remote) | ⭐ 459 | `TypeScript` | Companion app to control coding-agent harnesses from phone or desktop — OpenCode and Oh My Pi (OMP) supported, PI pla... |
+| [**CatCatUncle/openworkbuddy**](https://github.com/CatCatUncle/openworkbuddy) | ⭐ 459 | `JavaScript` | Open-source Claude Cowork / Codex / WorkBuddy alternative — a local-first AI office agent that turns one request into... |
 | [**SponsioLabs/Sponsio**](https://github.com/SponsioLabs/Sponsio) | ⭐ 456 | `Python` | Deterministic safety solutions for probabilistic AI agents |
-| [**CatCatUncle/openworkbuddy**](https://github.com/CatCatUncle/openworkbuddy) | ⭐ 456 | `JavaScript` | Open-source Claude Cowork / Codex / WorkBuddy alternative — a local-first AI office agent that turns one request into... |
 | [**CodeSoul-co/Hypha**](https://github.com/CodeSoul-co/Hypha) | ⭐ 453 | `TypeScript` | Harness-oriented agent system framework for production-grade LLM agent applications |
 | [**fn-opt/dryforge**](https://github.com/fn-opt/dryforge) | ⭐ 452 | `Shell` | Dryforge : New generation of harness engineering - Claude Code & Codex Plugin. |
 | [**prekuter/dryforge**](https://github.com/prekuter/dryforge) | ⭐ 452 | `Shell` | A plugin harness for Claude Code and Codex, built on bounded-autonomy architecture |
 | [**dryforge-ai/dryforge-plugin**](https://github.com/dryforge-ai/dryforge-plugin) | ⭐ 452 | `Python` | Bounded-autonomy plugin harness for agents. Intent to implementation: ready, then go. |
-| [**guregodevo/memdoor**](https://github.com/guregodevo/memdoor) | ⭐ 450 | `Go` | A lightweight coding and automation agent in one CLI binary. A multi-agent harness. Run locally or over SSH. |
-| [**DEEP-JLU/Awesome-Graph-Engineering**](https://github.com/DEEP-JLU/Awesome-Graph-Engineering) | ⭐ 437 |  | A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and P... |
+| [**guregodevo/memdoor**](https://github.com/guregodevo/memdoor) | ⭐ 451 | `Go` | A lightweight coding and automation agent in one CLI binary. A multi-agent harness. Run locally or over SSH. |
+| [**DEEP-JLU/Awesome-Graph-Engineering**](https://github.com/DEEP-JLU/Awesome-Graph-Engineering) | ⭐ 438 |  | A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and P... |
 | [**Gen-Verse/ScienceBuddy**](https://github.com/Gen-Verse/ScienceBuddy) | ⭐ 429 | `Python` | ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents |
+| [**sunwenzhe-git/atlas**](https://github.com/sunwenzhe-git/atlas) | ⭐ 414 | `HTML` | Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness). |
 | [**shamspias/customizable-gpt-chatbot**](https://github.com/shamspias/customizable-gpt-chatbot) | ⭐ 411 | `Python` | A dynamic, scalable AI chatbot built with Django REST framework, supporting custom training from PDFs, documents, web... |
-| [**sunwenzhe-git/atlas**](https://github.com/sunwenzhe-git/atlas) | ⭐ 409 | `HTML` | Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness). |
-| [**Arenukvern/mcp_flutter**](https://github.com/Arenukvern/mcp_flutter) | ⭐ 401 | `Dart` | MCP Toolkit for Flutter AI Agent Driven Development (MCP/CLI + custom client side tools) - via closed feedback loop (... |
-| [**wangmiaozero/pi-harness**](https://github.com/wangmiaozero/pi-harness) | ⭐ 375 | `TypeScript` | Visual desktop Harness & control center for Pi Coding Agent — inspect runtime, context, tools & sessions; manage mode... |
+| [**Arenukvern/mcp_flutter**](https://github.com/Arenukvern/mcp_flutter) | ⭐ 402 | `Dart` | MCP Toolkit for Flutter AI Agent Driven Development (MCP/CLI + custom client side tools) - via closed feedback loop (... |
+| [**wangmiaozero/pi-harness**](https://github.com/wangmiaozero/pi-harness) | ⭐ 376 | `TypeScript` | Visual desktop Harness & control center for Pi Coding Agent — inspect runtime, context, tools & sessions; manage mode... |
 | [**abraxas914/VESTI**](https://github.com/abraxas914/VESTI) | ⭐ 365 | `TypeScript` | Local-first AI conversation memory hub to capture, search, summarize, and export chats across major AI platforms. 本地优... |
-| [**cocofhu/approving**](https://github.com/cocofhu/approving) | ⭐ 355 | `Go` | Compose coding agents into workflows you can trust |
-| [**xiaomoBoy/pi-bluebook**](https://github.com/xiaomoBoy/pi-bluebook) | ⭐ 355 | `Markdown` | Pi Coding Agent 中文学习蓝皮书：从安装与第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subagent 与长期 Agent 工作流。 |
-| [**cocofhu/grasp**](https://github.com/cocofhu/grasp) | ⭐ 355 | `Go` | Grasp helps you manage multiple projects and parallel coding agents in one visual workflow, so humans can understand ... |
+| [**cocofhu/approving**](https://github.com/cocofhu/approving) | ⭐ 356 | `Go` | Compose coding agents into workflows you can trust |
+| [**xiaomoBoy/pi-bluebook**](https://github.com/xiaomoBoy/pi-bluebook) | ⭐ 356 | `Markdown` | Pi Coding Agent 中文学习蓝皮书：从安装与第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subagent 与长期 Agent 工作流。 |
+| [**cocofhu/grasp**](https://github.com/cocofhu/grasp) | ⭐ 356 | `Go` | Grasp helps you manage multiple projects and parallel coding agents in one visual workflow, so humans can understand ... |
 | [**rudderlabs/devbox**](https://github.com/rudderlabs/devbox) | ⭐ 347 | `TypeScript` | Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside. |
 | [**scottfly189/WeChatAuto.SDK**](https://github.com/scottfly189/WeChatAuto.SDK) | ⭐ 345 | `C#` | WeChatAuto.SDK 是一款面向 AI 的微信RPA自动化SDK，为Harness/Agent提供操作微信的能力,适合于做为微信机器人的底座使用 |
+| [**AIpRoBuilder/FlowX**](https://github.com/AIpRoBuilder/FlowX) | ⭐ 345 | `Python` | MCP server and Python SDK that generates, runs and refines AI agent workflows from natural language (Generative Workf... |
 | [**manthanguptaa/water**](https://github.com/manthanguptaa/water) | ⭐ 343 | `Python` | Production-ready agent harness framework for Python — composable, multi-agent systems. |
 | [**huisezhiyin/sdd-riper**](https://github.com/huisezhiyin/sdd-riper) | ⭐ 342 | `Python` | Lightweight AI Agent Harness for agentic coding: let strong models explore while humans steer with minimal specs, che... |
-| [**oriliz/agent-crop**](https://github.com/oriliz/agent-crop) | ⭐ 341 | `Python` | 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 \| A whip for coding agents: local timing, red-line nudges, a... |
-| [**AIpRoBuilder/FlowX**](https://github.com/AIpRoBuilder/FlowX) | ⭐ 332 | `Python` | MCP server and Python SDK that generates, runs and refines AI agent workflows from natural language (Generative Workf... |
+| [**oriliz/agent-crop**](https://github.com/oriliz/agent-crop) | ⭐ 342 | `Python` | 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 \| A whip for coding agents: local timing, red-line nudges, a... |
 | [**cristianoliveira/funzzy**](https://github.com/cristianoliveira/funzzy) | ⭐ 331 | `Rust` | Gives developers and coding agents one reliable edit loop |
-| [**huiliyi37/dsh-tianshu-tui**](https://github.com/huiliyi37/dsh-tianshu-tui) | ⭐ 320 | `TypeScript` | dsh-tianshu-tui — DeepSeek Harness terminal UI +harness workflow。是官方 DeepSeek Harness 上的交互式终端 UI 插件。渲染核心从本仓库自研的harnes... |
+| [**Primordial-Order/dsh-tianshu-tui**](https://github.com/Primordial-Order/dsh-tianshu-tui) | ⭐ 322 | `TypeScript` | 官方 DeepSeek Harness 的交互式终端 UI 插件：自研 ANSI 极简交互渲染、流式 Markdown/工具卡、16+ 主题、slash 命令与选择器、输入历史与本地偏好持久化、LSP 诊断、memory记忆，很丝滑的... |
+| [**huiliyi37/dsh-tianshu-tui**](https://github.com/huiliyi37/dsh-tianshu-tui) | ⭐ 321 | `TypeScript` | dsh-tianshu-tui — DeepSeek Harness terminal UI +harness workflow。是官方 DeepSeek Harness 上的交互式终端 UI 插件。渲染核心从本仓库自研的harnes... |
 | [**no-human-ai/no_human**](https://github.com/no-human-ai/no_human) | ⭐ 317 | `Python` | From ticket to reviewed pull request. Free and open-source, on your machine. |
 | [**lee-to/aif-handoff**](https://github.com/lee-to/aif-handoff) | ⭐ 314 | `TypeScript` | Autonomous Kanban board where AI agents plan, implement, and review your tasks — fully hands-off. |
+| [**0xNyk/lacp**](https://github.com/0xNyk/lacp) | ⭐ 312 | `Shell` | Control-plane-grade agent harness for Claude, Codex & Hermes: policy gates, verification/evidence loops, memory, and ... |
 | [**MirroS-Lab/HarnessEval-W**](https://github.com/MirroS-Lab/HarnessEval-W) | ⭐ 312 | `Python` | HarnessEval-W: Agentifying the Evaluation of Visual Worlds |
-| [**0xNyk/lacp**](https://github.com/0xNyk/lacp) | ⭐ 311 | `Shell` | Control-plane-grade agent harness for Claude, Codex & Hermes: policy gates, verification/evidence loops, memory, and ... |
 | [**princeton-pli/hal-harness**](https://github.com/princeton-pli/hal-harness) | ⭐ 307 | `Python` | HAL: Holistic Agent evaluation harness from Princeton. |
-| [**tninja/ai-code-interface.el**](https://github.com/tninja/ai-code-interface.el) | ⭐ 306 | `Emacs Lisp` | Unified Emacs interface supporting OpenAI Codex, GitHub Copilot CLI, Claude Code, Gemini CLI, Opencode, and more |
-| [**letta-ai/trajectory**](https://github.com/letta-ai/trajectory) | ⭐ 299 | `TypeScript` | Convert sessions across harnesses to a unified trajectory format - designed to be consumed by agents (e.g. for memory... |
-| [**nodecode-ai/nodecode**](https://github.com/nodecode-ai/nodecode) | ⭐ 299 | `Common Lisp` | A living agent organism in Lisp. |
-| [**mathomhaus/guild**](https://github.com/mathomhaus/guild) | ⭐ 298 | `Go` | Shared context, memory, and task coordination across AI coding agents. Single Go binary, local SQLite, hybrid keyword... |
-| [**cocacola-lab/awesome-embodied-rsi**](https://github.com/cocacola-lab/awesome-embodied-rsi) | ⭐ 292 |  | A curated list of Embodied Recursive Self-Improvement (Embodied RSI) research, systems, benchmarks, and industry upda... |
+| [**tninja/ai-code-interface.el**](https://github.com/tninja/ai-code-interface.el) | ⭐ 307 | `Emacs Lisp` | Unified Emacs interface supporting OpenAI Codex, GitHub Copilot CLI, Claude Code, Gemini CLI, Opencode, and more |
+| [**letta-ai/trajectory**](https://github.com/letta-ai/trajectory) | ⭐ 300 | `TypeScript` | Convert sessions across harnesses to a unified trajectory format - designed to be consumed by agents (e.g. for memory... |
+| [**nodecode-ai/nodecode**](https://github.com/nodecode-ai/nodecode) | ⭐ 300 | `Common Lisp` | A living agent organism in Lisp. |
+| [**mathomhaus/guild**](https://github.com/mathomhaus/guild) | ⭐ 299 | `Go` | Shared context, memory, and task coordination across AI coding agents. Single Go binary, local SQLite, hybrid keyword... |
+| [**cocacola-lab/awesome-embodied-rsi**](https://github.com/cocacola-lab/awesome-embodied-rsi) | ⭐ 294 |  | A curated list of Embodied Recursive Self-Improvement (Embodied RSI) research, systems, benchmarks, and industry upda... |
 | [**7-e1even/learn-agent**](https://github.com/7-e1even/learn-agent) | ⭐ 291 | `JavaScript` | 从零写一个能活下来的 AI Agent：机制从真实产品 Reina 移植 \| Build a coding agent from scratch — how Claude Code / Codex / Cursor actually... |
-| [**jumbocontext/jumbo.cli**](https://github.com/jumbocontext/jumbo.cli) | ⭐ 283 | `TypeScript` | Memory and Context Orchestration for Coding Agents |
+| [**jumbocontext/jumbo.cli**](https://github.com/jumbocontext/jumbo.cli) | ⭐ 284 | `TypeScript` | Memory and Context Orchestration for Coding Agents |
+| [**jumbocontext/cli**](https://github.com/jumbocontext/cli) | ⭐ 284 | `TypeScript` | Memory and Context Orchestration for Coding Agents |
 | [**smartcomputer-ai/lightspeed**](https://github.com/smartcomputer-ai/lightspeed) | ⭐ 283 | `Rust` | Deterministic agent harness for Temporal (in Rust) |
-| [**jumbocontext/cli**](https://github.com/jumbocontext/cli) | ⭐ 283 | `TypeScript` | Memory and Context Orchestration for Coding Agents |
 | [**Devin-AXIS/jev-dsh-decision**](https://github.com/Devin-AXIS/jev-dsh-decision) | ⭐ 277 | `JavaScript` | Jev DSH 决策引擎｜面向 Agent Harness 的结构化决策插件。原生支持 DeepSeek Harness，通过 iPolloWork 支持 OpenCode、Codex Harness。 |
 | [**harnessclaw/harnessclaw**](https://github.com/harnessclaw/harnessclaw) | ⭐ 264 | `TypeScript` | Harnessclaw is a powerful, Electron-based desktop application designed to manage, chat with, and operate AI agents an... |
+| [**YuhuaJiang2002/HarnessMM**](https://github.com/YuhuaJiang2002/HarnessMM) | ⭐ 255 | `Python` | HarnessMM: recursive self-improvement for harness token efficiency |
 | [**omnirexflora-labs/omnicoreagent**](https://github.com/omnirexflora-labs/omnicoreagent) | ⭐ 254 | `Python` | Open Python agent harness for production AI agents: parallel tool execution, structured observations, loop detection,... |
-| [**YuhuaJiang2002/HarnessMM**](https://github.com/YuhuaJiang2002/HarnessMM) | ⭐ 252 | `Python` | HarnessMM: recursive self-improvement for harness token efficiency |
 | [**sandbaseai/deepseek-harness-handbook**](https://github.com/sandbaseai/deepseek-harness-handbook) | ⭐ 251 | `HTML` | Independent, source-backed handbook for DeepSeek AI's official DeepSeek Harness (dsh): agents, plugins, security, tro... |
+| [**phuryn/mini-harness**](https://github.com/phuryn/mini-harness) | ⭐ 251 | `Python` | An agent harness built for teaching: ~1,600 lines of Python with goal mode, permissions, skills, MCP, ACP, and Claude... |
 | [**openbkn-ai/bkn-studio**](https://github.com/openbkn-ai/bkn-studio) | ⭐ 248 | `TypeScript` | Web console for OpenBKN — build, manage, and collaborate on business knowledge networks. React + TypeScript frontend ... |
-| [**vixues/LeAgent**](https://github.com/vixues/LeAgent) | ⭐ 247 | `Python` | Open-source desktop AI agent that gets work done — plans & self-corrects, agentic visual workflows, generative UI, an... |
+| [**vixues/LeAgent**](https://github.com/vixues/LeAgent) | ⭐ 248 | `Python` | Open-source desktop AI agent that gets work done — plans & self-corrects, agentic visual workflows, generative UI, an... |
+| [**yc-software/minecraft-agent-harness**](https://github.com/yc-software/minecraft-agent-harness) | ⭐ 246 | `JavaScript` | Run language-model agents in Minecraft with Mineflayer tools, persistent sessions and shell sandboxes. |
+| [**Valen-Team/Roller**](https://github.com/Valen-Team/Roller) | ⭐ 245 | `Python` | Turn agent runs into training data. Roller rolls out Claude Code, Codex, OpenClaw and four other Harnesses in disposa... |
 | [**lemon07r/SanityHarness**](https://github.com/lemon07r/SanityHarness) | ⭐ 244 | `Go` | Lightweight harness designed to be simple, efficient, and universally compatible with any coding agent to evaluate th... |
+| [**bitrouter/bitrouter**](https://github.com/bitrouter/bitrouter) | ⭐ 244 | `Rust` | The agentic proxy for modern agent runtimes. Smart, safe, agent-controlled routing across LLMs, tools, and agents. |
 | [**bolt-foundry/gambit**](https://github.com/bolt-foundry/gambit) | ⭐ 244 | `TypeScript` | Agent harness framework for building, running, and verifying LLM workflows |
 | [**coworkerprotocol-org/gambit**](https://github.com/coworkerprotocol-org/gambit) | ⭐ 244 | `TypeScript` | Agent harness framework for building, running, and verifying LLM workflows |
 | [**OnePunchMonk/AgentQuant**](https://github.com/OnePunchMonk/AgentQuant) | ⭐ 244 | `Python` | Autonomous quantitative trading research platform with self-improving AI agents using adaptive harness evolution, tra... |
 | [**getworkloop/gambit**](https://github.com/getworkloop/gambit) | ⭐ 244 | `TypeScript` | Agent harness framework for building, running, and verifying LLM workflows |
-| [**bitrouter/bitrouter**](https://github.com/bitrouter/bitrouter) | ⭐ 243 | `Rust` | The agentic proxy for modern agent runtimes. Smart, safe, agent-controlled routing across LLMs, tools, and agents. |
-| [**yc-software/minecraft-agent-harness**](https://github.com/yc-software/minecraft-agent-harness) | ⭐ 243 | `JavaScript` | Run language-model agents in Minecraft with Mineflayer tools, persistent sessions and shell sandboxes. |
 | [**intent-driven-dev/intent-driven-template**](https://github.com/intent-driven-dev/intent-driven-template) | ⭐ 241 | `Python` | OpenSpec and OpenCode template for intent-driven development with specs, ADRs, C4 diagrams, Gherkin, TDD, Multi-Model... |
 | [**LearnPrompt/cc-harness-skills**](https://github.com/LearnPrompt/cc-harness-skills) | ⭐ 240 | `Python` | Portable CC-inspired skills for memory, verification, multi-agent coordination, context compression, and proactive co... |
 | [**ReinaMacCredy/maestro**](https://github.com/ReinaMacCredy/maestro) | ⭐ 240 | `TypeScript` | Agent harness for codebases. Gives Claude Code, Codex, and CI a shared task system, verdict ledger, and state store s... |
 | [**cynative/cynative**](https://github.com/cynative/cynative) | ⭐ 236 | `Go` | Open-source security agents for cloud, code and runtime. 45 built-in agents audit AWS, GCP, Azure, Kubernetes, GitHub... |
-| [**phuryn/mini-harness**](https://github.com/phuryn/mini-harness) | ⭐ 236 | `Python` | An agent harness built for teaching: ~1,600 lines of Python with goal mode, permissions, skills, MCP, ACP, and Claude... |
-| [**Valen-Team/Roller**](https://github.com/Valen-Team/Roller) | ⭐ 236 | `Python` | Turn agent runs into training data. Roller rolls out Claude Code, Codex, OpenClaw and four other Harnesses in disposa... |
+| [**amitshekhariitbhu/ai-agents-tutorial**](https://github.com/amitshekhariitbhu/ai-agents-tutorial) | ⭐ 235 |  | Learn AI Agents step by step, from scratch - from function calling to agent loops to multi-agent systems, orchestrati... |
 | [**coleam00/Linear-Coding-Agent-Harness**](https://github.com/coleam00/Linear-Coding-Agent-Harness) | ⭐ 234 | `Python` | Linear Autonomous Coding Agent Harness. |
-| [**amitshekhariitbhu/ai-agents-tutorial**](https://github.com/amitshekhariitbhu/ai-agents-tutorial) | ⭐ 234 |  | Learn AI Agents step by step, from scratch - from function calling to agent loops to multi-agent systems, orchestrati... |
-| [**KaiWU5/Awesome-AI4AI**](https://github.com/KaiWU5/Awesome-AI4AI) | ⭐ 229 | `Python` | AI4AI Survey: can AI reliably improve AI? 223 papers on long-horizon agents, benchmarks, harness design, and recursiv... |
+| [**botiverse/bottega**](https://github.com/botiverse/bottega) | ⭐ 233 | `TypeScript` | An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them ... |
+| [**KaiWU5/Awesome-AI4AI**](https://github.com/KaiWU5/Awesome-AI4AI) | ⭐ 230 | `Python` | AI4AI Survey: can AI reliably improve AI? 223 papers on long-horizon agents, benchmarks, harness design, and recursiv... |
 | [**mini-harness/mini-harness**](https://github.com/mini-harness/mini-harness) | ⭐ 229 | `Python` | A small, complete Python agent harness: tools, compaction, retries, and a single-file TUI. Built to learn and use as ... |
-| [**botiverse/bottega**](https://github.com/botiverse/bottega) | ⭐ 229 | `TypeScript` | An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them ... |
 | [**Zleap-AI/Zleap-Agent**](https://github.com/Zleap-AI/Zleap-Agent) | ⭐ 225 | `TypeScript` | Agent Harness developed specifically for local small-parameter models. |
 | [**Axolotl-QA/Axolotl**](https://github.com/Axolotl-QA/Axolotl) | ⭐ 221 | `TypeScript` | AI-powered QA agent for VS Code. Analyzes code changes, generates test plans, runs real browser tests, and delivers e... |
-| [**Mintplex-Labs/anythingllm-mobile**](https://github.com/Mintplex-Labs/anythingllm-mobile) | ⭐ 219 | `TypeScript` | Bring local AI intelligence to your device. No rate limits & local first. |
+| [**Mintplex-Labs/anythingllm-mobile**](https://github.com/Mintplex-Labs/anythingllm-mobile) | ⭐ 221 | `TypeScript` | Bring local AI intelligence to your device. No rate limits & local first. |
 | [**AnastasiyaW/codex-claude-code-config**](https://github.com/AnastasiyaW/codex-claude-code-config) | ⭐ 218 | `Python` | Claude Code, Codex, and multi-agent configuration system: principles, hooks, skills, and workflow patterns for AI-ass... |
 | [**luobosibing2/dsh-jev-plugin**](https://github.com/luobosibing2/dsh-jev-plugin) | ⭐ 217 | `JavaScript` | Native DeepSeek Harness (DSH) plugin integrating TypeSafe Jev as a System One decision layer for agent selection, sup... |
 | [**mattolson/agent-sandbox**](https://github.com/mattolson/agent-sandbox) | ⭐ 216 | `Go` | Secure local dev environment collaboration with AI coding agents |
@@ -275,30 +276,30 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**sd0xdev/sd0x-dev-flow**](https://github.com/sd0xdev/sd0x-dev-flow) | ⭐ 197 | `JavaScript` | The harness layer for Claude Code — a reference implementation of harness engineering with hook-enforced dual review,... |
 | [**sd0xdev/sd0x-harness**](https://github.com/sd0xdev/sd0x-harness) | ⭐ 197 | `JavaScript` | The harness layer for Claude Code — a reference implementation of harness engineering with hook-enforced dual review,... |
 | [**Sanssssssssssssssss/ERP-agent**](https://github.com/Sanssssssssssssssss/ERP-agent) | ⭐ 197 | `Python` | A Windows workbench and native Python Pi harness for Odoo 19: approved business actions, state readback, traceable ru... |
+| [**Protocol-zero-0/evolution-kernel**](https://github.com/Protocol-zero-0/evolution-kernel) | ⭐ 194 | `Python` | Self-improving code for any git repo: give it a measurable goal, a coding agent (Claude Code or Aider) proposes chang... |
 | [**Ray-Code-Svg/SuperNovaAgent**](https://github.com/Ray-Code-Svg/SuperNovaAgent) | ⭐ 188 | `Rust` | SuperNova is a Windows-first desktop AI Workbench that turns chat into traceable tasks. It combines a Tauri + React W... |
-| [**Protocol-zero-0/evolution-kernel**](https://github.com/Protocol-zero-0/evolution-kernel) | ⭐ 186 | `Python` | Self-improving code for any git repo: give it a measurable goal, a coding agent (Claude Code or Aider) proposes chang... |
 | [**enmanuelmag/agent-harness-kit**](https://github.com/enmanuelmag/agent-harness-kit) | ⭐ 184 | `TypeScript` | A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase. |
-| [**alfadur7/llm-wiki-newsroom**](https://github.com/alfadur7/llm-wiki-newsroom) | ⭐ 179 | `Python` | Harness engineering applied to knowledge production: a self-evolving multi-agent newsroom that turns your documents i... |
+| [**alfadur7/llm-wiki-newsroom**](https://github.com/alfadur7/llm-wiki-newsroom) | ⭐ 180 | `Python` | Harness engineering applied to knowledge production: a self-evolving multi-agent newsroom that turns your documents i... |
 | [**SuperagenticAI/metaharness**](https://github.com/SuperagenticAI/metaharness) | ⭐ 178 | `Python` | Meta Harness Implementation  |
-| [**ljxpython/ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | ⭐ 174 | `Vue` | AI agent平台开发 --以测试为例，搭建了一套 harness 可落地方案，不需要手写一段代码，企业级通用 AI 智能体平台框架（平台控制面 + LangGraph 运行时），可以在这个基础轻松二次开发 |
+| [**ljxpython/ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | ⭐ 175 | `Vue` | AI agent平台开发 --以测试为例，搭建了一套 harness 可落地方案，不需要手写一段代码，企业级通用 AI 智能体平台框架（平台控制面 + LangGraph 运行时），可以在这个基础轻松二次开发 |
 | [**clawboo/clawboo**](https://github.com/clawboo/clawboo) | ⭐ 174 | `TypeScript` | An open-source studio for teams of AI agents, from marketing squads to dev teams to research crews. Deploy a team, th... |
 | [**wedow/harness**](https://github.com/wedow/harness) | ⭐ 172 | `Shell` | Minimal agent loop in bash. Pure state follower core with plugin-based tools, hooks, providers, and commands. |
 | [**temporal-community/temporal-agent-harness**](https://github.com/temporal-community/temporal-agent-harness) | ⭐ 170 | `Python` | Temporal-native Durable Multi Agent Harness |
 | [**temporal-community/temporal-agent-kit**](https://github.com/temporal-community/temporal-agent-kit) | ⭐ 170 | `Python` | Temporal-native Durable Multi Agent Harness |
-| [**RightNow-AI/AutoMegaKernel**](https://github.com/RightNow-AI/AutoMegaKernel) | ⭐ 168 | `Python` | An agent harness that compiles a model into one provably-correct, self-retargeting CUDA megakernel and self-tunes it ... |
-| [**jcarlosrodicio/opencode-agent-orchestration-kit**](https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit) | ⭐ 168 | `JavaScript` | Starter kit for OpenCode agent orchestration with product-development workflows, Open Design integration, Superpowers... |
+| [**RightNow-AI/AutoMegaKernel**](https://github.com/RightNow-AI/AutoMegaKernel) | ⭐ 169 | `Python` | An agent harness that compiles a model into one provably-correct, self-retargeting CUDA megakernel and self-tunes it ... |
+| [**jcarlosrodicio/opencode-agent-orchestration-kit**](https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit) | ⭐ 169 | `JavaScript` | Starter kit for OpenCode agent orchestration with product-development workflows, Open Design integration, Superpowers... |
 | [**romiluz13/cc10x**](https://github.com/romiluz13/cc10x) | ⭐ 167 | `HTML` | The Loop Engine for Claude Code — engineer the loop, not the prompt. 1 router · 9 agents · 16 skills · 4 workflows. F... |
 | [**rongxinzy/RongxinAI**](https://github.com/rongxinzy/RongxinAI) | ⭐ 165 | `TypeScript` | An all-in-one local AI Agent workspace with a fully self-developed stack |
 | [**agent-team-foundation/first-tree**](https://github.com/agent-team-foundation/first-tree) | ⭐ 162 | `TypeScript` | First-tree routes work to the right agent, gives it the same context your team has, and loops humans in only when the... |
 | [**first-tree-ai/first-tree**](https://github.com/first-tree-ai/first-tree) | ⭐ 162 | `TypeScript` | First-tree routes work to the right agent, gives it the same context your team has, and loops humans in only when the... |
-| [**xiaonancs/codex-source-analysis**](https://github.com/xiaonancs/codex-source-analysis) | ⭐ 161 | `JavaScript` | OpenAI Codex 源码深度研究 (Rust + TS + Python)：2 总纲 + 25 章 + 3 附录, ~51 万字 + 149 张 Mermaid 架构图 |
+| [**xiaonancs/codex-source-analysis**](https://github.com/xiaonancs/codex-source-analysis) | ⭐ 162 | `JavaScript` | OpenAI Codex 源码深度研究 (Rust + TS + Python)：2 总纲 + 25 章 + 3 附录, ~51 万字 + 149 张 Mermaid 架构图 |
 | [**wulawulu/learn-claude-code-rs**](https://github.com/wulawulu/learn-claude-code-rs) | ⭐ 159 | `Rust` | Build an AI agent harness in Rust, from a minimal loop to tools, subagents, memory, teams, worktrees,   MCP, and type... |
 | [**Szotasz/marveen**](https://github.com/Szotasz/marveen) | ⭐ 159 | `TypeScript` | AI csapatod, ami fut amíg te alszol. |
+| [**warmsum/deepseek-harness-python-tutorial**](https://github.com/warmsum/deepseek-harness-python-tutorial) | ⭐ 158 | `Python` | DeepSeek Harness (DSH) Python 教程：17 章从零实现 Agent Loop、插件系统、工具调用、Session、上下文工程、Subagent 与 Headless CLI |
+| [**andrew-yangy/gru-ai**](https://github.com/andrew-yangy/gru-ai) | ⭐ 157 | `TypeScript` | Autonomous AI agent team for one-man companies. Context engineering + harness engineering drive a pipeline that brain... |
 | [**owainlewis/neo**](https://github.com/owainlewis/neo) | ⭐ 157 | `Go` | The best minimalist coding agent harness and agent orchestrator.  |
 | [**HurricaHjz/second-yourself**](https://github.com/HurricaHjz/second-yourself) | ⭐ 157 | `Python` | Second yourself. One agent that remembers you, with many hands to act for you: a multi-agent harness (Claude Code, wi... |
 | [**HurricaHjz/SecondSelf**](https://github.com/HurricaHjz/SecondSelf) | ⭐ 157 | `Python` | Second yourself. One agent that remembers you, with many hands to act for you: a multi-agent harness (Claude Code, wi... |
-| [**andrew-yangy/gru-ai**](https://github.com/andrew-yangy/gru-ai) | ⭐ 156 | `TypeScript` | Autonomous AI agent team for one-man companies. Context engineering + harness engineering drive a pipeline that brain... |
-| [**warmsum/deepseek-harness-python-tutorial**](https://github.com/warmsum/deepseek-harness-python-tutorial) | ⭐ 155 | `Python` | DeepSeek Harness (DSH) Python 教程：17 章从零实现 Agent Loop、插件系统、工具调用、Session、上下文工程、Subagent 与 Headless CLI |
 | [**Magma1321/mythos-agent-pipe**](https://github.com/Magma1321/mythos-agent-pipe) | ⭐ 148 | `HTML` | Finish-First Autonomous Agent Loop for Claude Opus 4.7 – 2026 Edition |
 | [**genai-io/san**](https://github.com/genai-io/san) | ⭐ 147 | `Go` | Fast, open agent harness for the terminal. One ~12 MB Go binary — bring any model and extensions into a single inspec... |
 | [**UnicomAI/hexagent**](https://github.com/UnicomAI/hexagent) | ⭐ 144 | `Python` | HexAgent – An Agent harness that gives any LLM a computer to complete tasks the way humans do |
@@ -310,20 +311,21 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**dralgorhythm/claude-agentic-framework**](https://github.com/dralgorhythm/claude-agentic-framework) | ⭐ 135 | `Shell` | A More Effective Agent Harness for Claude |
 | [**chrispangg/deepagentsdk**](https://github.com/chrispangg/deepagentsdk) | ⭐ 131 | `TypeScript` | A Deep Agent Harness framework built with Vercel's AI SDK v6 |
 | [**deepfates/cantrip**](https://github.com/deepfates/cantrip) | ⭐ 131 | `Elixir` | the extensible, customizable, self-documenting, real-time multi-agent computing environment |
-| [**eliautobot/my-virtual-world**](https://github.com/eliautobot/my-virtual-world) | ⭐ 130 | `JavaScript` | A self-hosted 3D AI virtual world for Agent Harnesses like OpenClaw and Hermes. |
-| [**WecoAI/weco-cli**](https://github.com/WecoAI/weco-cli) | ⭐ 127 | `Python` | Production-Grade Autoresearch. Ideal for agent harness engineering, prompt engineering, ML model development, GPU ker... |
+| [**eliautobot/my-virtual-world**](https://github.com/eliautobot/my-virtual-world) | ⭐ 131 | `JavaScript` | A self-hosted 3D AI virtual world for Agent Harnesses like OpenClaw and Hermes. |
+| [**WecoAI/weco-cli**](https://github.com/WecoAI/weco-cli) | ⭐ 128 | `Python` | Production-Grade Autoresearch. Ideal for agent harness engineering, prompt engineering, ML model development, GPU ker... |
 | [**daypunk/LockedIn**](https://github.com/daypunk/LockedIn) | ⭐ 126 | `Python` | Lives inside your Claude Code session. Capture work as structured experience, then render resumes, Korean cover lette... |
+| [**Habitat-Thinking/ai-literacy-superpowers**](https://github.com/Habitat-Thinking/ai-literacy-superpowers) | ⭐ 126 | `Python` | A set of Claude Code and GitHub Copilot plugins providing the AI Literacy framework's complete development workflow —... |
+| [**MassLab-SII/Harness2**](https://github.com/MassLab-SII/Harness2) | ⭐ 126 | `Python` | Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of d... |
 | [**momotech/LinkWork**](https://github.com/momotech/LinkWork) | ⭐ 125 | `Dockerfile` | Open-source enterprise AI workforce platform — containerized roles, declarative skills, MCP tools, policy-driven secu... |
 | [**thu-nmrc/OpenHarness**](https://github.com/thu-nmrc/OpenHarness) | ⭐ 125 | `Python` | OpenHarness is a long-term, fully autonomous AI agent execution framework for OpenClaw built on the concept of Harnes... |
-| [**Habitat-Thinking/ai-literacy-superpowers**](https://github.com/Habitat-Thinking/ai-literacy-superpowers) | ⭐ 125 | `Python` | A set of Claude Code and GitHub Copilot plugins providing the AI Literacy framework's complete development workflow —... |
 | [**ace-trump-tech/Paper-Harness**](https://github.com/ace-trump-tech/Paper-Harness) | ⭐ 119 | `Python` | 可审计、可复现、可恢复的多 Agent 研究工作台，可产出论文初稿 + 可独立运行的研究代码仓库 + 完整实验记录（配置、种子、指标、失败日志、SHA-256 清单）。含通用版（零基础/本科毕设）和专业版（CV 多卡实验/电网控制仿真... |
-| [**harnessworks/harness-starter-kit**](https://github.com/harnessworks/harness-starter-kit) | ⭐ 114 | `Python` | [harness engineering] Prompt-first starter kit for making repositories safer for AI coding agents. |
-| [**whut09/Repo-to-Agent-Context**](https://github.com/whut09/Repo-to-Agent-Context) | ⭐ 114 | `TypeScript` | # Repo-to-Agent-Context  面向 AI 编程 Agent 的 Context Harness：将代码仓库转化为可读、可检索、可更新、可验证的任务级上下文资产，帮助 Codex / Claude Code / Cu... |
-| [**whut09/Code-Agent-plusplus**](https://github.com/whut09/Code-Agent-plusplus) | ⭐ 114 | `TypeScript` | Code Agent++  面向 AI 编程 Agent 的外挂式增强与可靠性工程层。  Code Agent++ 不做另一个代码生成 Agent，也不替代 Codex、OpenCode、Claude Code、Cursor、MiMo... |
-| [**whut09/opencode-plusplus**](https://github.com/whut09/opencode-plusplus) | ⭐ 114 | `TypeScript` | OpenCode++：面向 OpenCode 的 AI 编程可靠性增强框架，为其增加上下文管理、编辑边界、命令证据、验证门禁、影响分析与修复闭环能力。OpenCode++: a Coding Agent Reliability Har... |
+| [**harnessworks/harness-starter-kit**](https://github.com/harnessworks/harness-starter-kit) | ⭐ 115 | `Python` | [harness engineering] Prompt-first starter kit for making repositories safer for AI coding agents. |
+| [**whut09/Repo-to-Agent-Context**](https://github.com/whut09/Repo-to-Agent-Context) | ⭐ 115 | `TypeScript` | # Repo-to-Agent-Context  面向 AI 编程 Agent 的 Context Harness：将代码仓库转化为可读、可检索、可更新、可验证的任务级上下文资产，帮助 Codex / Claude Code / Cu... |
+| [**whut09/Code-Agent-plusplus**](https://github.com/whut09/Code-Agent-plusplus) | ⭐ 115 | `TypeScript` | Code Agent++  面向 AI 编程 Agent 的外挂式增强与可靠性工程层。  Code Agent++ 不做另一个代码生成 Agent，也不替代 Codex、OpenCode、Claude Code、Cursor、MiMo... |
+| [**whut09/opencode-plusplus**](https://github.com/whut09/opencode-plusplus) | ⭐ 115 | `TypeScript` | OpenCode++：面向 OpenCode 的 AI 编程可靠性增强框架，为其增加上下文管理、编辑边界、命令证据、验证门禁、影响分析与修复闭环能力。OpenCode++: a Coding Agent Reliability Har... |
+| [**2youg1/sprawling**](https://github.com/2youg1/sprawling) | ⭐ 112 | `Rust` | Local multi-agent harness for running persistent agent teams, long-run, society-simulation |
+| [**2youg1/sprawling-agents**](https://github.com/2youg1/sprawling-agents) | ⭐ 112 | `Rust` | Local multi-agent harness for running persistent agent teams, long-run, society-simulation |
 | [**cfal/garcon**](https://github.com/cfal/garcon) | ⭐ 111 | `TypeScript` | Self-hosted browser workspace to run coding agents in parallel, steer work as it runs, review diffs, and ship. |
-| [**2youg1/sprawling**](https://github.com/2youg1/sprawling) | ⭐ 111 | `Rust` | Local multi-agent harness for running persistent agent teams, long-run, society-simulation |
-| [**2youg1/sprawling-agents**](https://github.com/2youg1/sprawling-agents) | ⭐ 111 | `Rust` | Local multi-agent harness for running persistent agent teams, long-run, society-simulation |
 | [**TokenRhythm/claw-swe-bench**](https://github.com/TokenRhythm/claw-swe-bench) | ⭐ 111 | `Python` | Unified adapter framework for evaluating agent harnesses (claws) on SWE-bench |
 | [**Design-Arena/agent-runner**](https://github.com/Design-Arena/agent-runner) | ⭐ 110 | `Python` | Turn any model into an agent. Model-agnostic, framework agnostic agent harness. |
 | [**clawdotnet/SharpClawCode**](https://github.com/clawdotnet/SharpClawCode) | ⭐ 110 | `C#` | C# coding-agent harness (.NET 10, Microsoft Agent Framework) — sessions, tools, permissions, providers, MCP, plugins |
@@ -331,15 +333,15 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**Towow-ai/Flowness**](https://github.com/Towow-ai/Flowness) | ⭐ 109 | `Python` | Evidence-driven multi-agent engineering harness: parallel agents, sealed evidence, independent juries, targeted rewor... |
 | [**cubeplexai/cubeloop**](https://github.com/cubeplexai/cubeloop) | ⭐ 109 | `Python` | CubeLoop — a Pythonic, async-native agent harness core designed for high performance, readability, and production-gra... |
 | [**deepklarity/harness-kit**](https://github.com/deepklarity/harness-kit) | ⭐ 108 | `Python` | A kit for building with AI agents and also the engineering patterns around it.  |
-| [**Sdraugel/albert**](https://github.com/Sdraugel/albert) | ⭐ 108 | `JavaScript` | Autonomous multi-agent harness for Claude Code (A.L.B.E.R.T. orchestrator) plus a zero-dependency live HUD console. |
+| [**Sdraugel/albert**](https://github.com/Sdraugel/albert) | ⭐ 107 | `JavaScript` | Autonomous multi-agent harness for Claude Code (A.L.B.E.R.T. orchestrator) plus a zero-dependency live HUD console. |
 | [**sengac/fspec**](https://github.com/sengac/fspec) | ⭐ 107 | `Rust` | FSPEC: The Spec-Driven, Multi-Agent Harness. It is infrastructure for the "Dark Factory" - the emerging model of full... |
+| [**SalesforceAIResearch/Beagle**](https://github.com/SalesforceAIResearch/Beagle) | ⭐ 107 | `Python` | :dog: Beagle is designed to be the unified platform for the broader Recursive Self-Improvement (RSI) ecosystem. Think... |
 | [**stanGSA/ZhiMing**](https://github.com/stanGSA/ZhiMing) | ⭐ 107 | `Python` | 事实可核验的多 Agent 命理咨询与 MCP Server｜无 LangChain 手写 Harness，确定性排盘 + 逐项事实校验。Framework-free Python multi-agent harness & MCP ... |
 | [**kju4q/q-agent-harness**](https://github.com/kju4q/q-agent-harness) | ⭐ 106 | `TypeScript` | Starter kit for building an agent harness, the map, guardrails, and feedback loops that let AI agents ship software r... |
-| [**SalesforceAIResearch/Beagle**](https://github.com/SalesforceAIResearch/Beagle) | ⭐ 106 | `Python` | :dog: Beagle is designed to be the unified platform for the broader Recursive Self-Improvement (RSI) ecosystem. Think... |
 | [**Sanqi-normal/dsh-webui-market-plugin**](https://github.com/Sanqi-normal/dsh-webui-market-plugin) | ⭐ 105 | `JavaScript` | dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin.com 插件目录，一键安装/卸载到 profile。Community plugin market for the DeepSeek Harness (... |
 | [**eskim2001/dsh-cloud**](https://github.com/eskim2001/dsh-cloud) | ⭐ 105 | `TypeScript` | dshcloud：部署并托管 DeepSeek Harness (dsh) 实例的多租户平台，支持自托管或云端部署。Deploy and host DeepSeek Harness (dsh) instances — self-hos... |
 | [**holny/Agent-Harness-Develop-Book**](https://github.com/holny/Agent-Harness-Develop-Book) | ⭐ 103 |  | Agent Harness完整架构和核心模块开发指导手册 - 参考生产级Agent源码：Claude Code，OpenCode，OpenClaw和Hermess |
-| [**Balanov/uncut**](https://github.com/Balanov/uncut) | ⭐ 102 | `Go` | The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts. |
+| [**Balanov/uncut**](https://github.com/Balanov/uncut) | ⭐ 103 | `Go` | The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts. |
 | [**agentii-ai/DocMeld**](https://github.com/agentii-ai/DocMeld) | ⭐ 101 | `Python` | Lightweight Doc-to-agent-ready knowledge pipeline. Three-stage Bronze→Silver→Gold architecture extracts structured el... |
 | [**tim-osterhus/millrace**](https://github.com/tim-osterhus/millrace) | ⭐ 100 | `Python` | A configurable runtime for creating governed agentic loops to reliably enable autonomous execution of complex multi-s... |
 | [**xiaonancs/claude-code-source-analysis**](https://github.com/xiaonancs/claude-code-source-analysis) | ⭐ 99 | `JavaScript` | Claude Code 源码深度研究，包括 Foundations/Execution/Infrastructure 三大章节和 23 个子系统的架构分析拆解。 |
@@ -353,9 +355,9 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**langgenius/mosoo-agent-driver**](https://github.com/langgenius/mosoo-agent-driver) | ⭐ 82 | `TypeScript` | Runtime-neutral driver for Claude Code, Codex, and ACP. Compatible with Claude Managed Agents (CMA) API. |
 | [**sergezuber/FABULA-LLM-5**](https://github.com/sergezuber/FABULA-LLM-5) | ⭐ 82 | `TypeScript` | Frontier models sell confidence. FABULA ships proof — an agent harness where any model is a swappable chip and every ... |
 | [**thecarbonlayer/carbon**](https://github.com/thecarbonlayer/carbon) | ⭐ 81 | `Python` | Build a coding agent from scratch, one harness primitive at a time. 15 chapters (ch-00..ch-14), each green on two gates. |
-| [**tranhieutt/software_development_department**](https://github.com/tranhieutt/software_development_department) | ⭐ 75 | `Shell` | Software Development Department |
-| [**arch-team/devpace**](https://github.com/arch-team/devpace) | ⭐ 73 | `Python` | BizDevOps rhythm manager for Claude Code — trace business goals to code changes with 18 skills |
+| [**tranhieutt/software_development_department**](https://github.com/tranhieutt/software_development_department) | ⭐ 76 | `Shell` | Software Development Department |
 | [**dianyike/claude-code-insights**](https://github.com/dianyike/claude-code-insights) | ⭐ 73 |  | 中文社群最完整的 Claude Code 進階指南 — 涵蓋 CLAUDE.md 架構設計、Skills 撰寫、Subagent 編排，附可直接使用的實戰範例。 |
+| [**arch-team/devpace**](https://github.com/arch-team/devpace) | ⭐ 72 | `Python` | BizDevOps rhythm manager for Claude Code — trace business goals to code changes with 18 skills |
 | [**Shiyao-Huang/awesome-agent-evolution**](https://github.com/Shiyao-Huang/awesome-agent-evolution) | ⭐ 71 | `TeX` | Open survey and evidence map for AI agent evolution, self-evolving agents, memory, skills, harnesses, benchmarks, and... |
 | [**agenticenv/agent-sdk-go**](https://github.com/agenticenv/agent-sdk-go) | ⭐ 70 | `Go` | Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across ... |
 | [**SonicBotMan/SoloFlow**](https://github.com/SonicBotMan/SoloFlow) | ⭐ 69 | `JavaScript` | Complete ETCLOVG framework for AI Agent workflows - DAG+FSM orchestration, Ebbinghaus memory, discipline routing, ski... |
@@ -371,7 +373,7 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**xianyu-sheng/Xenon**](https://github.com/xianyu-sheng/Xenon) | ⭐ 56 | `Python` | 🚀 Xenon — Agent Harness for AI coding agents. 证据导向架构 + 7种推理范式 + 执行隔离边界 + SWE-bench 40% 通过率（+6.7pp）。可信、可验证、可评测的 AI Age... |
 | [**lvndry/jazz**](https://github.com/lvndry/jazz) | ⭐ 56 | `TypeScript` | One agent. Every surface. Your rules. |
 | [**Coral-Bricks-AI/reef**](https://github.com/Coral-Bricks-AI/reef) | ⭐ 56 | `Python` | A harness framework for building domain-specific agents, the worked finance instance that beats every frontier model ... |
-| [**gvergnaud/bise**](https://github.com/gvergnaud/bise) | ⭐ 55 | `Rust` | a multi-agent harness, made for humans :* meet your team lead. you stay in flow, i run the agents. |
+| [**gvergnaud/bise**](https://github.com/gvergnaud/bise) | ⭐ 56 | `Rust` | a multi-agent harness, made for humans :* meet your team lead. you stay in flow, i run the agents. |
 | [**simple-agent-lab/simple-long-horizon-agent**](https://github.com/simple-agent-lab/simple-long-horizon-agent) | ⭐ 37 | `Python` | Simple Long Horizon Agent - A simple yet effective AI agent for learning, experimentation, and long horizon work. |
 | [**havingautism/Codemini-CLI**](https://github.com/havingautism/Codemini-CLI) | ⭐ 31 | `JavaScript` | Terminal-first AI workspace with coding agents, workflows and built-in web UI. |
 | [**vitaliikapliuk/modelharness**](https://github.com/vitaliikapliuk/modelharness) | ⭐ 27 | `Python` | Make every model cheaper or better. Zero-config behavioral harness for Claude Code, with a reproducible 408-run bench... |
@@ -384,12 +386,12 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**harness/harness**](https://github.com/harness/harness) | ⭐ 39,036 | `Go` | Harness Open Source — end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer... |
-| [**NVIDIA/SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | ⭐ 4,837 | `Python` | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compat... |
+| [**harness/harness**](https://github.com/harness/harness) | ⭐ 39,043 | `Go` | Harness Open Source — end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer... |
+| [**NVIDIA/SkillEvaluator**](https://github.com/NVIDIA/SkillEvaluator) | ⭐ 4,851 | `Python` | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compat... |
 | [**harness/drone-cli**](https://github.com/harness/drone-cli) | ⭐ 437 | `Go` | Command Line Tools for Drone CI — continuous delivery and integration pipelines. |
 | [**cloudposse/build-harness**](https://github.com/cloudposse/build-harness) | ⭐ 369 | `Makefile` | Collection of Makefiles to facilitate building Golang projects, Dockerfiles, Helm charts, and more. |
 | [**harness/harness-cd-community**](https://github.com/harness/harness-cd-community) | ⭐ 212 | `Shell` | Harness CD Community Edition — modern self-service continuous delivery solution for Kubernetes and cloud-native apps. |
-| [**fullsend-ai/fullsend**](https://github.com/fullsend-ai/fullsend) | ⭐ 192 | `Go` | On the path to fully autonomous agentic engineering |
+| [**fullsend-ai/fullsend**](https://github.com/fullsend-ai/fullsend) | ⭐ 193 | `Go` | On the path to fully autonomous agentic engineering |
 | [**harness/mcp-server**](https://github.com/harness/mcp-server) | ⭐ 120 | `TypeScript` | Official Harness MCP server — Model Context Protocol integration for Harness platform. |
 | [**harness/developer-hub**](https://github.com/harness/developer-hub) | ⭐ 82 | `HTML` | Harness Developer Hub — official documentation and resources. |
 | [**harness/terraform-provider-harness**](https://github.com/harness/terraform-provider-harness) | ⭐ 49 | `Go` | Terraform provider for provisioning Harness resources. |
@@ -403,21 +405,21 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**EleutherAI/lm-evaluation-harness**](https://github.com/EleutherAI/lm-evaluation-harness) | ⭐ 14,601 | `Python` | A framework for few-shot evaluation of language models — the gold standard for LLM benchmarking. |
-| [**CyberStrikeus/CyberStrike**](https://github.com/CyberStrikeus/CyberStrike) | ⭐ 4,020 | `TypeScript` | Open-source AI-augmented offensive security harness. 13+ autonomous agents, 150+ LLM providers, 5,300+ models, 7,600+... |
-| [**stanford-iris-lab/meta-harness-tbench2-artifact**](https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact) | ⭐ 1,265 | `Python` | Meta-Harness: 76.4% on Terminal-Bench 2.0 (Claude Opus 4.6) — state-of-the-art agent evaluation. |
+| [**EleutherAI/lm-evaluation-harness**](https://github.com/EleutherAI/lm-evaluation-harness) | ⭐ 14,610 | `Python` | A framework for few-shot evaluation of language models — the gold standard for LLM benchmarking. |
+| [**CyberStrikeus/CyberStrike**](https://github.com/CyberStrikeus/CyberStrike) | ⭐ 4,090 | `TypeScript` | Open-source AI-augmented offensive security harness. 13+ autonomous agents, 150+ LLM providers, 5,300+ models, 7,600+... |
+| [**stanford-iris-lab/meta-harness-tbench2-artifact**](https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact) | ⭐ 1,267 | `Python` | Meta-Harness: 76.4% on Terminal-Bench 2.0 (Claude Opus 4.6) — state-of-the-art agent evaluation. |
 | [**bigcode-project/bigcode-evaluation-harness**](https://github.com/bigcode-project/bigcode-evaluation-harness) | ⭐ 1,063 | `Python` | Framework for the evaluation of autoregressive code generation language models. |
-| [**claw-eval/claw-eval**](https://github.com/claw-eval/claw-eval) | ⭐ 966 | `Python` | Claw-Eval is an evaluation harness for evaluating LLM as agents. All tasks verified by humans. |
+| [**claw-eval/claw-eval**](https://github.com/claw-eval/claw-eval) | ⭐ 968 | `Python` | Claw-Eval is an evaluation harness for evaluating LLM as agents. All tasks verified by humans. |
 | [**suyoumo/OpenClawProBench**](https://github.com/suyoumo/OpenClawProBench) | ⭐ 829 | `Python` | Live-first benchmark harness for evaluating LLM agents in the OpenClaw runtime with deterministic grading. |
 | [**suyoumo/ClawProBench**](https://github.com/suyoumo/ClawProBench) | ⭐ 829 | `Python` | ClawProBench is a live-first benchmark harness for evaluating LLM agents   in the OpenClaw runtime with deterministic... |
 | [**allenai/vla-evaluation-harness**](https://github.com/allenai/vla-evaluation-harness) | ⭐ 687 | `Python` | One framework to evaluate any VLA model on any robot simulation benchmark. |
 | [**claws-lab/XLingEval**](https://github.com/claws-lab/XLingEval) | ⭐ 408 | `Python` | Code and Resources for the paper, "Better to Ask in English: Cross-Lingual Evaluation of Large Language Models for He... |
-| [**responsibleai/ASSERT**](https://github.com/responsibleai/ASSERT) | ⭐ 372 | `Python` | Requirement-driven evaluation harness for AI agents and LLM applications. Generate behavior-specific test cases, run ... |
+| [**responsibleai/ASSERT**](https://github.com/responsibleai/ASSERT) | ⭐ 373 | `Python` | Requirement-driven evaluation harness for AI agents and LLM applications. Generate behavior-specific test cases, run ... |
 | [**google-deepmind/gbench**](https://github.com/google-deepmind/gbench) | ⭐ 339 | `Python` | Evaluation, serving performance, and release-readiness benchmark harness for Gemma and open-weights LLMs. |
 | [**ZubinGou/math-evaluation-harness**](https://github.com/ZubinGou/math-evaluation-harness) | ⭐ 278 | `Python` | Simple toolkit for benchmarking LLMs on mathematical reasoning tasks. |
 | [**xiaobright/modeltest**](https://github.com/xiaobright/modeltest) | ⭐ 255 | `Python` | Personal LLM engineering-maintenance evaluation harness (V4.1b, frozen). Not a public benchmark. |
 | [**vvt004/speech-eval-arena**](https://github.com/vvt004/speech-eval-arena) | ⭐ 221 | `Python` | A small CLI harness for evaluating speech LLMs and ASR models on standard benchmarks (LibriSpeech, FLEURS, VoxPopuli). |
-| [**SergiioB/intel-arc-pro-b70-inference-cookbook**](https://github.com/SergiioB/intel-arc-pro-b70-inference-cookbook) | ⭐ 214 | `Python` | Open recipes, engine patches, and benchmark harnesses for LLM inference on Intel Arc Pro B60/B70 (Battlemage, Xe2). M... |
+| [**SergiioB/intel-arc-pro-b70-inference-cookbook**](https://github.com/SergiioB/intel-arc-pro-b70-inference-cookbook) | ⭐ 216 | `Python` | Open recipes, engine patches, and benchmark harnesses for LLM inference on Intel Arc Pro B60/B70 (Battlemage, Xe2). M... |
 | [**EuroEval/EuroEval**](https://github.com/EuroEval/EuroEval) | ⭐ 206 | `Python` | The robust European language model benchmark. |
 | [**scoootscooob/clawbench**](https://github.com/scoootscooob/clawbench) | ⭐ 141 | `Python` | The agent benchmark that scores the full stack — harness, config, and model — not just the LLM. Trace-based scoring, ... |
 | [**openclaw/clawbench**](https://github.com/openclaw/clawbench) | ⭐ 141 | `Python` | The agent benchmark that scores the full stack — harness, config, and model — not just the LLM. Trace-based scoring, ... |
@@ -435,12 +437,12 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**project-etalon/etalon**](https://github.com/project-etalon/etalon) | ⭐ 87 | `Python` | LLM Serving Performance Evaluation Harness |
 | [**Beomi/ko-lm-evaluation-harness**](https://github.com/Beomi/ko-lm-evaluation-harness) | ⭐ 81 | `Python` | Korean LM evaluation harness — forked from EleutherAI's framework. |
 | [**pfnet-research/japanese-lm-fin-harness**](https://github.com/pfnet-research/japanese-lm-fin-harness) | ⭐ 80 | `Shell` | Japanese Language Model Financial Evaluation Harness. |
+| [**john-rocky/apple-silicon-llm-bench**](https://github.com/john-rocky/apple-silicon-llm-bench) | ⭐ 79 | `Python` | Reproducible on-device LLM benchmarks for Apple Silicon (iPhone 17 Pro, M4 Max): Apple Core AI, MLX, llama.cpp, LiteR... |
 | [**HealthRex/PhysicianBench**](https://github.com/HealthRex/PhysicianBench) | ⭐ 78 | `Python` | The benchmark tasks and evaluation harness for "PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments". |
-| [**john-rocky/apple-silicon-llm-bench**](https://github.com/john-rocky/apple-silicon-llm-bench) | ⭐ 78 | `Python` | Reproducible on-device LLM benchmarks for Apple Silicon (iPhone 17 Pro, M4 Max): Apple Core AI, MLX, llama.cpp, LiteR... |
 | [**ServiceNow/AU-Harness**](https://github.com/ServiceNow/AU-Harness) | ⭐ 75 | `Python` | Comprehensive framework to test audio comprehension of Large Audio Language Models. |
 | [**HowieHwong/sde-harness**](https://github.com/HowieHwong/sde-harness) | ⭐ 66 | `Python` | SDE-Harness: Scientific Discovery Evaluation Framework for AI systems. |
 | [**diohabara/pychd**](https://github.com/diohabara/pychd) | ⭐ 55 | `Python` | Python .pyc decompiler (3.0–3.14) with a contamination-aware benchmark harness. Rule-only pass + one Codex call per m... |
-| [**InternScience/ResearchHarness**](https://github.com/InternScience/ResearchHarness) | ⭐ 53 | `Python` | A lightweight, general-purpose harness for tool-using LLM agents, fair benchmark evaluation, harness baselines, and p... |
+| [**InternScience/ResearchHarness**](https://github.com/InternScience/ResearchHarness) | ⭐ 54 | `Python` | A lightweight, general-purpose harness for tool-using LLM agents, fair benchmark evaluation, harness baselines, and p... |
 
 ---
 
@@ -450,32 +452,32 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**walkinglabs/learn-harness-engineering**](https://github.com/walkinglabs/learn-harness-engineering) | ⭐ 26,931 | `TypeScript` | Harness engineering official style beginner tutorial, from 0 to 1. |
-| [**liyupi/ai-guide**](https://github.com/liyupi/ai-guide) | ⭐ 22,692 | `JavaScript` | 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude）、最新 AI 资讯、Prompt 提示词大全、AI... |
+| [**walkinglabs/learn-harness-engineering**](https://github.com/walkinglabs/learn-harness-engineering) | ⭐ 26,973 | `TypeScript` | Harness engineering official style beginner tutorial, from 0 to 1. |
+| [**liyupi/ai-guide**](https://github.com/liyupi/ai-guide) | ⭐ 22,712 | `JavaScript` | 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude）、最新 AI 资讯、Prompt 提示词大全、AI... |
 | [**deusyu/harness-engineering**](https://github.com/deusyu/harness-engineering) | ⭐ 6,345 |  | Harness Engineering learning guide — from conceptual understanding to independent practice. |
-| [**wquguru/harness-books**](https://github.com/wquguru/harness-books) | ⭐ 3,270 | `Python` | Harness engineering books and reference materials. |
+| [**wquguru/harness-books**](https://github.com/wquguru/harness-books) | ⭐ 3,272 | `Python` | Harness engineering books and reference materials. |
 | [**Chachamaru127/claude-code-harness**](https://github.com/Chachamaru127/claude-code-harness) | ⭐ 3,239 | `Shell` | Claude Code Dedicated Development Harness — Achieving High-Quality Development Through an Autonomous Plan-Work-Review... |
-| [**lopopolo/harness-engineering**](https://github.com/lopopolo/harness-engineering) | ⭐ 2,777 | `Python` | 🐎 Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering |
-| [**ZhangHanDong/harness-engineering-from-cc-to-ai-coding**](https://github.com/ZhangHanDong/harness-engineering-from-cc-to-ai-coding) | ⭐ 1,512 | `HTML` | Harness Engineering: From Claude Code source code to AI Coding — deep-dive tutorial. |
+| [**lopopolo/harness-engineering**](https://github.com/lopopolo/harness-engineering) | ⭐ 2,780 | `Python` | 🐎 Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering |
+| [**ZhangHanDong/harness-engineering-from-cc-to-ai-coding**](https://github.com/ZhangHanDong/harness-engineering-from-cc-to-ai-coding) | ⭐ 1,514 | `HTML` | Harness Engineering: From Claude Code source code to AI Coding — deep-dive tutorial. |
 | [**revfactory/harness-100**](https://github.com/revfactory/harness-100) | ⭐ 1,332 |  | 100 harness engineering patterns and examples. |
-| [**china-qijizhifeng/agentic-harness-engineering**](https://github.com/china-qijizhifeng/agentic-harness-engineering) | ⭐ 997 | `Python` | Agentic Harness Engineering |
-| [**nexu-io/harness-engineering-guide**](https://github.com/nexu-io/harness-engineering-guide) | ⭐ 723 | `TypeScript` | 🔧 The open guide to Harness Engineering — concepts, tutorials, papers, tools, and resources for building and managing... |
-| [**IsuruMaduranga/harness-engineering-101**](https://github.com/IsuruMaduranga/harness-engineering-101) | ⭐ 674 | `Python` | Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body. |
+| [**china-qijizhifeng/agentic-harness-engineering**](https://github.com/china-qijizhifeng/agentic-harness-engineering) | ⭐ 998 | `Python` | Agentic Harness Engineering |
+| [**nexu-io/harness-engineering-guide**](https://github.com/nexu-io/harness-engineering-guide) | ⭐ 724 | `TypeScript` | 🔧 The open guide to Harness Engineering — concepts, tutorials, papers, tools, and resources for building and managing... |
+| [**IsuruMaduranga/harness-engineering-101**](https://github.com/IsuruMaduranga/harness-engineering-101) | ⭐ 675 | `Python` | Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body. |
 | [**keli-wen/agentic-harness-patterns-skill**](https://github.com/keli-wen/agentic-harness-patterns-skill) | ⭐ 312 |  | Agent skill for harness engineering — memory, permissions, context engineering, multi-agent coordination. |
-| [**Nicolepcx/harness_engineering**](https://github.com/Nicolepcx/harness_engineering) | ⭐ 198 | `Jupyter Notebook` | This is the corresponding code for the O'Reilly book: Harness Engineering |
+| [**Nicolepcx/harness_engineering**](https://github.com/Nicolepcx/harness_engineering) | ⭐ 199 | `Jupyter Notebook` | This is the corresponding code for the O'Reilly book: Harness Engineering |
 | [**yeasy/harness_engineering_guide**](https://github.com/yeasy/harness_engineering_guide) | ⭐ 164 | `Python` | 智能体 = 大模型 + Harness。深入剖析 Harness 工程原理、设计、实现与实践！ |
-| [**Hendrixer/harness-engineering**](https://github.com/Hendrixer/harness-engineering) | ⭐ 136 | `TypeScript` |  |
+| [**Hendrixer/harness-engineering**](https://github.com/Hendrixer/harness-engineering) | ⭐ 138 | `TypeScript` |  |
 | [**lazyFrogLOL/Harness_Engineering**](https://github.com/lazyFrogLOL/Harness_Engineering) | ⭐ 129 | `Python` | Harness Engineering agent tutorial — practical learning for agentic development. |
 | [**revfactory/harness-engineering-with-cc**](https://github.com/revfactory/harness-engineering-with-cc) | ⭐ 129 | `HTML` |  |
 | [**jrenaldi79/harness-engineering**](https://github.com/jrenaldi79/harness-engineering) | ⭐ 127 | `JavaScript` | Context engineering for coding agents — CLAUDE.md templates, mechanical enforcement, and a field guide to 20+ best pr... |
 | [**OdradekAI/harness-engineering-guide**](https://github.com/OdradekAI/harness-engineering-guide) | ⭐ 126 | `PowerShell` | Personal directory of skills covering agent-skills, ai-coding, claude-code, harness-engineering, and opencode. |
 | [**alchaincyf/harness-engineering-orange-book**](https://github.com/alchaincyf/harness-engineering-orange-book) | ⭐ 117 |  | Harness Engineering · 橙皮书系列 · AI Agent 缰绳工程学实战指南 |
 | [**alchemiststudiosDOTai/harness-engineering**](https://github.com/alchemiststudiosDOTai/harness-engineering) | ⭐ 105 | `Shell` | Shortcuts, automation, hacks and overall productivity with code agents like claude code, codex, and other harness. |
-| [**10xChengTu/harness-engineering**](https://github.com/10xChengTu/harness-engineering) | ⭐ 103 |  | Set up and improve harness engineering (AGENTS.md, docs/, lint rules, eval systems, project-level prompt engineering)... |
+| [**10xChengTu/harness-engineering**](https://github.com/10xChengTu/harness-engineering) | ⭐ 104 |  | Set up and improve harness engineering (AGENTS.md, docs/, lint rules, eval systems, project-level prompt engineering)... |
 | [**lipingtababa/harness-engineering-playbook**](https://github.com/lipingtababa/harness-engineering-playbook) | ⭐ 100 | `HTML` | Practical framework to ship quality software with AI agents in team environments. |
 | [**coleam00/harness-engineering-demo**](https://github.com/coleam00/harness-engineering-demo) | ⭐ 99 | `Python` |  |
 | [**kennethlaw325/awesome-llm-knowledge-systems**](https://github.com/kennethlaw325/awesome-llm-knowledge-systems) | ⭐ 97 | `HTML` | The Map Everyone's Missing: LLM Knowledge Engineering in 2026 — First unified guide connecting RAG, Context Engineeri... |
-| [**udacity/cd15315-Claude-AI-Engineer-Harness-Engineering**](https://github.com/udacity/cd15315-Claude-AI-Engineer-Harness-Engineering) | ⭐ 92 | `Python` | cd15315-Anthropic-Engineer-Harness Engineering |
+| [**udacity/cd15315-Claude-AI-Engineer-Harness-Engineering**](https://github.com/udacity/cd15315-Claude-AI-Engineer-Harness-Engineering) | ⭐ 94 | `Python` | cd15315-Anthropic-Engineer-Harness Engineering |
 | [**Horace-Maxwell/Harness_Engineering_Regression_Copilot**](https://github.com/Horace-Maxwell/Harness_Engineering_Regression_Copilot) | ⭐ 82 | `JavaScript` | Failure-first AI regression testing CLI for turning AI failures into local regression assets and PR gates. 把真实 AI 失败快... |
 | [**toy-crane/harness-engineering-template**](https://github.com/toy-crane/harness-engineering-template) | ⭐ 78 | `Python` |  |
 | [**ChaoYue0307/awesome-loop-engineering**](https://github.com/ChaoYue0307/awesome-loop-engineering) | ⭐ 63 | `Python` | Loop Engineering: a curated field guide to designing recurring AI agent and coding-agent loops — patterns, loop contr... |
@@ -489,7 +491,7 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**Agents-Zone/harness-engineering-playbook**](https://github.com/Agents-Zone/harness-engineering-playbook) | ⭐ 34 | `HTML` | Harness Engineering Playbook |
 | [**significantfrank/HarnessEngineering**](https://github.com/significantfrank/HarnessEngineering) | ⭐ 34 | `Java` |  |
 | [**stone16/harness-engineering-skills**](https://github.com/stone16/harness-engineering-skills) | ⭐ 33 | `Shell` | Run AI coding agents unattended for hours and ship PRs worth merging. Cybernetics-based multi-agent orchestration + c... |
-| [**HsienW/gun-harness-engineering**](https://github.com/HsienW/gun-harness-engineering) | ⭐ 32 |  | Curated knowledge, design principles, and architectural mental models for AI Agent Harness for business engineering. |
+| [**HsienW/gun-harness-engineering**](https://github.com/HsienW/gun-harness-engineering) | ⭐ 33 |  | Curated knowledge, design principles, and architectural mental models for AI Agent Harness for business engineering. |
 | [**Nicolepcx/ACM_harness_engineering_tech_talk**](https://github.com/Nicolepcx/ACM_harness_engineering_tech_talk) | ⭐ 30 | `Python` |  |
 | [**martinsson/harness-engineering-kata**](https://github.com/martinsson/harness-engineering-kata) | ⭐ 28 | `Java` | Practice basic harness engineering for agentic development |
 | [**grahamhelton/harness-engineering-workshop-book**](https://github.com/grahamhelton/harness-engineering-workshop-book) | ⭐ 28 |  | Standalone mdBook source for the harness engineering workshop |
@@ -511,133 +513,134 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | ⭐ 317,352 | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first developmen... |
-| [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ⭐ 111,232 | `TypeScript` | 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your... |
-| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | ⭐ 58,415 | `Go` | Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines ... |
-| [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) | ⭐ 48,248 | `Python` | Open-source super AI assistant & Agent Harness. Plans tasks, runs tools and skills, autonomously grows with memory an... |
-| [**wshobson/agents**](https://github.com/wshobson/agents) | ⭐ 43,261 | `Python` | Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, and Gemini CLI |
-| [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) | ⭐ 21,806 | `TypeScript` | Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Thei... |
-| [**NevaMind-AI/memU**](https://github.com/NevaMind-AI/memU) | ⭐ 14,664 | `Python` | The memory harness for proactive AI agents — structured storage, intent capture, 10x token reduction. |
-| [**MemTensor/MemOS**](https://github.com/MemTensor/MemOS) | ⭐ 12,585 | `TypeScript` | Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, w... |
-| [**mvschwarz/openrig**](https://github.com/mvschwarz/openrig) | ⭐ 9,046 | `TypeScript` | Multi-agent harness that runs Claude Code and  Codex together as one system |
-| [**osaurus-ai/osaurus**](https://github.com/osaurus-ai/osaurus) | ⭐ 8,268 | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools... |
-| [**Devin-AXIS/iPolloWork**](https://github.com/Devin-AXIS/iPolloWork) | ⭐ 7,578 | `HTML` | A next-generation, source-available AI workspace with a self-evolving agent runtime for editable code, design, presen... |
+| [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | ⭐ 317,974 | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first developmen... |
+| [**nexu-io/open-design**](https://github.com/nexu-io/open-design) | ⭐ 111,387 | `TypeScript` | 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your... |
+| [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | ⭐ 58,574 | `Go` | Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines ... |
+| [**zhayujie/CowAgent**](https://github.com/zhayujie/CowAgent) | ⭐ 48,274 | `Python` | Open-source super AI assistant & Agent Harness. Plans tasks, runs tools and skills, autonomously grows with memory an... |
+| [**wshobson/agents**](https://github.com/wshobson/agents) | ⭐ 43,312 | `Python` | Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, and Gemini CLI |
+| [**eclipse-theia/theia**](https://github.com/eclipse-theia/theia) | ⭐ 21,809 | `TypeScript` | Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Thei... |
+| [**NevaMind-AI/memU**](https://github.com/NevaMind-AI/memU) | ⭐ 14,666 | `Python` | The memory harness for proactive AI agents — structured storage, intent capture, 10x token reduction. |
+| [**MemTensor/MemOS**](https://github.com/MemTensor/MemOS) | ⭐ 12,589 | `TypeScript` | Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, w... |
+| [**mvschwarz/openrig**](https://github.com/mvschwarz/openrig) | ⭐ 9,052 | `TypeScript` | Multi-agent harness that runs Claude Code and  Codex together as one system |
+| [**osaurus-ai/osaurus**](https://github.com/osaurus-ai/osaurus) | ⭐ 8,275 | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools... |
+| [**Devin-AXIS/iPolloWork**](https://github.com/Devin-AXIS/iPolloWork) | ⭐ 7,584 | `HTML` | A next-generation, source-available AI workspace with a self-evolving agent runtime for editable code, design, presen... |
 | [**JimLiu/open-artifacts**](https://github.com/JimLiu/open-artifacts) | ⭐ 6,427 | `JavaScript` | Run Claude Design locally as an Agent Skill — Cursor, Codex, DeepSeek Harness & more. Produce polished UI mockups, pr... |
-| [**michael-denyer/pstack-claude**](https://github.com/michael-denyer/pstack-claude) | ⭐ 5,300 | `TypeScript` | Claude Code, Codex, OpenCode, Gemini, and Prime Agent versions of Poteto's pstack. Rigorous agent workflows with Curs... |
-| [**foryourhealth111-pixel/Vibe-Skills**](https://github.com/foryourhealth111-pixel/Vibe-Skills) | ⭐ 3,859 | `Python` | Vibe-Skills is an all-in-one AI skills package. It seamlessly integrates expert-level capabilities and context manage... |
-| [**gotalab/cc-sdd**](https://github.com/gotalab/cc-sdd) | ⭐ 3,794 | `TypeScript` | Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills f... |
-| [**zilliztech/memsearch**](https://github.com/zilliztech/memsearch) | ⭐ 3,005 | `Python` | Markdown-first memory system, standalone library for any AI agent — embeddings, hybrid search, long-term memory. |
-| [**jeremylongshore/tons-of-skills-marketplace**](https://github.com/jeremylongshore/tons-of-skills-marketplace) | ⭐ 2,975 | `Python` | Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package man... |
-| [**amontlabs/lcu**](https://github.com/amontlabs/lcu) | ⭐ 2,614 | `Python` | Codex computer use, decoupled from the app, for usage inside any harness. |
+| [**michael-denyer/pstack-claude**](https://github.com/michael-denyer/pstack-claude) | ⭐ 5,338 | `TypeScript` | Claude Code, Codex, OpenCode, Gemini, and Prime Agent versions of Poteto's pstack. Rigorous agent workflows with Curs... |
+| [**foryourhealth111-pixel/Vibe-Skills**](https://github.com/foryourhealth111-pixel/Vibe-Skills) | ⭐ 3,860 | `Python` | Vibe-Skills is an all-in-one AI skills package. It seamlessly integrates expert-level capabilities and context manage... |
+| [**gotalab/cc-sdd**](https://github.com/gotalab/cc-sdd) | ⭐ 3,798 | `TypeScript` | Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills f... |
+| [**zilliztech/memsearch**](https://github.com/zilliztech/memsearch) | ⭐ 3,012 | `Python` | Markdown-first memory system, standalone library for any AI agent — embeddings, hybrid search, long-term memory. |
+| [**jeremylongshore/tons-of-skills-marketplace**](https://github.com/jeremylongshore/tons-of-skills-marketplace) | ⭐ 2,980 | `Python` | Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package man... |
+| [**amontlabs/lcu**](https://github.com/amontlabs/lcu) | ⭐ 2,615 | `Python` | Codex computer use, decoupled from the app, for usage inside any harness. |
 | [**DenisSergeevitch/agents-best-practices**](https://github.com/DenisSergeevitch/agents-best-practices) | ⭐ 2,454 |  | Provider-neutral Agent Skill for Codex, Claude Code, and agentic harness design. |
-| [**cytostack/openwolf**](https://github.com/cytostack/openwolf) | ⭐ 2,410 | `TypeScript` | Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcrip... |
-| [**codejunkie99/agentic-stack**](https://github.com/codejunkie99/agentic-stack) | ⭐ 2,321 | `Python` | One brain, many harnesses. Portable .agent/ folder (memory + skills + protocols) that plugs into Claude Code, Cursor,... |
-| [**LeoYeAI/agent-master-skills**](https://github.com/LeoYeAI/agent-master-skills) | ⭐ 2,243 | `Python` | 🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: ... |
-| [**oceanbase/powercontext**](https://github.com/oceanbase/powercontext) | ⭐ 2,043 | `Python` | A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-imp... |
-| [**vshulcz/deja-vu**](https://github.com/vshulcz/deja-vu) | ⭐ 1,745 | `Go` | Your agents already solved this. deja finds it — it indexes the sessions your coding agents already wrote to disk, mo... |
-| [**bubbuild/bub**](https://github.com/bubbuild/bub) | ⭐ 1,710 | `Python` | Bub it. Build it. A tiny agent runtime, composable with plugins. |
-| [**huytieu/COG-second-brain**](https://github.com/huytieu/COG-second-brain) | ⭐ 1,562 | `HTML` | Self-evolving second brain with 33 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification ... |
+| [**cytostack/openwolf**](https://github.com/cytostack/openwolf) | ⭐ 2,411 | `TypeScript` | Portable project memory across Claude Code, Codex and OpenCode, plus token accounting measured from harness transcrip... |
+| [**codejunkie99/agentic-stack**](https://github.com/codejunkie99/agentic-stack) | ⭐ 2,322 | `Python` | One brain, many harnesses. Portable .agent/ folder (memory + skills + protocols) that plugs into Claude Code, Cursor,... |
+| [**LeoYeAI/agent-master-skills**](https://github.com/LeoYeAI/agent-master-skills) | ⭐ 2,248 | `Python` | 🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: ... |
+| [**oceanbase/powercontext**](https://github.com/oceanbase/powercontext) | ⭐ 2,060 | `Python` | A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-imp... |
+| [**vshulcz/deja-vu**](https://github.com/vshulcz/deja-vu) | ⭐ 1,761 | `Go` | Your agents already solved this. deja finds it — it indexes the sessions your coding agents already wrote to disk, mo... |
+| [**bubbuild/bub**](https://github.com/bubbuild/bub) | ⭐ 1,711 | `Python` | Bub it. Build it. A tiny agent runtime, composable with plugins. |
+| [**huytieu/COG-second-brain**](https://github.com/huytieu/COG-second-brain) | ⭐ 1,563 | `HTML` | Self-evolving second brain with 33 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification ... |
 | [**zqiren/Orbital**](https://github.com/zqiren/Orbital) | ⭐ 1,303 | `Python` | Context is yours. Agents are replaceable. |
-| [**omdsh-dev/dsh-mnemon**](https://github.com/omdsh-dev/dsh-mnemon) | ⭐ 1,207 | `JavaScript` | Cross-agent, local-first persistent memory plugin for DeepSeek Harness (DSH), powered by Mnemon. It shares long-term ... |
-| [**withkynam/vibecode-pro-max-kit**](https://github.com/withkynam/vibecode-pro-max-kit) | ⭐ 1,179 | `JavaScript` | RIPER-5, spec-driven, context memory self-improving agent harness for Claude Code & Codex — 12 specialist agents, 31 ... |
+| [**omdsh-dev/dsh-mnemon**](https://github.com/omdsh-dev/dsh-mnemon) | ⭐ 1,212 | `JavaScript` | Cross-agent, local-first persistent memory plugin for DeepSeek Harness (DSH), powered by Mnemon. It shares long-term ... |
+| [**withkynam/vibecode-pro-max-kit**](https://github.com/withkynam/vibecode-pro-max-kit) | ⭐ 1,184 | `JavaScript` | RIPER-5, spec-driven, context memory self-improving agent harness for Claude Code & Codex — 12 specialist agents, 31 ... |
 | [**BotHarness/DeepSeekBot**](https://github.com/BotHarness/DeepSeekBot) | ⭐ 1,093 | `TypeScript` | Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple personal agents wit... |
-| [**liustack/modsearch**](https://github.com/liustack/modsearch) | ⭐ 1,077 | `TypeScript` | The web plugin for DeepSeek Harness, and the search bridge for every text-only coding agent. Ask the web or X, get st... |
+| [**liustack/modsearch**](https://github.com/liustack/modsearch) | ⭐ 1,086 | `TypeScript` | The web plugin for DeepSeek Harness, and the search bridge for every text-only coding agent. Ask the web or X, get st... |
 | [**Anionex/dsh-vision-toolkit**](https://github.com/Anionex/dsh-vision-toolkit) | ⭐ 961 | `TypeScript` | 让纯文本模型更好地做视觉任务的DeepSeek Harness插件：带意图的图片问答、长截图 OCR、UI 还原等｜DeepSeek Harness-native integration for agent-vision-toolki... |
-| [**zenstory-ai/oh-story-dsh**](https://github.com/zenstory-ai/oh-story-dsh) | ⭐ 874 | `Python` | Community plugin for DeepSeek Harness with novel, short-drama, game and video-recap workbenches. Not affiliated with ... |
-| [**kingcharleslzy-ai/DSH-Spicy**](https://github.com/kingcharleslzy-ai/DSH-Spicy) | ⭐ 862 | `TypeScript` | 完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜剪辑。 |
-| [**kitfunso/hippo-memory**](https://github.com/kitfunso/hippo-memory) | ⭐ 803 | `TypeScript` | Stop re-teaching your agent. Make your agent's memory work like a brain. Hippo is long-term memory for coding agents.... |
+| [**kingcharleslzy-ai/DSH-Spicy**](https://github.com/kingcharleslzy-ai/DSH-Spicy) | ⭐ 890 | `TypeScript` | 完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜剪辑。 |
+| [**zenstory-ai/oh-story-dsh**](https://github.com/zenstory-ai/oh-story-dsh) | ⭐ 878 | `Python` | Community plugin for DeepSeek Harness with novel, short-drama, game and video-recap workbenches. Not affiliated with ... |
+| [**kitfunso/hippo-memory**](https://github.com/kitfunso/hippo-memory) | ⭐ 805 | `TypeScript` | Stop re-teaching your agent. Make your agent's memory work like a brain. Hippo is long-term memory for coding agents.... |
 | [**FuRongJun-1999/dsh-memory**](https://github.com/FuRongJun-1999/dsh-memory) | ⭐ 781 | `Python` | 灵枢 LINGSHU · 为 AI Agent 提供可追溯、可复核的本地长期记忆，建立可信的自我。以 Markdown 保存记忆，支持分层写入复核与带证据的召回，适配 DeepSeek Harness 和其他 MCP 宿主。 |
-| [**mnemon-dev/mnemon**](https://github.com/mnemon-dev/mnemon) | ⭐ 760 | `Go` | LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works wi... |
-| [**ericrisco/rsc-harness**](https://github.com/ericrisco/rsc-harness) | ⭐ 711 | `Shell` | Describe what you want in plain language; rsc installs only the agent skills that fit — one at a time, into 17 coding... |
-| [**oxbshw/watch-skill**](https://github.com/oxbshw/watch-skill) | ⭐ 643 | `Python` | Give AI agents eyes and ears. Watch Skill turns video, audio and screen activity into timestamped, searchable evidenc... |
-| [**bruc3van/awesome-dsh-plugin-pro**](https://github.com/bruc3van/awesome-dsh-plugin-pro) | ⭐ 539 | `JavaScript` | DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选、场景分类与 Star 榜，驱动 dsh-market-pro 市场与官方发现页。Reviewed DSH plugin dir... |
+| [**mnemon-dev/mnemon**](https://github.com/mnemon-dev/mnemon) | ⭐ 764 | `Go` | LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works wi... |
+| [**ericrisco/rsc-harness**](https://github.com/ericrisco/rsc-harness) | ⭐ 714 | `Shell` | Describe what you want in plain language; rsc installs only the agent skills that fit — one at a time, into 17 coding... |
+| [**oxbshw/watch-skill**](https://github.com/oxbshw/watch-skill) | ⭐ 646 | `Python` | Give AI agents eyes and ears. Watch Skill turns video, audio and screen activity into timestamped, searchable evidenc... |
+| [**bruc3van/awesome-dsh-plugin-pro**](https://github.com/bruc3van/awesome-dsh-plugin-pro) | ⭐ 541 | `JavaScript` | DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选、场景分类与 Star 榜，驱动 dsh-market-pro 市场与官方发现页。Reviewed DSH plugin dir... |
 | [**text2future/flowix**](https://github.com/text2future/flowix) | ⭐ 528 | `TypeScript` | Notes for you, Memory for your agents. / 内置 Deepseek harness Agent / 适用 办公 & 写作 & Coding |
-| [**syncable-dev/memtrace-public**](https://github.com/syncable-dev/memtrace-public) | ⭐ 515 | `Python` | Structural memory for AI coding agents. Bi-temporal graph, MCP-native, zero LLM calls. Cursor · Claude Code · Codex ·... |
+| [**syncable-dev/memtrace-public**](https://github.com/syncable-dev/memtrace-public) | ⭐ 514 | `Python` | Structural memory for AI coding agents. Bi-temporal graph, MCP-native, zero LLM calls. Cursor · Claude Code · Codex ·... |
 | [**jabrena/cursor-rules-java**](https://github.com/jabrena/cursor-rules-java) | ⭐ 470 | `Java` | A curated and opinionated collection of Skills and Agents to be used in modern SDLC workflows for Java Enterprise dev... |
 | [**alexisfox7/PRO-LONG**](https://github.com/alexisfox7/PRO-LONG) | ⭐ 466 | `Python` | Programmatic memory for long-horizon LLM agents: the harness appends everything to one log, and the agent searches it... |
+| [**arpitg1304/robotics-agent-skills**](https://github.com/arpitg1304/robotics-agent-skills) | ⭐ 451 | `Python` | Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testin... |
 | [**bybren-llc/safe-agentic-workflow**](https://github.com/bybren-llc/safe-agentic-workflow) | ⭐ 431 | `Shell` | SAW — SAFe Agentic Workflow AI Agent Harness for Multi-Agent Team Workflows. Built on SAFe methodology. |
 | [**tobihagemann/turbo**](https://github.com/tobihagemann/turbo) | ⭐ 430 | `Python` | A composable dev process for agentic coding harnesses, packaged as modular skills. Turbo has sibling editions for Cla... |
+| [**wp-a/nature-academic-search**](https://github.com/wp-a/nature-academic-search) | ⭐ 425 | `Python` | Academic Paper Search：中文科研用户的 Codex / Claude Code / DeepSeek Harness Skill + MCP；跨 CrossRef、PubMed、arXiv、OpenAlex、Eur... |
 | [**kimtth/awesome-azure-openai-llm**](https://github.com/kimtth/awesome-azure-openai-llm) | ⭐ 424 | `Python` | A curated collection of resources for 🌌 Azure OpenAI, 🦙 LLMs (+RAG, Agents). Monthly Updates. |
 | [**kimtth/azure-openai-llm-wiki**](https://github.com/kimtth/azure-openai-llm-wiki) | ⭐ 424 | `Python` | A curated collection of resources for 🌌 Azure OpenAI, 🦙 LLMs (+RAG, Agents). Monthly Updates. |
 | [**kimtth/azure-openai-llm-notes**](https://github.com/kimtth/azure-openai-llm-notes) | ⭐ 424 | `Python` | A curated collection of resources for 🌌 Azure OpenAI, 🦙 LLMs (+RAG, Agents). Monthly Updates. |
-| [**wp-a/nature-academic-search**](https://github.com/wp-a/nature-academic-search) | ⭐ 423 | `Python` | Academic Paper Search：中文科研用户的 Codex / Claude Code / DeepSeek Harness Skill + MCP；跨 CrossRef、PubMed、arXiv、OpenAlex、Eur... |
 | [**Phant0Meow/dsh-meow-memory**](https://github.com/Phant0Meow/dsh-meow-memory) | ⭐ 419 | `TypeScript` | Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules... |
 | [**aaitor/skill-video-studio**](https://github.com/aaitor/skill-video-studio) | ⭐ 411 | `HTML` | Claude Code skill for product videos: real browser capture, branded composition, and local mastering. |
-| [**mcpware/cross-code-organizer**](https://github.com/mcpware/cross-code-organizer) | ⭐ 395 | `JavaScript` | Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP... |
-| [**CodelyTV/agent-harness**](https://github.com/CodelyTV/agent-harness) | ⭐ 372 | `Shell` | Our agent harness: Skills, plugins, hooks, and utilities to improve the quality of your agent. |
-| [**shibing624/agentica**](https://github.com/shibing624/agentica) | ⭐ 369 | `Python` | Build AI agents that run for hours, not seconds. Async-first Python harness: auto context-compaction, cost budgets & ... |
+| [**mcpware/cross-code-organizer**](https://github.com/mcpware/cross-code-organizer) | ⭐ 397 | `JavaScript` | Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP... |
+| [**CodelyTV/agent-harness**](https://github.com/CodelyTV/agent-harness) | ⭐ 374 | `Shell` | Our agent harness: Skills, plugins, hooks, and utilities to improve the quality of your agent. |
+| [**shibing624/agentica**](https://github.com/shibing624/agentica) | ⭐ 371 | `Python` | Build AI agents that run for hours, not seconds. Async-first Python harness: auto context-compaction, cost budgets & ... |
 | [**omagents/omagents**](https://github.com/omagents/omagents) | ⭐ 363 | `JavaScript` | Agent toolkit for OpenCode, Codex, and DeepSeek Harness: skills, MCP, background agents, and durable job tracking |
-| [**alaliqing/claude-paper**](https://github.com/alaliqing/claude-paper) | ⭐ 360 | `Vue` | 📖 Cross-agent research paper toolkit for Claude Code, Codex, OpenCode, and DeepSeek Harness—quick summaries, deep stu... |
-| [**JordyZomer/lemmalog**](https://github.com/JordyZomer/lemmalog) | ⭐ 355 | `Rust` | A Datalog engine for LLM agent memory: stratified rules, provenance-tracked facts, incremental derivation, and an MCP... |
+| [**alaliqing/claude-paper**](https://github.com/alaliqing/claude-paper) | ⭐ 361 | `Vue` | 📖 Cross-agent research paper toolkit for Claude Code, Codex, OpenCode, and DeepSeek Harness—quick summaries, deep stu... |
+| [**JordyZomer/lemmalog**](https://github.com/JordyZomer/lemmalog) | ⭐ 356 | `Rust` | A Datalog engine for LLM agent memory: stratified rules, provenance-tracked facts, incremental derivation, and an MCP... |
 | [**aayoawoyemi/Ori-Mnemos**](https://github.com/aayoawoyemi/Ori-Mnemos) | ⭐ 341 | `TypeScript` | Local-first persistent agentic memory powered by Recursive Memory Harness (RMH). Open source must win. |
 | [**ThibautMelen/agentic-ai-systems**](https://github.com/ThibautMelen/agentic-ai-systems) | ⭐ 335 |  | 🐔 Agentic systems explained with chickens — the 2024 taxonomy + the 2026 canon (context engineering, skills, MCP, har... |
-| [**AaravKashyap12/advise-project-approach**](https://github.com/AaravKashyap12/advise-project-approach) | ⭐ 331 | `Python` | A portable project-planning skill for Codex, Claude Code, pi, Hermes, and Agent Skills-compatible harnesses. Evidence... |
+| [**AaravKashyap12/advise-project-approach**](https://github.com/AaravKashyap12/advise-project-approach) | ⭐ 332 | `Python` | A portable project-planning skill for Codex, Claude Code, pi, Hermes, and Agent Skills-compatible harnesses. Evidence... |
 | [**Signet-AI/signetai**](https://github.com/Signet-AI/signetai) | ⭐ 322 | `TypeScript` | Local-first identity, memory, and secrets for AI agents. Portable state across models and harnesses. |
+| [**tencentmusic/modus**](https://github.com/tencentmusic/modus) | ⭐ 294 | `Python` | 从需求澄清到可信交付的 Agent 编程 Harness 工程框架 |
+| [**modusensus/dsh-mneme**](https://github.com/modusensus/dsh-mneme) | ⭐ 273 | `JavaScript` | Structured memory engine for DeepSeek Harness. Offline semantic search, entity-attribute-timeline, autoDream self-con... |
+| [**slow-stack/dsh-mneme**](https://github.com/slow-stack/dsh-mneme) | ⭐ 273 | `JavaScript` | 🧠 The memory that dreams — cross-session memory for DeepSeek Harness. Offline & private, auto-consolidates in its sle... |
+| [**slow-stack/mneme**](https://github.com/slow-stack/mneme) | ⭐ 273 | `JavaScript` | 🧠 The memory that dreams — cross-session memory for DeepSeek Harness. Offline & private, auto-consolidates in its sle... |
 | [**loulanyue/awesome-claude-notes**](https://github.com/loulanyue/awesome-claude-notes) | ⭐ 271 | `JavaScript` | Community-maintained distribution of reusable AI coding agents, commands, skills, hooks, and cross-harness workflows. |
-| [**modusensus/dsh-mneme**](https://github.com/modusensus/dsh-mneme) | ⭐ 271 | `JavaScript` | Structured memory engine for DeepSeek Harness. Offline semantic search, entity-attribute-timeline, autoDream self-con... |
-| [**slow-stack/dsh-mneme**](https://github.com/slow-stack/dsh-mneme) | ⭐ 271 | `JavaScript` | 🧠 The memory that dreams — cross-session memory for DeepSeek Harness. Offline & private, auto-consolidates in its sle... |
-| [**slow-stack/mneme**](https://github.com/slow-stack/mneme) | ⭐ 271 | `JavaScript` | 🧠 The memory that dreams — cross-session memory for DeepSeek Harness. Offline & private, auto-consolidates in its sle... |
-| [**KalarisLabs/research-agent-skills**](https://github.com/KalarisLabs/research-agent-skills) | ⭐ 241 | `Python` | Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, exp... |
-| [**Dataojitori/horon**](https://github.com/Dataojitori/horon) | ⭐ 241 | `Python` | Executable memory & cognitive harness for AI agents. Let your agent learn, remember, and build its own guardrails. |
+| [**KalarisLabs/research-agent-skills**](https://github.com/KalarisLabs/research-agent-skills) | ⭐ 247 | `Python` | Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, exp... |
+| [**Dataojitori/horon**](https://github.com/Dataojitori/horon) | ⭐ 243 | `Python` | Executable memory & cognitive harness for AI agents. Let your agent learn, remember, and build its own guardrails. |
 | [**tigerless-labs/design-harness**](https://github.com/tigerless-labs/design-harness) | ⭐ 237 | `Python` | Feed your agent papers and half-formed ideas — it links them into a system design you can defend. Markdown keeps the ... |
-| [**Youzini-afk/Varin**](https://github.com/Youzini-afk/Varin) | ⭐ 235 | `TypeScript` | The open-source agent harness, ready out of the box and customizable in depth. Tools, context, durable execution, per... |
-| [**Astrmira/Varin**](https://github.com/Astrmira/Varin) | ⭐ 235 | `TypeScript` | The open-source agent harness, ready out of the box and customizable in depth. Tools, context, durable execution, per... |
+| [**Youzini-afk/Varin**](https://github.com/Youzini-afk/Varin) | ⭐ 237 | `TypeScript` | The open-source agent harness, ready out of the box and customizable in depth. Tools, context, durable execution, per... |
+| [**Astrmira/Varin**](https://github.com/Astrmira/Varin) | ⭐ 237 | `TypeScript` | The open-source agent harness, ready out of the box and customizable in depth. Tools, context, durable execution, per... |
 | [**pqpo/pragma**](https://github.com/pqpo/pragma) | ⭐ 234 | `TypeScript` | Build portable AI agent teams across models and harnesses, with shared memory, skills, tools, and workflows — then br... |
-| [**alexgreensh/outsourcerer**](https://github.com/alexgreensh/outsourcerer) | ⭐ 218 | `Shell` | Make the most out of your subscriptions. Delegate work to other harnesses and models, while keeping your main session... |
-| [**kingselyjoe/video-shotcraft-dsh**](https://github.com/kingselyjoe/video-shotcraft-dsh) | ⭐ 218 | `TypeScript` | 面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。 |
+| [**alexgreensh/outsourcerer**](https://github.com/alexgreensh/outsourcerer) | ⭐ 219 | `Shell` | Make the most out of your subscriptions. Delegate work to other harnesses and models, while keeping your main session... |
+| [**kingselyjoe/video-shotcraft-dsh**](https://github.com/kingselyjoe/video-shotcraft-dsh) | ⭐ 219 | `TypeScript` | 面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。 |
 | [**tinqiao-oss/engramory**](https://github.com/tinqiao-oss/engramory) | ⭐ 217 | `Python` | 通用 Agent 长期记忆层：记住的东西存成普通 markdown 文件，有大小上限的索引每次会话自动读入。支持 Claude Code、Codex、OpenClaw、Kiro 等，DeepSeek Harness（dsh）有专用插件... |
-| [**sandbaseai/sandbase-skills**](https://github.com/sandbaseai/sandbase-skills) | ⭐ 212 | `Python` | 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatib... |
-| [**kevin-hs-sohn/hipocampus**](https://github.com/kevin-hs-sohn/hipocampus) | ⭐ 211 | `JavaScript` | Drop-in memory harness for AI agents — 3-tier memory, compaction tree, hybrid search. One command to set up. Works wi... |
-| [**tencentmusic/modus**](https://github.com/tencentmusic/modus) | ⭐ 201 | `Python` | 从需求澄清到可信交付的 Agent 编程 Harness 工程框架 |
+| [**sandbaseai/sandbase-skills**](https://github.com/sandbaseai/sandbase-skills) | ⭐ 213 | `Python` | 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatib... |
+| [**kevin-hs-sohn/hipocampus**](https://github.com/kevin-hs-sohn/hipocampus) | ⭐ 212 | `JavaScript` | Drop-in memory harness for AI agents — 3-tier memory, compaction tree, hybrid search. One command to set up. Works wi... |
+| [**keli-wen/cospan**](https://github.com/keli-wen/cospan) | ⭐ 206 | `JavaScript` | Unified orchestration across coding agents — connect Antigravity, Codex, Claude Code, and DeepSeek Harness through on... |
 | [**modelscope/ultron**](https://github.com/modelscope/ultron) | ⭐ 199 | `Python` | Ultron: Collective Intelligence System — Shared Memories, Skills, and Harnesses Across Every Agent |
-| [**serradura/okf-gem**](https://github.com/serradura/okf-gem) | ⭐ 194 | `Ruby` | okf-gem: The complete OKF harness (skills + CLI + server) |
-| [**ianhequn/agent-home-robot-hub**](https://github.com/ianhequn/agent-home-robot-hub) | ⭐ 193 | `HTML` | Embodied Feedback Harness v0.1 and sensor-onboarding Skill for a ROS 2 embodied home robot project |
-| [**keli-wen/cospan**](https://github.com/keli-wen/cospan) | ⭐ 191 | `JavaScript` | Unified orchestration across coding agents — connect Antigravity, Codex, Claude Code, and DeepSeek Harness through on... |
-| [**MiaoQichuan/new-litigation-visualization**](https://github.com/MiaoQichuan/new-litigation-visualization) | ⭐ 182 | `Python` | 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集：把凌乱的诉讼图重画成能进材料的图，或直接读案件材料画准一张时间轴。Claude Skill / DeepSeek Harness 通用。 |
-| [**DerekYRC/mini-claude-code**](https://github.com/DerekYRC/mini-claude-code) | ⭐ 179 | `Java` | mini-claude-code: a simplified Java Claude Code agent distilling core Agent Harness mechanisms. Features: Agent Loop,... |
-| [**avenoxai/avenoxskills**](https://github.com/avenoxai/avenoxskills) | ⭐ 170 | `Shell` | Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo re... |
+| [**serradura/okf-gem**](https://github.com/serradura/okf-gem) | ⭐ 195 | `Ruby` | okf-gem: The complete OKF harness (skills + CLI + server) |
+| [**ianhequn/agent-home-robot-hub**](https://github.com/ianhequn/agent-home-robot-hub) | ⭐ 194 | `HTML` | Embodied Feedback Harness v0.1 and sensor-onboarding Skill for a ROS 2 embodied home robot project |
+| [**MiaoQichuan/new-litigation-visualization**](https://github.com/MiaoQichuan/new-litigation-visualization) | ⭐ 185 | `Python` | 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集：把凌乱的诉讼图重画成能进材料的图，或直接读案件材料画准一张时间轴。Claude Skill / DeepSeek Harness 通用。 |
+| [**DerekYRC/mini-claude-code**](https://github.com/DerekYRC/mini-claude-code) | ⭐ 178 | `Java` | mini-claude-code: a simplified Java Claude Code agent distilling core Agent Harness mechanisms. Features: Agent Loop,... |
+| [**avenoxai/avenoxskills**](https://github.com/avenoxai/avenoxskills) | ⭐ 175 | `Shell` | Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo re... |
 | [**JingHao-Leon/dsh-alpha-desk**](https://github.com/JingHao-Leon/dsh-alpha-desk) | ⭐ 170 | `Python` | Alpha Desk — a deepseek-harness (dsh) skill pack that turns an agent session into a compliance-first AI investment de... |
 | [**xiincs/claude-code-vision-skill**](https://github.com/xiincs/claude-code-vision-skill) | ⭐ 169 | `Python` | 为 Claude Code 赋能多模态视觉能力，支持豆包、通义千问、GPT-4o 等模型，用于截图 / UI / 图表分析；适配 DeepSeek 等无视觉底座，搭配 browser-harness 可做前端布局自动化检查。 |
 | [**jemshit/save-session**](https://github.com/jemshit/save-session) | ⭐ 167 | `Python` | Save, list, and resume AI coding-agent sessions by project title — one ledger per harness: Pi, Claude Code, Codex, An... |
-| [**zilliztech/mfs**](https://github.com/zilliztech/mfs) | ⭐ 160 | `Python` | A context harness for AI agents: all your scattered context — code, memory, docs, databases, SaaS — in one searchable... |
-| [**sheawinkler/ContextLattice**](https://github.com/sheawinkler/ContextLattice) | ⭐ 156 | `Go` | The local-first intelligence layer that gives AI agents durable continuity, explainable retrieval, portable context, ... |
-| [**dmae97/oh-my-kimichan**](https://github.com/dmae97/oh-my-kimichan) | ⭐ 155 | `TypeScript` | Production-ready multi-agent orchestration harness for Kimi Code CLI (K2.6): worktree team runtime, DAG/ensemble plan... |
-| [**dmae97/oh-my-kimi**](https://github.com/dmae97/oh-my-kimi) | ⭐ 155 | `TypeScript` | Production-ready multi-agent orchestration harness for Kimi Code CLI (K2.6): worktree team runtime, DAG/ensemble plan... |
+| [**zilliztech/mfs**](https://github.com/zilliztech/mfs) | ⭐ 162 | `Python` | A context harness for AI agents: all your scattered context — code, memory, docs, databases, SaaS — in one searchable... |
+| [**sheawinkler/ContextLattice**](https://github.com/sheawinkler/ContextLattice) | ⭐ 158 | `Go` | The local-first intelligence layer that gives AI agents durable continuity, explainable retrieval, portable context, ... |
+| [**dmae97/oh-my-kimichan**](https://github.com/dmae97/oh-my-kimichan) | ⭐ 156 | `TypeScript` | Production-ready multi-agent orchestration harness for Kimi Code CLI (K2.6): worktree team runtime, DAG/ensemble plan... |
+| [**dmae97/oh-my-kimi**](https://github.com/dmae97/oh-my-kimi) | ⭐ 156 | `TypeScript` | Production-ready multi-agent orchestration harness for Kimi Code CLI (K2.6): worktree team runtime, DAG/ensemble plan... |
 | [**hwfengcs/DM-Code-Agent**](https://github.com/hwfengcs/DM-Code-Agent) | ⭐ 152 | `Python` | Local-first, auditable Python code agent. Ships its own 30-task hidden-test benchmark plus SWE-bench Verified scored ... |
 | [**PerryLink/dsh-memento**](https://github.com/PerryLink/dsh-memento) | ⭐ 147 | `JavaScript` | Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness (capability seam: ctx.memory + ... |
+| [**Viy1204/recruiting-copilot**](https://github.com/Viy1204/recruiting-copilot) | ⭐ 146 | `JavaScript` | 给 HR / 猎头的 AI 招聘工作流：岗位标准梳理、Boss直聘 + 猎聘双通道寻源初筛、市场人才盘点、简历评估、约面试、候选人台账与日报。可装成 Claude Code 插件或 DeepSeek Harness (dsh) 插件—... |
 | [**AskTheWay/dsh-auto-memory**](https://github.com/AskTheWay/dsh-auto-memory) | ⭐ 146 | `TypeScript` | Claude Code-style auto-memory plugin for DeepSeek Harness (dsh): typed memory files + MEMORY.md index auto-injected i... |
-| [**Viy1204/recruiting-copilot**](https://github.com/Viy1204/recruiting-copilot) | ⭐ 145 | `JavaScript` | 给 HR / 猎头的 AI 招聘工作流：岗位标准梳理、Boss直聘 + 猎聘双通道寻源初筛、市场人才盘点、简历评估、约面试、候选人台账与日报。可装成 Claude Code 插件或 DeepSeek Harness (dsh) 插件—... |
-| [**harness/harness-skills**](https://github.com/harness/harness-skills) | ⭐ 141 | `Shell` | A collection of structured AI agent skills that   enable Claude Code, Cursor, GitHub Copilot, and   other AI coding a... |
-| [**AI4XE/ai4ai**](https://github.com/AI4XE/ai4ai) | ⭐ 137 | `TypeScript` | Let AI manage itself — a cross-harness kit for runtime status, context renewal, self-duplication and more |
-| [**JK-Ai-Era/octopi**](https://github.com/JK-Ai-Era/octopi) | ⭐ 134 | `TypeScript` | Octopi 🐙 — The Embeddable Agent Engine |
+| [**harness/harness-skills**](https://github.com/harness/harness-skills) | ⭐ 142 | `Shell` | A collection of structured AI agent skills that   enable Claude Code, Cursor, GitHub Copilot, and   other AI coding a... |
+| [**AI4XE/ai4ai**](https://github.com/AI4XE/ai4ai) | ⭐ 138 | `TypeScript` | Let AI manage itself — a cross-harness kit for runtime status, context renewal, self-duplication and more |
+| [**JK-Ai-Era/octopi**](https://github.com/JK-Ai-Era/octopi) | ⭐ 135 | `TypeScript` | Octopi 🐙 — The Embeddable Agent Engine |
 | [**edvardgrishin27/nativeprompt**](https://github.com/edvardgrishin27/nativeprompt) | ⭐ 130 | `Python` | Проверяет промпты и файлы инструкций по официальным правилам вашей модели: Claude Fable 5.2, Opus 5.5, GPT-6.2 Astra ... |
 | [**Contexera/dsh-agent-team**](https://github.com/Contexera/dsh-agent-team) | ⭐ 126 | `TypeScript` | dsh-agent-team gives DeepSeek Harness agents that don't reset: durable Members with their own memory, notes, and skil... |
-| [**diqierjia/StrataGate-AgentMemory**](https://github.com/diqierjia/StrataGate-AgentMemory) | ⭐ 122 | `TypeScript` | Local-first cross-session memory for DeepSeek Harness (DSH): automatic capture, Event/Element cards, evidence-gated r... |
-| [**appleweiping/Oneiros**](https://github.com/appleweiping/Oneiros) | ⭐ 117 | `Python` | ONEIROS: Overnight Novelty, Executable Inquiry, and Reviewer-Orthogonal Synthesis — Closed-loop autonomous AI researc... |
+| [**diqierjia/StrataGate-AgentMemory**](https://github.com/diqierjia/StrataGate-AgentMemory) | ⭐ 123 | `TypeScript` | Local-first cross-session memory for DeepSeek Harness (DSH): automatic capture, Event/Element cards, evidence-gated r... |
+| [**appleweiping/Oneiros**](https://github.com/appleweiping/Oneiros) | ⭐ 118 | `Python` | ONEIROS: Overnight Novelty, Executable Inquiry, and Reviewer-Orthogonal Synthesis — Closed-loop autonomous AI researc... |
 | [**proteus-evolve/Proteus**](https://github.com/proteus-evolve/Proteus) | ⭐ 116 | `Python` | Self-evolution for any agent harness. Plug in. Evolve. Measure. |
+| [**Anionex/dsh-computer-use**](https://github.com/Anionex/dsh-computer-use) | ⭐ 116 | `TypeScript` | 为 DeepSeek Harness 提供电脑控制插件：新鲜 Accessibility 观测、过期状态拒绝、作用域权限与安全输入（目前支持macos）｜Accessibility-first macOS Computer Use b... |
 | [**belialberu4-oss/exo-harness-ai-pipeline**](https://github.com/belialberu4-oss/exo-harness-ai-pipeline) | ⭐ 115 | `HTML` | Claude Code AI Pipeline 2026 – PEV Framework Harness Plugin for Developers |
-| [**Anionex/dsh-computer-use**](https://github.com/Anionex/dsh-computer-use) | ⭐ 115 | `TypeScript` | 为 DeepSeek Harness 提供电脑控制插件：新鲜 Accessibility 观测、过期状态拒绝、作用域权限与安全输入（目前支持macos）｜Accessibility-first macOS Computer Use b... |
-| [**qkycir-123/dsh-run2skill**](https://github.com/qkycir-123/dsh-run2skill) | ⭐ 111 | `TypeScript` | Automatically turn successful DeepSeek Harness sessions into reusable, reviewable Agent Skills. |
+| [**qkycir-123/dsh-run2skill**](https://github.com/qkycir-123/dsh-run2skill) | ⭐ 112 | `TypeScript` | Automatically turn successful DeepSeek Harness sessions into reusable, reviewable Agent Skills. |
 | [**EliasOenal/term-cli**](https://github.com/EliasOenal/term-cli) | ⭐ 105 | `Python` | Interactive terminals for AI agents, built for what you can't --yes away. SSH+MFA, GRUB/U-Boot, debconf installers, S... |
 | [**wang1299/dsh-reforge**](https://github.com/wang1299/dsh-reforge) | ⭐ 104 | `TypeScript` | DSH-Reforge (dsh-reforge) — DeepSeek Harness plugin for traceable experience from test-verified Python bug fixes. 从有测... |
 | [**hieuphung97/dely**](https://github.com/hieuphung97/dely) | ⭐ 103 | `Shell` | Multi-harness control protocol that turns requests into approved design contracts, orchestrating isolated worker sess... |
 | [**friday-platform/friday-studio**](https://github.com/friday-platform/friday-studio) | ⭐ 102 | `TypeScript` | 🤖 AI agent harness — shareable workspaces, MCP tools, skills, memory, and cron/webhook automations. Self-hosted and t... |
-| [**0xBakeer/TandemLLM**](https://github.com/0xBakeer/TandemLLM) | ⭐ 98 | `Python` | An environment where open models work as agents: a first-level harness with routing, skills, memory and sandboxed too... |
-| [**alejandroqh/browser39**](https://github.com/alejandroqh/browser39) | ⭐ 96 | `Rust` | A headless browser for AI agents that fetches modern web pages, runs JavaScript, manages sessions, and returns token-... |
+| [**0xBakeer/TandemLLM**](https://github.com/0xBakeer/TandemLLM) | ⭐ 101 | `Python` | An environment where open models work as agents: a first-level harness with routing, skills, memory and sandboxed too... |
+| [**alejandroqh/browser39**](https://github.com/alejandroqh/browser39) | ⭐ 97 | `Rust` | A headless browser for AI agents that fetches modern web pages, runs JavaScript, manages sessions, and returns token-... |
 | [**joe960913/Jixu**](https://github.com/joe960913/Jixu) | ⭐ 95 | `TypeScript` | A durable single-Agent Harness for TypeScript with recoverable Threads, explicit side-effect boundaries, and a native... |
 | [**marikagura/kimi-core**](https://github.com/marikagura/kimi-core) | ⭐ 92 | `TypeScript` | 个人用的 agent memory OS——记忆系统 + self-drive 自主情感，内置对抗式自审 harness。内在过程需要外在标准。 |
 | [**Esonhugh/claude-code**](https://github.com/Esonhugh/claude-code) | ⭐ 90 | `JavaScript` | 想给世界留下开源安全的 Claude Code (Harness/Agent/SDK) |
-| [**escoffier-labs/brigade**](https://github.com/escoffier-labs/brigade) | ⭐ 85 | `Python` | Your agents run loops. Brigade keeps the receipts. Local control plane: share MCP, tools, and memory across harnesses... |
+| [**escoffier-labs/brigade**](https://github.com/escoffier-labs/brigade) | ⭐ 87 | `Python` | Your agents run loops. Brigade keeps the receipts. Local control plane: share MCP, tools, and memory across harnesses... |
+| [**GZX2211/dsh-Visual-Workflow**](https://github.com/GZX2211/dsh-Visual-Workflow) | ⭐ 86 | `TypeScript` | 专为 DeepSeek Harness Web GUI 打造的可视化多 Agent 工作流编排插件。公开测试版已上线！接下来会随着 DSH 的正式版上线一并发布正式版！ 1. 更新：该插件目前已对齐最新候选版 dsh v0.1.5-r... |
+| [**kenz1117/dsh-engram**](https://github.com/kenz1117/dsh-engram) | ⭐ 86 | `TypeScript` | Local-first cross-session long-term memory for DeepSeek Harness — 22 narrow tools, hybrid FTS5 + local-vector retriev... |
 | [**CheshireJCat/blender**](https://github.com/CheshireJCat/blender) | ⭐ 85 | `Python` | DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows |
 | [**Balanov/shim**](https://github.com/Balanov/shim) | ⭐ 85 | `Go` | Tiny local-first AI harness: any model, MCP and Agent Skills, natural-language CLI. Zero dependencies. MIT. |
 | [**jstanden/cerb**](https://github.com/jstanden/cerb) | ⭐ 84 | `PHP` | Shared inboxes for human + AI teams Route the work, automate it, integrate it with anything, and hand it to a person ... |
-| [**GZX2211/dsh-Visual-Workflow**](https://github.com/GZX2211/dsh-Visual-Workflow) | ⭐ 84 | `TypeScript` | 专为 DeepSeek Harness Web GUI 打造的可视化多 Agent 工作流编排插件。公开测试版已上线！接下来会随着 DSH 的正式版上线一并发布正式版！ 1. 更新：该插件目前已对齐最新候选版 dsh v0.1.5-r... |
-| [**kenz1117/dsh-engram**](https://github.com/kenz1117/dsh-engram) | ⭐ 84 | `TypeScript` | Local-first cross-session long-term memory for DeepSeek Harness — 22 narrow tools, hybrid FTS5 + local-vector retriev... |
+| [**SpaceZephyr/build-your-harness**](https://github.com/SpaceZephyr/build-your-harness) | ⭐ 83 | `Python` | 两个配套的 Agent Skill：一个搭 harness，一个给 harness 体检。标准 SKILL.md 格式，Claude Code / Codex / Cursor / OpenClaw 通用，脚本也能直接当 CLI 跑。... |
 | [**maximem-ai/maximem_synap_sdk**](https://github.com/maximem-ai/maximem_synap_sdk) | ⭐ 83 | `Python` | The memory and context-management layer for production AI agents. 95.6% on LongMemEval, 93.2% on LoCoMo, with an open... |
-| [**postmelee/hyper-waterfall**](https://github.com/postmelee/hyper-waterfall) | ⭐ 82 | `JavaScript` | A traceable, approval-driven methodology harness for AI pair programming. |
 | [**001TMF/harness-forge**](https://github.com/001TMF/harness-forge) | ⭐ 82 | `Python` | Turn Claude Code into its own Meta-Harness — a skill that evolves the scaffolding around a fixed model (memory, retri... |
 | [**TaewoooPark/Motifcode**](https://github.com/TaewoooPark/Motifcode) | ⭐ 82 | `TypeScript` | A coding agent harness built specifically for Motif-3 |
-| [**SpaceZephyr/build-your-harness**](https://github.com/SpaceZephyr/build-your-harness) | ⭐ 81 | `Python` | 两个配套的 Agent Skill：一个搭 harness，一个给 harness 体检。标准 SKILL.md 格式，Claude Code / Codex / Cursor / OpenClaw 通用，脚本也能直接当 CLI 跑。... |
+| [**postmelee/hyper-waterfall**](https://github.com/postmelee/hyper-waterfall) | ⭐ 81 | `JavaScript` | A traceable, approval-driven methodology harness for AI pair programming. |
 | [**archcore-ai/plugin**](https://github.com/archcore-ai/plugin) | ⭐ 80 | `Shell` | Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by projec... |
 | [**398894496-arch/runtime36**](https://github.com/398894496-arch/runtime36) | ⭐ 80 | `Python` | Second brain for coding agents. Seal the day, distill into Obsidian, hit that page tomorrow. Cursor, Codex, Claude Co... |
 | [**398894496-arch/DSH-KRouter**](https://github.com/398894496-arch/DSH-KRouter) | ⭐ 80 | `Python` | Second brain for coding agents. Seal the day, distill into Obsidian, hit that page tomorrow. Cursor, Codex, Claude Co... |
@@ -653,36 +656,37 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**yanauto/broco**](https://github.com/yanauto/broco) | ⭐ 65 | `JavaScript` | Let your AI coding harnesses work together — Claude Code, Codex, Cursor, Antigravity, OpenCode, and Pi. Live quotas, ... |
 | [**synthnoosh/agentic-harness-bootstrap**](https://github.com/synthnoosh/agentic-harness-bootstrap) | ⭐ 62 | `Go Template` | Boundaries, structure, and feedback loops — from a single repo scan. Agentic harness bootstrap. |
 | [**netil/oh-my-hi**](https://github.com/netil/oh-my-hi) | ⭐ 61 | `JavaScript` | 👋 Claude Code harness insights dashboard — visual catalog and token analytics for skills, agents, plugins, hooks, mem... |
-| [**maomaochong-ai/open-astravia**](https://github.com/maomaochong-ai/open-astravia) | ⭐ 59 | `TypeScript` | 开源 · 本地优先的 AI 智能体：编程与实干兼备。 自带模型密钥，内置 MCP、技能、插件、工作流、知识库以及数据库。 |
+| [**maomaochong-ai/open-astravia**](https://github.com/maomaochong-ai/open-astravia) | ⭐ 60 | `TypeScript` | 开源 · 本地优先的 AI 智能体：编程与实干兼备。 自带模型密钥，内置 MCP、技能、插件、工作流、知识库以及数据库。 |
 | [**Rick1330/ibex-harness**](https://github.com/Rick1330/ibex-harness) | ⭐ 58 | `Go` | Production-grade AI agent memory and context management platform (monorepo) |
-| [**marconae/speq-skill**](https://github.com/marconae/speq-skill) | ⭐ 56 | `Rust` | A light-weight and straightforward system for spec-driven development with Claude Code |
+| [**Wenaixi/dsh-ponytail**](https://github.com/Wenaixi/dsh-ponytail) | ⭐ 57 | `JavaScript` | DeepSeek Harness plugin: DietrichGebert/ponytail lazy senior mode & 7-rung ladder port, 6 skills with bilingual descr... |
 | [**KongFangXun/sofagent**](https://github.com/KongFangXun/sofagent) | ⭐ 56 | `TypeScript` | FDE Harness: audit-first governance for AI coding agents — 24 rules, HMAC chain, snapshot rollback (80 tools, 13 plug... |
-| [**Wenaixi/dsh-ponytail**](https://github.com/Wenaixi/dsh-ponytail) | ⭐ 56 | `JavaScript` | DeepSeek Harness plugin: DietrichGebert/ponytail lazy senior mode & 7-rung ladder port, 6 skills with bilingual descr... |
+| [**MarioMagdy/foreman**](https://github.com/MarioMagdy/foreman) | ⭐ 56 | `Python` | Turn an agreed plan into milestones, stages and gates, built by delegated coding agents and reviewed by you. Works in... |
+| [**ZLHad/OpenVideoHarness**](https://github.com/ZLHad/OpenVideoHarness) | ⭐ 56 | `JavaScript` | A video harness work platform for Agents such as Claude or Codex: the agent writes the code that renders the film, ch... |
 | [**Gabriel-Operator/domain-specific-agent-harness-spec**](https://github.com/Gabriel-Operator/domain-specific-agent-harness-spec) | ⭐ 56 | `MDX` | An open format for packaging a complete AI persona as a portable, version-controlled folder. Built on Agent Skills. |
+| [**marconae/speq-skill**](https://github.com/marconae/speq-skill) | ⭐ 55 | `Rust` | A light-weight and straightforward system for spec-driven development with Claude Code |
 | [**lna-lab/distill-kura**](https://github.com/lna-lab/distill-kura) | ⭐ 55 | `Python` | 蒸留蔵 — distilled long-term memory for agents: recall by meaning, writing gated by evidence, one kura per agent mode. S... |
 | [**alienzhou/html-workbench**](https://github.com/alienzhou/html-workbench) | ⭐ 55 | `HTML` | Local visual editor for existing HTML, with interactive previews and AI collaboration. Available as a DeepSeek Harnes... |
 | [**rockbenben/ai-job-search-cn**](https://github.com/rockbenben/ai-job-search-cn) | ⭐ 55 | `Python` | 一条命令搜猎聘、BOSS、智联、前程无忧，按学历、薪资与经历筛岗，备好投递话术；也能审简历、准备面试和谈薪。支持 WorkBuddy、Claude Code、Codex、DeepSeek Harness、Qoder 等工具，资料保存在... |
-| [**ZLHad/OpenVideoHarness**](https://github.com/ZLHad/OpenVideoHarness) | ⭐ 55 | `JavaScript` | A video harness work platform for Agents such as Claude or Codex: the agent writes the code that renders the film, ch... |
 | [**V-Songbird/hush**](https://github.com/V-Songbird/hush) | ⭐ 54 | `JavaScript` | 🤫 Token-lean sessions at the harness level. An easy to grasp output style, output-shrinking hooks, and log compressio... |
 | [**nicremo/dsh-cli**](https://github.com/nicremo/dsh-cli) | ⭐ 54 | `JavaScript` | Let Claude Code, Codex, OpenCode, Pi and other agents run DeepSeek Harness (dsh) sessions in parallel: research batch... |
-| [**MarioMagdy/foreman**](https://github.com/MarioMagdy/foreman) | ⭐ 54 | `Python` | Turn an agreed plan into milestones, stages and gates, built by delegated coding agents and reviewed by you. Works in... |
+| [**reply-team/jason-ai**](https://github.com/reply-team/jason-ai) | ⭐ 54 | `C#` | Jason AI: an AI SDR harness. The runtime's source, the skills, plugins, contracts, install path and releases. |
 | [**hanshanyike/dsh-yolo**](https://github.com/hanshanyike/dsh-yolo) | ⭐ 52 | `TypeScript` | 把对话里说过的重要事情，变成持续可跟进的计划。  为 deepseek-harness 打造的个人助手：从对话中整理事项、跟踪变化，并在需要时提醒你。 |
 | [**RichmondAlake/agent_harness_course**](https://github.com/RichmondAlake/agent_harness_course) | ⭐ 52 | `Jupyter Notebook` | Technical companion to the O'Reilly Harness Engineering for AI Agents workshop |
 | [**anycap-ai/anycap**](https://github.com/anycap-ai/anycap) | ⭐ 51 | `Shell` | The capability harness for AI agents. Skills over SDKs. |
-| [**reply-team/jason-ai**](https://github.com/reply-team/jason-ai) | ⭐ 51 | `C#` | Jason AI: an AI SDR harness. The runtime's source, the skills, plugins, contracts, install path and releases. |
 | [**skyf0xx/hedgehog**](https://github.com/skyf0xx/hedgehog) | ⭐ 50 | `JavaScript` | HEDGEHOG codes Cleaner, Faster and with Fewer Tokens. Hedgehog's AI-driven development builds a task dependency graph... |
-| [**Imzl-zl/dsh-toolbox-ui**](https://github.com/Imzl-zl/dsh-toolbox-ui) | ⭐ 49 | `JavaScript` | Toolbox panel for DeepSeek Harness Web: MCP manager (tools & JSON Schema, market, import, workspace copy) and skills ... |
+| [**Imzl-zl/dsh-toolbox-ui**](https://github.com/Imzl-zl/dsh-toolbox-ui) | ⭐ 50 | `JavaScript` | Toolbox panel for DeepSeek Harness Web: MCP manager (tools & JSON Schema, market, import, workspace copy) and skills ... |
 | [**GarrickZ2/grove**](https://github.com/GarrickZ2/grove) | ⭐ 49 | `TypeScript` | A Context Harness for every coding agent. Run Claude Code, Codex, Gemini, Cursor and more in parallel, each in its ow... |
 | [**cheshireez/dsh-skill-hub**](https://github.com/cheshireez/dsh-skill-hub) | ⭐ 48 | `TypeScript` | DeepSeek Harness（dsh）Web GUI 技能中枢：浏览/搜索完整本地技能目录、启用/禁用、查看正文、排查诊断、新建技能，基于官方 ctx.skills 注册表。 In-GUI skill hub for dsh: b... |
+| [**strands-agents/stash**](https://github.com/strands-agents/stash) | ⭐ 48 | `Rust` | Strands Stash is an open source library that gives agents a stateful workspace, persisted on the filesystem of your c... |
+| [**bruc3van/dsh-market-pro**](https://github.com/bruc3van/dsh-market-pro) | ⭐ 48 | `TypeScript` | DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、100 精选技能与 200 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin ma... |
 | [**parallax-labs/context-harness**](https://github.com/parallax-labs/context-harness) | ⭐ 45 | `Rust` | Local-first context ingestion and retrieval for AI tools. SQLite + embeddings + MCP server for Cursor & Claude. |
-| [**strands-agents/stash**](https://github.com/strands-agents/stash) | ⭐ 45 | `Rust` | Strands Stash is an open source library that gives agents a stateful workspace, persisted on the filesystem of your c... |
 | [**AbyssCN/oh-my-dag**](https://github.com/AbyssCN/oh-my-dag) | ⭐ 44 | `TypeScript` | oh-my-dag — the full harness around the model, on the pi coding-agent runtime. DAG execution engine (typed nodes, con... |
 | [**dmdhrumilmistry/security-harness**](https://github.com/dmdhrumilmistry/security-harness) | ⭐ 44 | `Python` | A multi-agent application-security review harness for Claude Code (and, later, other AI agents). One router skill dis... |
 | [**dmdhrumilmistry/indra**](https://github.com/dmdhrumilmistry/indra) | ⭐ 44 | `Rust` | A multi-agent application-security review harness for Claude Code (and, later, other AI agents). One router skill dis... |
-| [**bruc3van/dsh-market-pro**](https://github.com/bruc3van/dsh-market-pro) | ⭐ 44 | `TypeScript` | DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、100 精选技能与 200 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin ma... |
 | [**mifunedev/agro**](https://github.com/mifunedev/agro) | ⭐ 43 | `TypeScript` | 🏗️ AGRO — Agent Governance Runtime Orchestrator. A portable home for autonomous coding agents. |
 | [**iflytek/memflywheel**](https://github.com/iflytek/memflywheel) | ⭐ 42 | `TypeScript` | Agent-native long-term memory that learns after every run. File-native, auditable, and integrated with Pi, Hermes, Op... |
 | [**Qinling-Melon-Farmers/dsh-memoir**](https://github.com/Qinling-Melon-Farmers/dsh-memoir) | ⭐ 42 | `TypeScript` | DeepSeek Harness (DSH) local-first cross-session project memory: zero bundled runtime deps, bounded cache-friendly Ho... |
+| [**minwoo19930301/decant**](https://github.com/minwoo19930301/decant) | ⭐ 42 | `JavaScript` | Decant — pour off what coding-agent harnesses do well, leave the sediment. Risk-aware routing, an invocation ceiling,... |
 | [**unixzii/artboards**](https://github.com/unixzii/artboards) | ⭐ 41 | `TypeScript` | A harness-agnostic UI design tool built for coding agents. |
 | [**yzfly/awesome-dsh-skills**](https://github.com/yzfly/awesome-dsh-skills) | ⭐ 40 | `Python` | Awesome DeepSeek Harness (DSH) Skills - auto-discovered, verified & categorized · DSH 技能自动发现与实测榜单，每日更新  |
 | [**pumblus/okf-harness**](https://github.com/pumblus/okf-harness) | ⭐ 39 | `TypeScript` | Agent-first local harness for OKF-compatible LLM Wikis. |
@@ -699,7 +703,6 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**Roarpeng/GraphFlow**](https://github.com/Roarpeng/GraphFlow) | ⭐ 34 | `TypeScript` | Local-first code knowledge graph and context harness for coding agents. MCP + DeepSeek Harness (dsh) plugin. |
 | [**netresearch/retro-skill**](https://github.com/netresearch/retro-skill) | ⭐ 34 | `Python` | LLM-driven session retrospection skill: detects friction in agent sessions and materializes learnings into correct de... |
 | [**gongyijie85/mattpocock-skills-dsh**](https://github.com/gongyijie85/mattpocock-skills-dsh) | ⭐ 34 | `Shell` | Matt Pocock's skills for DeepSeek Harness (DSH): grilling, writing-for-agents, wait-what, TDD and more — 25 skills ad... |
-| [**minwoo19930301/decant**](https://github.com/minwoo19930301/decant) | ⭐ 34 | `JavaScript` | Decant — pour off what coding-agent harnesses do well, leave the sediment. Risk-aware routing, an invocation ceiling,... |
 | [**Dsssyc/hey-my-buddy**](https://github.com/Dsssyc/hey-my-buddy) | ⭐ 34 | `Python` | Your coding agent becomes a Host buddy: it delegates bounded micro tasks to Worker buddies in other local harnesses t... |
 | [**lufox-digital/retro-skill**](https://github.com/lufox-digital/retro-skill) | ⭐ 34 | `Python` | LLM-driven session retrospection skill: detects friction in agent sessions and materializes learnings into correct de... |
 | [**nefelibata5136-code/deepseek-harness-digital-life**](https://github.com/nefelibata5136-code/deepseek-harness-digital-life) | ⭐ 33 | `JavaScript` | 基于 DeepSeek Harness 的多数字生命系统 \| Multi Digital Life: native agents, independent life workers, durable communication an... |
@@ -733,14 +736,14 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**quasarframework/quasar-testing**](https://github.com/quasarframework/quasar-testing) | ⭐ 184 | `TypeScript` | Testing Harness App Extensions for the Quasar Framework 2.0+ |
 | [**JoeyHendricks/python-benchmark-harness**](https://github.com/JoeyHendricks/python-benchmark-harness) | ⭐ 159 | `Python` | Micro/macro benchmark framework for Python that helps with optimizing your software. |
 | [**LukasKalbertodt/libtest-mimic**](https://github.com/LukasKalbertodt/libtest-mimic) | ⭐ 153 | `Rust` | Small test framework to write your own test harness that looks like the built-in test harness used by rustc --test. |
-| [**jenkinsci/acceptance-test-harness**](https://github.com/jenkinsci/acceptance-test-harness) | ⭐ 133 | `Java` | Acceptance tests cases for Jenkins and its plugins based on Selenium and Docker. |
+| [**jenkinsci/acceptance-test-harness**](https://github.com/jenkinsci/acceptance-test-harness) | ⭐ 134 | `Java` | Acceptance tests cases for Jenkins and its plugins based on Selenium and Docker. |
 | [**commaai/harness_tester_challenge**](https://github.com/commaai/harness_tester_challenge) | ⭐ 121 | `C++` | Simple harness testing PCB and firmware — can you figure out everything wrong with it? |
 | [**jenkinsci/jenkins-test-harness**](https://github.com/jenkinsci/jenkins-test-harness) | ⭐ 115 | `Java` | Unit test framework for Jenkins core and its plugins. |
 | [**CiscoTestAutomation/genielibs**](https://github.com/CiscoTestAutomation/genielibs) | ⭐ 113 | `Python` | Libraries for configuring, retrieving and testing network topologies — Cisco pyATS/Genie harness. |
 | [**dart-archive/benchmark_harness**](https://github.com/dart-archive/benchmark_harness) | ⭐ 93 | `Dart` | Official benchmark harness for Dart programming language. |
 | [**tc39/test262-harness**](https://github.com/tc39/test262-harness) | ⭐ 92 | `JavaScript` | Experimental harness for test262 — JavaScript specification test suite. |
+| [**strands-labs/benchmark-harnesses**](https://github.com/strands-labs/benchmark-harnesses) | ⭐ 74 | `Python` | Strands-based agents and harnesses for agentic benchmarks. |
 | [**openwallet-foundation/owl-agent-test-harness**](https://github.com/openwallet-foundation/owl-agent-test-harness) | ⭐ 72 | `Python` | Aries agent test framework, with agent backchannel support |
-| [**strands-labs/benchmark-harnesses**](https://github.com/strands-labs/benchmark-harnesses) | ⭐ 72 | `Python` | Strands-based agents and harnesses for agentic benchmarks. |
 | [**matter-labs/era-zkevm_test_harness**](https://github.com/matter-labs/era-zkevm_test_harness) | ⭐ 60 | `Rust` | Compare in-circuit and out-of-circuit VMs |
 | [**matter-labs-archive/era-zkevm_test_harness**](https://github.com/matter-labs-archive/era-zkevm_test_harness) | ⭐ 60 | `Rust` | Compare in-circuit and out-of-circuit VMs |
 | [**vertexclique/kaos**](https://github.com/vertexclique/kaos) | ⭐ 59 | `Rust` | Chaotic Testing Harness for Rust — chaos engineering and resilience testing. |
@@ -756,12 +759,12 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**0sec-labs/0sec**](https://github.com/0sec-labs/0sec) | ⭐ 1,730 | `TypeScript` | [RESEARCH PREVIEW] The open & extensible cybersecurity harness - by the Swiss Applied AI Cybersecurity Research Lab. |
-| [**0sec-labs/0**](https://github.com/0sec-labs/0) | ⭐ 1,730 | `TypeScript` | The first self-evolving cybersecurity harness. We make software secure software. Find and fix vulnerabilities across ... |
+| [**0sec-labs/0**](https://github.com/0sec-labs/0) | ⭐ 1,746 | `TypeScript` | The first self-evolving cybersecurity harness. We make software secure software. Find and fix vulnerabilities across ... |
+| [**0sec-labs/0sec**](https://github.com/0sec-labs/0sec) | ⭐ 1,745 | `TypeScript` | [RESEARCH PREVIEW] The open & extensible cybersecurity harness - by the Swiss Applied AI Cybersecurity Research Lab. |
 | [**bgdnvk/clanker**](https://github.com/bgdnvk/clanker) | ⭐ 380 | `Go` | Autonomous systems engineering CLI agent for any cloud environment: AWS, GCP, Cloudflare, with harness engineering pr... |
 | [**clawshell/clawshell**](https://github.com/clawshell/clawshell) | ⭐ 353 | `Rust` | Runtime Security Layer for OpenClaw — essential safety harness for PII & sensitive credentials protection. |
 | [**redcanaryco/AtomicTestHarnesses**](https://github.com/redcanaryco/AtomicTestHarnesses) | ⭐ 302 | `PowerShell` | Public Repo for Atomic Test Harnesses — automated security test harnesses. |
-| [**Blackfrost-AI/Cyber-Frost-Harness**](https://github.com/Blackfrost-AI/Cyber-Frost-Harness) | ⭐ 103 | `Python` | Native red, blue, and purple security-agent harness for CYBER-FROST |
+| [**Blackfrost-AI/Cyber-Frost-Harness**](https://github.com/Blackfrost-AI/Cyber-Frost-Harness) | ⭐ 105 | `Python` | Native red, blue, and purple security-agent harness for CYBER-FROST |
 | [**Rich5/Harness**](https://github.com/Rich5/Harness) | ⭐ 78 | `Python` | Interactive remote PowerShell Payload — penetration testing harness. |
 | [**Microsvuln/Awesome-Libfuzzer-Harness**](https://github.com/Microsvuln/Awesome-Libfuzzer-Harness) | ⭐ 76 | `C++` | Awesome list for effective and powerful harnesses for fuzzing using libfuzzer — fuzzers by Google. |
 | [**pvz122/PromeFuzz**](https://github.com/pvz122/PromeFuzz) | ⭐ 65 | `C++` | PromeFuzz: A Knowledge-Driven Approach to Fuzzing Harness Generation with Large Language Models |
@@ -776,29 +779,29 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**ai-boost/awesome-harness-engineering**](https://github.com/ai-boost/awesome-harness-engineering) | ⭐ 5,310 | `Python` | Awesome harness engineering resources and tools. |
-| [**walkinglabs/awesome-harness-engineering**](https://github.com/walkinglabs/awesome-harness-engineering) | ⭐ 4,854 |  | Awesome tools & guides for harness engineering. |
-| [**Picrew/awesome-agent-harness**](https://github.com/Picrew/awesome-agent-harness) | ⭐ 2,010 | `Python` | Awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides. |
-| [**0xsline/awesome-deepseek-harness**](https://github.com/0xsline/awesome-deepseek-harness) | ⭐ 1,429 | `Python` | DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh... |
-| [**YennNing/Awesome-Code-as-Agent-Harness-Papers**](https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers) | ⭐ 787 |  |  |
+| [**ai-boost/awesome-harness-engineering**](https://github.com/ai-boost/awesome-harness-engineering) | ⭐ 5,320 | `Python` | Awesome harness engineering resources and tools. |
+| [**walkinglabs/awesome-harness-engineering**](https://github.com/walkinglabs/awesome-harness-engineering) | ⭐ 4,859 |  | Awesome tools & guides for harness engineering. |
+| [**Picrew/awesome-agent-harness**](https://github.com/Picrew/awesome-agent-harness) | ⭐ 2,013 | `Python` | Awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides. |
+| [**0xsline/awesome-deepseek-harness**](https://github.com/0xsline/awesome-deepseek-harness) | ⭐ 1,432 | `Python` | DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh... |
+| [**YennNing/Awesome-Code-as-Agent-Harness-Papers**](https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers) | ⭐ 788 |  |  |
 | [**Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins**](https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins) | ⭐ 576 |  |  |
 | [**AutoJunjie/awesome-agent-harness**](https://github.com/AutoJunjie/awesome-agent-harness) | ⭐ 540 |  | Awesome list of agent harness, agent orchestration, agentic-coding, and multi-agent developer tools. |
-| [**Dominic789654/awesome-deepseek-harness**](https://github.com/Dominic789654/awesome-deepseek-harness) | ⭐ 453 | `TypeScript` | A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH).... |
-| [**imsai-sh/awesome-deepseek-harness-plugins**](https://github.com/imsai-sh/awesome-deepseek-harness-plugins) | ⭐ 421 | `TypeScript` | DeepSeek Harness plugin store, marketplace and hub — 3,100+ dsh plugins with search, rankings, install commands and a... |
-| [**libukai/awesome-deepseek-harness**](https://github.com/libukai/awesome-deepseek-harness) | ⭐ 393 |  | DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Resources, Plugins&Too... |
+| [**Dominic789654/awesome-deepseek-harness**](https://github.com/Dominic789654/awesome-deepseek-harness) | ⭐ 457 | `TypeScript` | A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH).... |
+| [**imsai-sh/awesome-deepseek-harness-plugins**](https://github.com/imsai-sh/awesome-deepseek-harness-plugins) | ⭐ 422 | `TypeScript` | DeepSeek Harness plugin store, marketplace and hub — 3,100+ dsh plugins with search, rankings, install commands and a... |
+| [**libukai/awesome-deepseek-harness**](https://github.com/libukai/awesome-deepseek-harness) | ⭐ 394 |  | DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Resources, Plugins&Too... |
 | [**mahonzhan/awesome-agent-harness**](https://github.com/mahonzhan/awesome-agent-harness) | ⭐ 295 |  | A curated awesome list of agent harnesses, agent frameworks, workflow frameworks, and emerging agent protocols. |
 | [**RUCAIBox/awesome-agent-harness**](https://github.com/RUCAIBox/awesome-agent-harness) | ⭐ 238 |  | The official GitHub page for the survey paper "Agent Systems with Harness Engineering: A Systematic Survey". |
 | [**leezythu/Awesome-Harness-Self-Improvement**](https://github.com/leezythu/Awesome-Harness-Self-Improvement) | ⭐ 148 |  | A curated reading list on harness engineering for recursive self-improvement of LLM agents (EN/ZH). |
 | [**Vendredi218/awesome-ai-harness**](https://github.com/Vendredi218/awesome-ai-harness) | ⭐ 138 |  | The model is the engine; the harness is the car. Curated knowledge on harness engineering — context management, tool ... |
 | [**web-casa/Awesome-DeepSeek-Harness-Plugins**](https://github.com/web-casa/Awesome-DeepSeek-Harness-Plugins) | ⭐ 117 | `JavaScript` | Awesome DSH Cordis Plugins — the official, auto-generated list of DeepSeek Harness Cordis plugins, curated by cordis.... |
 | [**WanLanglin/-awesome-cc-harness**](https://github.com/WanLanglin/-awesome-cc-harness) | ⭐ 111 | `Python` |  |
-| [**NeuraLiying/Awesome-Agent-Harnesses**](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) | ⭐ 97 |  | Curated, verified survey of the agent harness — the layer around an LLM   (loop, tools, memory, context, runtime) tha... |
-| [**Ed-Marcavage/awesome-security-agent-harnesses**](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) | ⭐ 96 |  | AI agents for pentesting, code audit, fuzzing, vulnerability discovery, and reverse engineering: harnesses, sandboxes... |
+| [**Ed-Marcavage/awesome-security-agent-harnesses**](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) | ⭐ 100 |  | AI agents for pentesting, code audit, fuzzing, vulnerability discovery, and reverse engineering: harnesses, sandboxes... |
+| [**NeuraLiying/Awesome-Agent-Harnesses**](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) | ⭐ 98 |  | Curated, verified survey of the agent harness — the layer around an LLM   (loop, tools, memory, context, runtime) tha... |
 | [**HKUST-KnowComp/Awesome-Agent-Harness**](https://github.com/HKUST-KnowComp/Awesome-Agent-Harness) | ⭐ 75 |  |  |
 | [**fendouai/awesome-deepseek-harness**](https://github.com/fendouai/awesome-deepseek-harness) | ⭐ 65 | `Python` | Awesome DeepSeek Harness |
 | [**walkinglabs/awesome-deepseek-harness-plugins**](https://github.com/walkinglabs/awesome-deepseek-harness-plugins) | ⭐ 60 |  | A curated directory of source-verified DeepSeek Harness (DSH) plugins, tools, design workflows, and official resources. |
 | [**jiji262/awesome-harness-engineering**](https://github.com/jiji262/awesome-harness-engineering) | ⭐ 52 |  | Awesome lists of Harness Engineering and AI Native Engineering resources. |
-| [**awesome-deepseekharness/awesome-deepseek-harness**](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) | ⭐ 47 | `JavaScript` | Community-curated DeepSeek Harness (dsh) plugins, tools, skills and learning resources. Searchable bilingual director... |
+| [**awesome-deepseekharness/awesome-deepseek-harness**](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) | ⭐ 50 | `JavaScript` | Community-curated DeepSeek Harness (dsh) plugins, tools, skills and learning resources. Searchable bilingual director... |
 | [**Jiaaqiliu/Awesome-Harness-Engineering**](https://github.com/Jiaaqiliu/Awesome-Harness-Engineering) | ⭐ 44 |  | A collection of resources for harness engineering — shaping the environment around AI agents for reliability in produ... |
 | [**whobot-ai/awesome-harness-engineering-zh**](https://github.com/whobot-ai/awesome-harness-engineering-zh) | ⭐ 33 |  | 🏇 驾驭工程中文指南 — Harness Engineering 权威资源合集：概念解析、官方文章翻译、名人观点、开源工具、最佳实践 \| The definitive Chinese guide to Harness Enginee... |
 | [**yenanjing/awesome-harness-engineering**](https://github.com/yenanjing/awesome-harness-engineering) | ⭐ 19 | `Python` | A curated list of awesome harness engineering frameworks, libraries, tools and resources. 🛠️ 80+ repos covering agent... |
@@ -811,198 +814,198 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 291,427 | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ⭐ 82,922 | `TypeScript` | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conv... |
-| [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman) | ⭐ 43,043 | `Rust` | OpenHuman is an open source agent harness with local-first memory, agent orchestration, and workflows |
-| [**Hmbown/CodeWhale**](https://github.com/Hmbown/CodeWhale) | ⭐ 41,217 | `Rust` | Open-source, community-driven agent harness |
-| [**anywhere-labs/deepseek-harness-desktop**](https://github.com/anywhere-labs/deepseek-harness-desktop) | ⭐ 37,352 | `TypeScript` | 为 DeepSeek Harness (DSH) 生态打造的现代化桌面端体验 |
-| [**langchain-ai/deepagents**](https://github.com/langchain-ai/deepagents) | ⭐ 31,820 | `Python` | Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the abilit... |
-| [**xai-org/grok-build**](https://github.com/xai-org/grok-build) | ⭐ 28,137 | `Rust` | SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible. |
-| [**google-research/harness2**](https://github.com/google-research/harness2) | ⭐ 27,238 | `Python` |  |
-| [**1jehuang/jcode**](https://github.com/1jehuang/jcode) | ⭐ 22,341 | `Rust` | Coding Agent Harness |
-| [**browser-use/browser-harness**](https://github.com/browser-use/browser-harness) | ⭐ 19,392 | `Python` | Browser Harness \| Self-healing harness that enables LLMs to complete any task. |
-| [**yc-software/qm**](https://github.com/yc-software/qm) | ⭐ 16,387 | `TypeScript` | Multiplayer agent harness for work |
-| [**amosblomqvist/learnharness**](https://github.com/amosblomqvist/learnharness) | ⭐ 15,701 | `TypeScript` | Agent harness for learning difficult things. |
-| [**adongwanai/AgentGuide**](https://github.com/adongwanai/AgentGuide) | ⭐ 12,546 | `MDX` | AI Agent 开发指南 \| Agent Harness \| 上下文工程 \| 高级 RAG \| MCP \| Agentic RL 强化学习 \| LangGraph 实战 \| 1.2 万+ 大模型面试题 \| 算法岗 /... |
-| [**strands-agents/harness-sdk**](https://github.com/strands-agents/harness-sdk) | ⭐ 9,407 | `Python` | A model-driven approach to building AI agents in just a few lines of code. |
-| [**zai-org/ZCode**](https://github.com/zai-org/ZCode) | ⭐ 9,077 | `TypeScript` | Z.ai's coding agent harness. Powerful, intelligent, extensible. |
-| [**vastsa/PI-Desktop**](https://github.com/vastsa/PI-Desktop) | ⭐ 8,453 | `TypeScript` | Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins |
-| [**anthropics/defending-code-reference-harness**](https://github.com/anthropics/defending-code-reference-harness) | ⭐ 7,987 | `Python` | Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize |
-| [**ShawnPana/phone-harness**](https://github.com/ShawnPana/phone-harness) | ⭐ 6,792 | `Python` | let your agent control your phone |
-| [**phone-harness/phone-harness**](https://github.com/phone-harness/phone-harness) | ⭐ 6,792 | `Python` | let your agent control your phone |
-| [**EverMind-AI/Raven**](https://github.com/EverMind-AI/Raven) | ⭐ 6,430 | `Python` | The memory-first self-improving agent harness built on EverOS. |
-| [**rlaope/oh-my-hermes**](https://github.com/rlaope/oh-my-hermes) | ⭐ 6,405 | `Python` | The engineering intelligence of hermes-agent. harness, optimized tool, memory system, subagents and mixture model pac... |
-| [**PenglongHuang/chinese-novelist-skill**](https://github.com/PenglongHuang/chinese-novelist-skill) | ⭐ 6,059 | `JavaScript` | 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI n... |
-| [**Waishnav/devspace**](https://github.com/Waishnav/devspace) | ⭐ 5,592 | `TypeScript` | Minimal Coding Agent Harness over MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw |
-| [**sandbox-quantum/switch**](https://github.com/sandbox-quantum/switch) | ⭐ 5,185 | `Python` | Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and ... |
-| [**dagucloud/dagu**](https://github.com/dagucloud/dagu) | ⭐ 4,766 | `Go` | Lightweight workflow engine built in a single binary with Web UI. It runs any job, scripts, containers, k8s jobs, SSH... |
-| [**lintsinghua/claude-code-book**](https://github.com/lintsinghua/claude-code-book) | ⭐ 4,406 |  | 《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站： |
-| [**liguobao/ds-harness-remote**](https://github.com/liguobao/ds-harness-remote) | ⭐ 4,272 | `TypeScript` | 一个基于 DeepSeek Harness 插件机制构建的多端远程访问方案，通过安全、低延迟、端到端加密的 P2P 优先网络，支持从 PC、Android 和 Web 随时访问并操作远程 Harness 和 CodeX。 (A mul... |
-| [**zouyuxuan122/Deepseek-Harness-EAC**](https://github.com/zouyuxuan122/Deepseek-Harness-EAC) | ⭐ 3,995 | `JavaScript` | DeepSeek Harness (dsh) Windows desktop client - bundled Node.js + dsh CLI, one-click launch, 10 built-in UI skins. EA... |
-| [**code-yeongyu/lazycodex**](https://github.com/code-yeongyu/lazycodex) | ⭐ 3,981 | `TypeScript` | The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion in... |
-| [**AgnesAI-Labs/agnes-harness**](https://github.com/AgnesAI-Labs/agnes-harness) | ⭐ 3,851 | `TypeScript` | Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real w... |
-| [**hairyf/deepseek-harness-desktop**](https://github.com/hairyf/deepseek-harness-desktop) | ⭐ 3,809 | `Rust` | DeepSeek Harness Tauri 桌面版 \| Only 5mb, zero environment setup. Windows / macOS / Linux. |
-| [**dsh-tauri-desk/deepseek-harness-desktop**](https://github.com/dsh-tauri-desk/deepseek-harness-desktop) | ⭐ 3,809 | `Rust` | DeepSeek Harness Tauri 桌面版 \| Only 5mb installer, zero environment setup, preset plugins, Windows / macOS / Linux. |
-| [**dsh-tauri/deepseek-harness-desktop**](https://github.com/dsh-tauri/deepseek-harness-desktop) | ⭐ 3,809 | `TypeScript` | DeepSeek Harness Tauri 桌面版 \| Only 5mb installer, zero environment setup, preset plugins, Windows / macOS / Linux. |
-| [**NVlabs/SoL-Pi**](https://github.com/NVlabs/SoL-Pi) | ⭐ 3,715 | `TypeScript` | SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses |
-| [**onecli/onecli**](https://github.com/onecli/onecli) | ⭐ 3,669 | `TypeScript` | Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent. |
-| [**google-antigravity/antigravity-cli**](https://github.com/google-antigravity/antigravity-cli) | ⭐ 3,502 |  | Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly... |
-| [**Prism-Shadow/penguin-harness**](https://github.com/Prism-Shadow/penguin-harness) | ⭐ 3,403 | `TypeScript` | 🐧 Automated Agent Factory on Your Desktop: The Best Self-Improving Harness |
-| [**yb2460/harness-anything**](https://github.com/yb2460/harness-anything) | ⭐ 3,323 | `Python` | CLI harness for WPS Office -- let AI agents control Writer, Calc & Impress via COM automation |
-| [**QwenLM/Qwen-MM-Plugins**](https://github.com/QwenLM/Qwen-MM-Plugins) | ⭐ 3,231 | `Python` | Make any agent harness multimodal-native. |
-| [**visa/visa-vulnerability-agentic-harness**](https://github.com/visa/visa-vulnerability-agentic-harness) | ⭐ 3,153 | `Python` | Visa Vulnerability Agentic Harness |
-| [**Y-Research-SBU/QuantHarness**](https://github.com/Y-Research-SBU/QuantHarness) | ⭐ 2,910 | `HTML` | Official Repository for QuantHarness |
-| [**neavo/LinguaGacha**](https://github.com/neavo/LinguaGacha) | ⭐ 2,889 | `TypeScript` | 翻译特化的 AGENT Harness · 一键高质量翻译 音频 视频 游戏 电子书 · PDF EPUB RPG ASMR GALGAME 等 |
-| [**Infisical/agent-vault**](https://github.com/Infisical/agent-vault) | ⭐ 2,602 | `Go` | A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more. |
-| [**ShenSeanChen/waku-agent**](https://github.com/ShenSeanChen/waku-agent) | ⭐ 2,402 | `Python` | Waku Waku! Waku Agent is a local-first AI agent harness you actually own, including loop, memory, eval, all in code b... |
+| [**deepseek-ai/deepseek-harness**](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 291,820 | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | ⭐ 83,057 | `TypeScript` | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conv... |
+| [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman) | ⭐ 43,060 | `Rust` | OpenHuman is an open source agent harness with local-first memory, agent orchestration, and workflows |
+| [**Hmbown/CodeWhale**](https://github.com/Hmbown/CodeWhale) | ⭐ 41,218 | `Rust` | Open-source, community-driven agent harness |
+| [**anywhere-labs/deepseek-harness-desktop**](https://github.com/anywhere-labs/deepseek-harness-desktop) | ⭐ 37,390 | `TypeScript` | 为 DeepSeek Harness (DSH) 生态打造的现代化桌面端体验 |
+| [**langchain-ai/deepagents**](https://github.com/langchain-ai/deepagents) | ⭐ 31,844 | `Python` | Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the abilit... |
+| [**xai-org/grok-build**](https://github.com/xai-org/grok-build) | ⭐ 28,163 | `Rust` | SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible. |
+| [**google-research/harness2**](https://github.com/google-research/harness2) | ⭐ 27,366 | `Python` |  |
+| [**1jehuang/jcode**](https://github.com/1jehuang/jcode) | ⭐ 22,366 | `Rust` | Coding Agent Harness |
+| [**browser-use/browser-harness**](https://github.com/browser-use/browser-harness) | ⭐ 19,405 | `Python` | Browser Harness \| Self-healing harness that enables LLMs to complete any task. |
+| [**yc-software/qm**](https://github.com/yc-software/qm) | ⭐ 16,477 | `TypeScript` | Multiplayer agent harness for work |
+| [**amosblomqvist/learnharness**](https://github.com/amosblomqvist/learnharness) | ⭐ 15,943 | `TypeScript` | Agent harness for learning difficult things. |
+| [**adongwanai/AgentGuide**](https://github.com/adongwanai/AgentGuide) | ⭐ 12,580 | `MDX` | AI Agent 开发指南 \| Agent Harness \| 上下文工程 \| 高级 RAG \| MCP \| Agentic RL 强化学习 \| LangGraph 实战 \| 1.2 万+ 大模型面试题 \| 算法岗 /... |
+| [**strands-agents/harness-sdk**](https://github.com/strands-agents/harness-sdk) | ⭐ 9,415 | `Python` | A model-driven approach to building AI agents in just a few lines of code. |
+| [**zai-org/ZCode**](https://github.com/zai-org/ZCode) | ⭐ 9,092 | `TypeScript` | Z.ai's coding agent harness. Powerful, intelligent, extensible. |
+| [**vastsa/PI-Desktop**](https://github.com/vastsa/PI-Desktop) | ⭐ 8,468 | `TypeScript` | Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins |
+| [**anthropics/defending-code-reference-harness**](https://github.com/anthropics/defending-code-reference-harness) | ⭐ 8,023 | `Python` | Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize |
+| [**ShawnPana/phone-harness**](https://github.com/ShawnPana/phone-harness) | ⭐ 6,832 | `Python` | let your agent control your phone |
+| [**phone-harness/phone-harness**](https://github.com/phone-harness/phone-harness) | ⭐ 6,832 | `Python` | let your agent control your phone |
+| [**rlaope/oh-my-hermes**](https://github.com/rlaope/oh-my-hermes) | ⭐ 6,443 | `Python` | The engineering intelligence of hermes-agent. harness, optimized tool, memory system, subagents and mixture model pac... |
+| [**EverMind-AI/Raven**](https://github.com/EverMind-AI/Raven) | ⭐ 6,440 | `Python` | The memory-first self-improving agent harness built on EverOS. |
+| [**PenglongHuang/chinese-novelist-skill**](https://github.com/PenglongHuang/chinese-novelist-skill) | ⭐ 6,096 | `JavaScript` | 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI n... |
+| [**Waishnav/devspace**](https://github.com/Waishnav/devspace) | ⭐ 5,590 | `TypeScript` | Minimal Coding Agent Harness over MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw |
+| [**sandbox-quantum/switch**](https://github.com/sandbox-quantum/switch) | ⭐ 5,240 | `Python` | Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and ... |
+| [**dagucloud/dagu**](https://github.com/dagucloud/dagu) | ⭐ 4,776 | `Go` | Lightweight workflow engine built in a single binary with Web UI. It runs any job, scripts, containers, k8s jobs, SSH... |
+| [**lintsinghua/claude-code-book**](https://github.com/lintsinghua/claude-code-book) | ⭐ 4,409 |  | 《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站： |
+| [**liguobao/ds-harness-remote**](https://github.com/liguobao/ds-harness-remote) | ⭐ 4,308 | `TypeScript` | 一个基于 DeepSeek Harness 插件机制构建的多端远程访问方案，通过安全、低延迟、端到端加密的 P2P 优先网络，支持从 PC、Android 和 Web 随时访问并操作远程 Harness 和 CodeX。 (A mul... |
+| [**zouyuxuan122/Deepseek-Harness-EAC**](https://github.com/zouyuxuan122/Deepseek-Harness-EAC) | ⭐ 4,009 | `JavaScript` | DeepSeek Harness (dsh) Windows desktop client - bundled Node.js + dsh CLI, one-click launch, 10 built-in UI skins. EA... |
+| [**code-yeongyu/lazycodex**](https://github.com/code-yeongyu/lazycodex) | ⭐ 3,984 | `TypeScript` | The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion in... |
+| [**AgnesAI-Labs/agnes-harness**](https://github.com/AgnesAI-Labs/agnes-harness) | ⭐ 3,869 | `TypeScript` | Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real w... |
+| [**hairyf/deepseek-harness-desktop**](https://github.com/hairyf/deepseek-harness-desktop) | ⭐ 3,820 | `Rust` | DeepSeek Harness Tauri 桌面版 \| Only 5mb, zero environment setup. Windows / macOS / Linux. |
+| [**dsh-tauri-desk/deepseek-harness-desktop**](https://github.com/dsh-tauri-desk/deepseek-harness-desktop) | ⭐ 3,820 | `Rust` | DeepSeek Harness Tauri 桌面版 \| Only 5mb installer, zero environment setup, preset plugins, Windows / macOS / Linux. |
+| [**dsh-tauri/deepseek-harness-desktop**](https://github.com/dsh-tauri/deepseek-harness-desktop) | ⭐ 3,820 | `TypeScript` | DeepSeek Harness Tauri 桌面版 \| Only 5mb installer, zero environment setup, preset plugins, Windows / macOS / Linux. |
+| [**NVlabs/SoL-Pi**](https://github.com/NVlabs/SoL-Pi) | ⭐ 3,720 | `TypeScript` | SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses |
+| [**onecli/onecli**](https://github.com/onecli/onecli) | ⭐ 3,673 | `TypeScript` | Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent. |
+| [**google-antigravity/antigravity-cli**](https://github.com/google-antigravity/antigravity-cli) | ⭐ 3,536 |  | Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly... |
+| [**Prism-Shadow/penguin-harness**](https://github.com/Prism-Shadow/penguin-harness) | ⭐ 3,413 | `TypeScript` | 🐧 Automated Agent Factory on Your Desktop: The Best Self-Improving Harness |
+| [**yb2460/harness-anything**](https://github.com/yb2460/harness-anything) | ⭐ 3,330 | `Python` | CLI harness for WPS Office -- let AI agents control Writer, Calc & Impress via COM automation |
+| [**QwenLM/Qwen-MM-Plugins**](https://github.com/QwenLM/Qwen-MM-Plugins) | ⭐ 3,233 | `Python` | Make any agent harness multimodal-native. |
+| [**visa/visa-vulnerability-agentic-harness**](https://github.com/visa/visa-vulnerability-agentic-harness) | ⭐ 3,156 | `Python` | Visa Vulnerability Agentic Harness |
+| [**neavo/LinguaGacha**](https://github.com/neavo/LinguaGacha) | ⭐ 2,923 | `TypeScript` | 翻译特化的 AGENT Harness · 一键高质量翻译 音频 视频 游戏 电子书 · PDF EPUB RPG ASMR GALGAME 等 |
+| [**Y-Research-SBU/QuantHarness**](https://github.com/Y-Research-SBU/QuantHarness) | ⭐ 2,912 | `HTML` | Official Repository for QuantHarness |
+| [**Infisical/agent-vault**](https://github.com/Infisical/agent-vault) | ⭐ 2,609 | `Go` | A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more. |
+| [**ShenSeanChen/waku-agent**](https://github.com/ShenSeanChen/waku-agent) | ⭐ 2,411 | `Python` | Waku Waku! Waku Agent is a local-first AI agent harness you actually own, including loop, memory, eval, all in code b... |
 | [**unreallabsai/unreal-agent**](https://github.com/unreallabsai/unreal-agent) | ⭐ 2,243 | `Go` | Async-first agent harness |
 | [**skalesapp/skales**](https://github.com/skalesapp/skales) | ⭐ 2,243 |  | Personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep wo... |
-| [**peteromallet/dataclaw**](https://github.com/peteromallet/dataclaw) | ⭐ 2,130 | `Python` | Agent harness to publish your history from Claude Code et al. as Huggingface datasets.  |
-| [**AntigmaLabs/ante-preview**](https://github.com/AntigmaLabs/ante-preview) | ⭐ 2,094 | `MDX` | Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code o... |
-| [**AntigmaLabs/ante**](https://github.com/AntigmaLabs/ante) | ⭐ 2,094 | `Rust` | Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code o... |
-| [**AMAP-ML/LongHorizon-Harness**](https://github.com/AMAP-ML/LongHorizon-Harness) | ⭐ 1,912 | `Python` | The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while prese... |
-| [**exoharness/exo**](https://github.com/exoharness/exo) | ⭐ 1,742 | `Rust` | Exo is an agent + harness architecture that is fully recursive, able to safely edit all aspects of itself at runtime ... |
-| [**langchain-ai/deepagentsjs**](https://github.com/langchain-ai/deepagentsjs) | ⭐ 1,664 | `TypeScript` | Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the abilit... |
-| [**alchaincyf/deepseek-harness-orange-book**](https://github.com/alchaincyf/deepseek-harness-orange-book) | ⭐ 1,461 | `HTML` | DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载 |
-| [**huiliyi37/Tianshu-harness**](https://github.com/huiliyi37/Tianshu-harness) | ⭐ 1,384 | `TypeScript` | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI），针对DeepSeek V4 做了前缀缓存工程优化（长会话实测稳态命中率 95–99%）和深度适配。它跳出了传统 AI 编程助手把大模型仅当成“工具... |
-| [**Parcha-ai/agentrun**](https://github.com/Parcha-ai/agentrun) | ⭐ 1,368 | `JavaScript` | AgentRun is an open-source platform that supercharges your agents. It adds self-improvement, durable execution and a ... |
+| [**peteromallet/dataclaw**](https://github.com/peteromallet/dataclaw) | ⭐ 2,131 | `Python` | Agent harness to publish your history from Claude Code et al. as Huggingface datasets.  |
+| [**AntigmaLabs/ante-preview**](https://github.com/AntigmaLabs/ante-preview) | ⭐ 2,109 | `MDX` | Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code o... |
+| [**AntigmaLabs/ante**](https://github.com/AntigmaLabs/ante) | ⭐ 2,109 | `Rust` | Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code o... |
+| [**AMAP-ML/LongHorizon-Harness**](https://github.com/AMAP-ML/LongHorizon-Harness) | ⭐ 1,917 | `Python` | The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while prese... |
+| [**exoharness/exo**](https://github.com/exoharness/exo) | ⭐ 1,746 | `Rust` | Exo is an agent + harness architecture that is fully recursive, able to safely edit all aspects of itself at runtime ... |
+| [**langchain-ai/deepagentsjs**](https://github.com/langchain-ai/deepagentsjs) | ⭐ 1,665 | `TypeScript` | Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the abilit... |
+| [**alchaincyf/deepseek-harness-orange-book**](https://github.com/alchaincyf/deepseek-harness-orange-book) | ⭐ 1,464 | `HTML` | DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载 |
+| [**huiliyi37/Tianshu-harness**](https://github.com/huiliyi37/Tianshu-harness) | ⭐ 1,387 | `TypeScript` | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI），针对DeepSeek V4 做了前缀缓存工程优化（长会话实测稳态命中率 95–99%）和深度适配。它跳出了传统 AI 编程助手把大模型仅当成“工具... |
+| [**Parcha-ai/agentrun**](https://github.com/Parcha-ai/agentrun) | ⭐ 1,375 | `JavaScript` | AgentRun is an open-source platform that supercharges your agents. It adds self-improvement, durable execution and a ... |
 | [**hoangnb24/harness-experimental**](https://github.com/hoangnb24/harness-experimental) | ⭐ 1,286 | `Shell` |  |
-| [**rasbt/mini-coding-agent**](https://github.com/rasbt/mini-coding-agent) | ⭐ 1,255 | `Python` | Minimal and readable coding agent harness implementation in Python to explain the core components of coding agents. |
+| [**rasbt/mini-coding-agent**](https://github.com/rasbt/mini-coding-agent) | ⭐ 1,256 | `Python` | Minimal and readable coding agent harness implementation in Python to explain the core components of coding agents. |
 | [**diudiu-tech/delivery-harness**](https://github.com/diudiu-tech/delivery-harness) | ⭐ 1,250 | `Java` | AI harness reference implementation for on-demand delivery workflows |
-| [**Chorus-AIDLC/Chorus**](https://github.com/Chorus-AIDLC/Chorus) | ⭐ 1,240 | `TypeScript` | The Agent Harness for AI-Human Collaboration, inspired by the AI-DLC. |
-| [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | ⭐ 1,229 | `Python` | An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and mu... |
-| [**cuga-project/cuga-agent**](https://github.com/cuga-project/cuga-agent) | ⭐ 1,210 | `Python` | CUGA is an open-source generalist agent harness for the enterprise, supporting complex task execution on web and APIs... |
-| [**lobehub/awesome-rsi**](https://github.com/lobehub/awesome-rsi) | ⭐ 1,192 |  | A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI... |
-| [**jackwener/DeepseekHarness-Android**](https://github.com/jackwener/DeepseekHarness-Android) | ⭐ 1,162 | `Kotlin` | 免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku |
-| [**techjarves/Mobile-Harness**](https://github.com/techjarves/Mobile-Harness) | ⭐ 1,063 | `Kotlin` | Claude Code on Android:  AI-powered mobile coding IDE for Android — chat with a coding agent, run Linux commands, edi... |
+| [**Chorus-AIDLC/Chorus**](https://github.com/Chorus-AIDLC/Chorus) | ⭐ 1,241 | `TypeScript` | The Agent Harness for AI-Human Collaboration, inspired by the AI-DLC. |
+| [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | ⭐ 1,227 | `Python` | An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and mu... |
+| [**cuga-project/cuga-agent**](https://github.com/cuga-project/cuga-agent) | ⭐ 1,211 | `Python` | CUGA is an open-source generalist agent harness for the enterprise, supporting complex task execution on web and APIs... |
+| [**lobehub/awesome-rsi**](https://github.com/lobehub/awesome-rsi) | ⭐ 1,199 |  | A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI... |
+| [**jackwener/DeepseekHarness-Android**](https://github.com/jackwener/DeepseekHarness-Android) | ⭐ 1,167 | `Kotlin` | 免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku |
+| [**techjarves/Mobile-Harness**](https://github.com/techjarves/Mobile-Harness) | ⭐ 1,062 | `Kotlin` | Claude Code on Android:  AI-powered mobile coding IDE for Android — chat with a coding agent, run Linux commands, edi... |
 | [**browser-use/macos-harness**](https://github.com/browser-use/macos-harness) | ⭐ 1,030 | `Python` | The simplest, thinnest harness that gives an LLM complete freedom to control a Mac. |
-| [**pat-jj/harness-1**](https://github.com/pat-jj/harness-1) | ⭐ 1,025 | `Python` | 🚀 Ultra Recipe for Training Long-Horizon Search Agents - matching frontier AI's search capability with a 20B model |
-| [**ningbainb/deepseek-harness-desktop**](https://github.com/ningbainb/deepseek-harness-desktop) | ⭐ 982 | `TypeScript` | Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, S... |
+| [**pat-jj/harness-1**](https://github.com/pat-jj/harness-1) | ⭐ 1,026 | `Python` | 🚀 Ultra Recipe for Training Long-Horizon Search Agents - matching frontier AI's search capability with a 20B model |
+| [**ningbainb/deepseek-harness-desktop**](https://github.com/ningbainb/deepseek-harness-desktop) | ⭐ 985 | `TypeScript` | Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, S... |
 | [**pydantic/pydantic-ai-harness**](https://github.com/pydantic/pydantic-ai-harness) | ⭐ 954 | `Python` | Batteries for your Pydantic AI agent. |
 | [**qiz029/dscode**](https://github.com/qiz029/dscode) | ⭐ 936 | `JavaScript` | A DeepSeek coding agent harness: persistent shell, Ultra subagents, auto approval, Chrome MCP and session telemetry |
-| [**vinhnx/VTCode**](https://github.com/vinhnx/VTCode) | ⭐ 926 | `Rust` | VT Code is an open-source agent harness. |
-| [**context-labs/whip**](https://github.com/context-labs/whip) | ⭐ 895 | `Go` | A fast coding-agent harness in Go. Tool-use loop, bubbletea TUI, provider-routable models with live catalog discovery... |
-| [**phone-harness/mcp**](https://github.com/phone-harness/mcp) | ⭐ 861 | `Python` | Connect AI agents to real iPhones and Androids |
-| [**WakeUp-Jin/Practical-Guide-to-Context-Engineering**](https://github.com/WakeUp-Jin/Practical-Guide-to-Context-Engineering) | ⭐ 859 |  | 大模型应用开发的方向，上下文工程是设计原则，Agent Harness 是构建目标，本项目的目标，是为开发者和研究者提供一份大模型应用开发的骨架思路 |
-| [**botiverse/oar**](https://github.com/botiverse/oar) | ⭐ 833 | `TypeScript` | oar (Open Agent Runtime): programming interface for all agent harnesses |
+| [**vinhnx/VTCode**](https://github.com/vinhnx/VTCode) | ⭐ 928 | `Rust` | VT Code is an open-source agent harness. |
+| [**context-labs/whip**](https://github.com/context-labs/whip) | ⭐ 893 | `Go` | A fast coding-agent harness in Go. Tool-use loop, bubbletea TUI, provider-routable models with live catalog discovery... |
+| [**phone-harness/mcp**](https://github.com/phone-harness/mcp) | ⭐ 863 | `Python` | Connect AI agents to real iPhones and Androids |
+| [**WakeUp-Jin/Practical-Guide-to-Context-Engineering**](https://github.com/WakeUp-Jin/Practical-Guide-to-Context-Engineering) | ⭐ 861 |  | 大模型应用开发的方向，上下文工程是设计原则，Agent Harness 是构建目标，本项目的目标，是为开发者和研究者提供一份大模型应用开发的骨架思路 |
+| [**botiverse/oar**](https://github.com/botiverse/oar) | ⭐ 840 | `TypeScript` | oar (Open Agent Runtime): programming interface for all agent harnesses |
 | [**SafeRL-Lab/cheetahclaws**](https://github.com/SafeRL-Lab/cheetahclaws) | ⭐ 802 | `Python` | CheetahClaws: A Fast and Easy-to-Use Agent Harness Infrastructure for Long-Horizon, Multi-Model, and Tool-Using AI Sy... |
 | [**SAIL-Research-Lab/cheetahclaws**](https://github.com/SAIL-Research-Lab/cheetahclaws) | ⭐ 802 | `Python` | CheetahClaws: A Fast and Easy-to-Use Agent Harness Infrastructure for Long-Horizon, Multi-Model, and Tool-Using AI Sy... |
 | [**samuelfaj/distill**](https://github.com/samuelfaj/distill) | ⭐ 785 | `Rust` | Distill is a lightweight coding agent harness and TUI built to get more done with FAR FEWER tokens 🔥 |
-| [**woaiys3/deepseek-harness-android-app**](https://github.com/woaiys3/deepseek-harness-android-app) | ⭐ 744 | `Java` | DeepSeek Harness 手机版：可直接安装的 Android APK，AI 免 Root 操作手机（Shizuku/root 可选），文件编辑只需所有文件访问权限，前台保活 + AI 通知 |
-| [**fufankeji/deepseek-harness-studio**](https://github.com/fufankeji/deepseek-harness-studio) | ⭐ 738 | `TypeScript` | DeepSeek Harness 零代码桌面端｜一键启动，支持 Windows 与 macOS；内置插件发现、热点插件推送、一键安装与管理、AI 智能推荐和视觉增强。 |
-| [**coolclaws/deerflow-book**](https://github.com/coolclaws/deerflow-book) | ⭐ 736 | `TypeScript` | DeerFlow 源码解析 - ByteDance 开源 Super Agent Harness 深度解析 |
+| [**woaiys3/deepseek-harness-android-app**](https://github.com/woaiys3/deepseek-harness-android-app) | ⭐ 749 | `Java` | DeepSeek Harness 手机版：可直接安装的 Android APK，AI 免 Root 操作手机（Shizuku/root 可选），文件编辑只需所有文件访问权限，前台保活 + AI 通知 |
+| [**fufankeji/deepseek-harness-studio**](https://github.com/fufankeji/deepseek-harness-studio) | ⭐ 740 | `TypeScript` | DeepSeek Harness 零代码桌面端｜一键启动，支持 Windows 与 macOS；内置插件发现、热点插件推送、一键安装与管理、AI 智能推荐和视觉增强。 |
+| [**coolclaws/deerflow-book**](https://github.com/coolclaws/deerflow-book) | ⭐ 735 | `TypeScript` | DeerFlow 源码解析 - ByteDance 开源 Super Agent Harness 深度解析 |
 | [**Th0rgal/orb**](https://github.com/Th0rgal/orb) | ⭐ 735 | `Rust` | All your AI providers, machines, and agent harnesses in one place. Formerly sandboxed.sh (now the backend to the Orb ... |
 | [**runesleo/quietharness**](https://github.com/runesleo/quietharness) | ⭐ 716 | `Python` | QuietHarness：AI 一人公司（OPC）的开源工作系统与 Agent Harness，包含可复用工具、工作流和实操案例。 |
-| [**agenvoy/Agenvoy**](https://github.com/agenvoy/Agenvoy) | ⭐ 688 | `Go` | Self-hosted AI agent harness in a single Go binary — writes, sandbox-tests and repairs its own tools, and lets Claude... |
-| [**pardnchiu/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ⭐ 688 | `Go` | A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama |
-| [**truffle-ai/dexto**](https://github.com/truffle-ai/dexto) | ⭐ 663 | `TypeScript` | A coding agent and general agent harness for building and orchestrating agentic applications. |
+| [**agenvoy/Agenvoy**](https://github.com/agenvoy/Agenvoy) | ⭐ 691 | `Go` | Self-hosted AI agent harness in a single Go binary — writes, sandbox-tests and repairs its own tools, and lets Claude... |
+| [**pardnchiu/Agenvoy**](https://github.com/pardnchiu/Agenvoy) | ⭐ 691 | `Go` | A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama |
+| [**truffle-ai/dexto**](https://github.com/truffle-ai/dexto) | ⭐ 662 | `TypeScript` | A coding agent and general agent harness for building and orchestrating agentic applications. |
 | [**showlab/Show-Harness**](https://github.com/showlab/Show-Harness) | ⭐ 662 | `Python` | Just a VLM Agent Can Play Robots |
-| [**S1N6H/pentest-harness**](https://github.com/S1N6H/pentest-harness) | ⭐ 648 | `TypeScript` | Pentest Harness — Heaven for Hackers. A self-hosted AI agent harness for authorized pentests, bug bounty, security la... |
+| [**S1N6H/pentest-harness**](https://github.com/S1N6H/pentest-harness) | ⭐ 652 | `TypeScript` | Pentest Harness — Heaven for Hackers. A self-hosted AI agent harness for authorized pentests, bug bounty, security la... |
 | [**sandbaseai/sandbase-harness**](https://github.com/sandbaseai/sandbase-harness) | ⭐ 644 | `TypeScript` | Open-source CMA-compatible agent runtime. Run multi-agent systems locally with any model (Ollama/vLLM/Claude/GPT), MC... |
 | [**zadescoxp/calibrain-harness**](https://github.com/zadescoxp/calibrain-harness) | ⭐ 636 | `Python` | Calibrain Harness: a forward-testing harness for trading crypto perpetuals with fast classification models (Kairos to... |
 | [**emo-xiaoyu/harness-mix**](https://github.com/emo-xiaoyu/harness-mix) | ⭐ 633 | `TypeScript` |  |
 | [**velobase/velobase-harness**](https://github.com/velobase/velobase-harness) | ⭐ 627 | `TypeScript` | An open-source framework that takes your AI app from code to cash. |
 | [**Shudesu/line-harness-oss**](https://github.com/Shudesu/line-harness-oss) | ⭐ 624 | `TypeScript` | Open-source LINE Official Account CRM — free alternative to paid tools with automation and scoring. |
+| [**Open-RUA/uni-robot-agent**](https://github.com/Open-RUA/uni-robot-agent) | ⭐ 622 | `Python` | A Unified Robot-Use Agent Harness Across Environments |
 | [**disler/fusion-harness**](https://github.com/disler/fusion-harness) | ⭐ 615 | `TypeScript` |  |
-| [**Soodok/Deepseek-Harness-Local-Android**](https://github.com/Soodok/Deepseek-Harness-Local-Android) | ⭐ 612 | `Kotlin` | Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included \| 手机本地运行 DeepS... |
-| [**Open-RUA/uni-robot-agent**](https://github.com/Open-RUA/uni-robot-agent) | ⭐ 610 | `Python` | A Unified Robot-Use Agent Harness Across Environments |
-| [**sailry/sailry-harness**](https://github.com/sailry/sailry-harness) | ⭐ 571 | `Go` | AI agents, files and tools in one native workspace. |
-| [**TianyuCodings/JevHarness**](https://github.com/TianyuCodings/JevHarness) | ⭐ 562 | `Python` | LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution. |
+| [**Soodok/Deepseek-Harness-Local-Android**](https://github.com/Soodok/Deepseek-Harness-Local-Android) | ⭐ 615 | `Kotlin` | Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included \| 手机本地运行 DeepS... |
+| [**Water-Run/deepseek-harness-uncensored**](https://github.com/Water-Run/deepseek-harness-uncensored) | ⭐ 576 | `TypeScript` | 更自由的探索未至之境. |
+| [**sailry/sailry-harness**](https://github.com/sailry/sailry-harness) | ⭐ 572 | `Go` | AI agents, files and tools in one native workspace. |
+| [**TianyuCodings/JevHarness**](https://github.com/TianyuCodings/JevHarness) | ⭐ 563 | `Python` | LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution. |
 | [**neosigmaai/auto-harness**](https://github.com/neosigmaai/auto-harness) | ⭐ 561 | `Python` | Bring your own agent and build a self-improving agentic system. Automatically mine failures, optimize the agent harne... |
-| [**BinceQu/RoboHarness**](https://github.com/BinceQu/RoboHarness) | ⭐ 556 | `Python` | A robotic harness that gives LLM agents a visual-geometric control panel so that they can directly understand and inv... |
-| [**Water-Run/deepseek-harness-uncensored**](https://github.com/Water-Run/deepseek-harness-uncensored) | ⭐ 527 | `TypeScript` | 更自由的探索未至之境. |
-| [**Darwin-Agent/HarnessX**](https://github.com/Darwin-Agent/HarnessX) | ⭐ 518 | `Python` | HarnessX is a harness foundry: forge any number of agent harnesses from reusable processors and bundles, pair each wi... |
-| [**RealZST/HarnessKit**](https://github.com/RealZST/HarnessKit) | ⭐ 510 | `Rust` | More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI... |
+| [**BinceQu/RoboHarness**](https://github.com/BinceQu/RoboHarness) | ⭐ 560 | `Python` | A robotic harness that gives LLM agents a visual-geometric control panel so that they can directly understand and inv... |
+| [**Darwin-Agent/HarnessX**](https://github.com/Darwin-Agent/HarnessX) | ⭐ 519 | `Python` | HarnessX is a harness foundry: forge any number of agent harnesses from reusable processors and bundles, pair each wi... |
+| [**RealZST/HarnessKit**](https://github.com/RealZST/HarnessKit) | ⭐ 512 | `Rust` | More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI... |
 | [**browser-use/browser-harness-js**](https://github.com/browser-use/browser-harness-js) | ⭐ 501 | `TypeScript` | Self-healing browser harness that enables LLMs to complete any task |
 | [**appautomaton/latex-arxiv-SKILL**](https://github.com/appautomaton/latex-arxiv-SKILL) | ⭐ 501 | `TeX` | A highly customizable agentic harness for arXiv-ready ML/AI review papers (and beyond). It drives agentic AI like Cod... |
 | [**vibeinging/deepseek-harness-desktop-app**](https://github.com/vibeinging/deepseek-harness-desktop-app) | ⭐ 500 | `JavaScript` | DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, ... |
-| [**aristoteleo/PantheonOS**](https://github.com/aristoteleo/PantheonOS) | ⭐ 499 | `Python` | Evolvable, distributed agent framework & harness for data science — bioinformatics and spatial transcriptomics. |
-| [**chainreactors/cyber-harness**](https://github.com/chainreactors/cyber-harness) | ⭐ 470 | `Go` | AI-driven pi-like agent for cyber security — single binary for  pentest, red team, bug  bounty |
+| [**aristoteleo/PantheonOS**](https://github.com/aristoteleo/PantheonOS) | ⭐ 498 | `Python` | Evolvable, distributed agent framework & harness for data science — bioinformatics and spatial transcriptomics. |
+| [**chainreactors/cyber-harness**](https://github.com/chainreactors/cyber-harness) | ⭐ 474 | `Go` | AI-driven pi-like agent for cyber security — single binary for  pentest, red team, bug  bounty |
+| [**droidrun/mobile-harness**](https://github.com/droidrun/mobile-harness) | ⭐ 469 |  | Skills for controlling Android, iOS and cloud phones |
+| [**itsthecsguy/ratchet**](https://github.com/itsthecsguy/ratchet) | ⭐ 469 | `Rust` | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agen... |
 | [**RickyTong1/audit-harness**](https://github.com/RickyTong1/audit-harness) | ⭐ 467 | `Shell` | Three-layer audit enforcement framework for AI agents — hooks, skills, context recovery, and audit-driven daily reports |
-| [**droidrun/mobile-harness**](https://github.com/droidrun/mobile-harness) | ⭐ 467 |  | Skills for controlling Android, iOS and cloud phones |
-| [**ApodexAI/AgentHarness**](https://github.com/ApodexAI/AgentHarness) | ⭐ 465 | `Python` | Evaluation harness for Apodex-1.0 on public deep-research benchmarks. |
+| [**ApodexAI/AgentHarness**](https://github.com/ApodexAI/AgentHarness) | ⭐ 464 | `Python` | Evaluation harness for Apodex-1.0 on public deep-research benchmarks. |
 | [**HangYu8123/HarnessFlow**](https://github.com/HangYu8123/HarnessFlow) | ⭐ 455 | `Shell` | Harness coding workflow for codex, claude, github copilot |
 | [**jiangxinke/Harness-RL**](https://github.com/jiangxinke/Harness-RL) | ⭐ 454 | `Python` | Agentic RAG R1 Framework via Reinforcement Learning |
-| [**itsthecsguy/ratchet**](https://github.com/itsthecsguy/ratchet) | ⭐ 453 | `Rust` | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agen... |
 | [**LnYo-Cly/ai4j**](https://github.com/LnYo-Cly/ai4j) | ⭐ 444 | `HTML` | Java 8+ agentic SDK: unified LLM access (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...),unified AI service(image/vide... |
 | [**neiii/bridle**](https://github.com/neiii/bridle) | ⭐ 443 | `Rust` | TUI / CLI config manager for agentic harnesses (Amp, Claude Code, Opencode, Goose, Copilot CLI, Crush, Droid) |
-| [**NotASithLord/peerd**](https://github.com/NotASithLord/peerd) | ⭐ 436 | `JavaScript` | The first AI agent harness native to the browser. A Chrome/Firefox extension that runs the agent loop in your browser... |
-| [**Ancienttwo/repo-harness**](https://github.com/Ancienttwo/repo-harness) | ⭐ 435 | `TypeScript` | Your Auto Coding Co-pilot |
-| [**aimpact-inc/repo-harness**](https://github.com/aimpact-inc/repo-harness) | ⭐ 435 | `TypeScript` | File-backed workflow harness for reliable Claude Code and Codex sessions. |
-| [**Intelligent-Internet/zenith**](https://github.com/Intelligent-Internet/zenith) | ⭐ 423 | `Python` | An agent harness for long-running task from Intelligent Internet |
+| [**NotASithLord/peerd**](https://github.com/NotASithLord/peerd) | ⭐ 437 | `JavaScript` | The first AI agent harness native to the browser. A Chrome/Firefox extension that runs the agent loop in your browser... |
+| [**Ancienttwo/repo-harness**](https://github.com/Ancienttwo/repo-harness) | ⭐ 436 | `TypeScript` | Your Auto Coding Co-pilot |
+| [**aimpact-inc/repo-harness**](https://github.com/aimpact-inc/repo-harness) | ⭐ 436 | `TypeScript` | File-backed workflow harness for reliable Claude Code and Codex sessions. |
+| [**Intelligent-Internet/zenith**](https://github.com/Intelligent-Internet/zenith) | ⭐ 424 | `Python` | An agent harness for long-running task from Intelligent Internet |
 | [**betta-tech/ejemplo-harness-subagentes**](https://github.com/betta-tech/ejemplo-harness-subagentes) | ⭐ 418 | `Python` |  |
-| [**mezmo/aura**](https://github.com/mezmo/aura) | ⭐ 414 | `Rust` | AURA is an agentic harness that turns an LLM model into a reliable, autonomous service capable of executing real SRE ... |
-| [**Fzkuji/OpenProgram**](https://github.com/Fzkuji/OpenProgram) | ⭐ 412 | `Python` | Self-programming agent harness. Build any program with LLMs—from workflows and mini apps to full applications. |
-| [**frontier-harness-eval/eval**](https://github.com/frontier-harness-eval/eval) | ⭐ 408 | `JavaScript` | Public results and task definitions for FrontierHarness Eval |
-| [**DotHarness/dotcraft**](https://github.com/DotHarness/dotcraft) | ⭐ 406 | `C#` | The extensible agent harness for .NET. |
+| [**Fzkuji/OpenProgram**](https://github.com/Fzkuji/OpenProgram) | ⭐ 418 | `Python` | Self-programming agent harness. Build any program with LLMs—from workflows and mini apps to full applications. |
+| [**mezmo/aura**](https://github.com/mezmo/aura) | ⭐ 415 | `Rust` | AURA is an agentic harness that turns an LLM model into a reliable, autonomous service capable of executing real SRE ... |
+| [**frontier-harness-eval/eval**](https://github.com/frontier-harness-eval/eval) | ⭐ 412 | `JavaScript` | Public results and task definitions for FrontierHarness Eval |
+| [**DotHarness/dotcraft**](https://github.com/DotHarness/dotcraft) | ⭐ 407 | `C#` | The extensible agent harness for .NET. |
 | [**sorsama/deepseek-harness-mobile**](https://github.com/sorsama/deepseek-harness-mobile) | ⭐ 391 | `Kotlin` | Android companion for DeepSeek Harness \| chat, goals, approvals & notifications from your phone, over your LAN. Kotl... |
 | [**patriceckhart/zot**](https://github.com/patriceckhart/zot) | ⭐ 374 | `Go` | Yet another coding agent harness, lightweight and written in go. |
-| [**yuanwang589-dev/deepseek-harness-quant**](https://github.com/yuanwang589-dev/deepseek-harness-quant) | ⭐ 368 | `Python` | Deepseek HARNESS Quant — A股低频量化决策系统（Pitch决策链 + 因子引擎 + 五池远期验证 + HARNESS 嵌入） |
+| [**yuanwang589-dev/deepseek-harness-quant**](https://github.com/yuanwang589-dev/deepseek-harness-quant) | ⭐ 369 | `Python` | Deepseek HARNESS Quant — A股低频量化决策系统（Pitch决策链 + 因子引擎 + 五池远期验证 + HARNESS 嵌入） |
 | [**awizemann/harness**](https://github.com/awizemann/harness) | ⭐ 366 | `Swift` | AI-driven user testing for iOS Simulator, macOS apps, and web apps. Write a goal in plain language; an LLM agent driv... |
 | [**iflytek/astron-harness-tutorial**](https://github.com/iflytek/astron-harness-tutorial) | ⭐ 365 | `JavaScript` | Astron Harness Tutorial: practical guides to AstronClaw, Loomy and AStudio, with bilingual documentation and upstream... |
-| [**whitelonng/mancode**](https://github.com/whitelonng/mancode) | ⭐ 361 | `TypeScript` | AI coding agent harness. Five modes: practice to playoffs. Stop your AI from over-engineering. Code like a man. Elbow... |
-| [**justxor/Harness_ru**](https://github.com/justxor/Harness_ru) | ⭐ 360 | `Shell` | Полный курс по Harness 2026 на русском языке. Все что нужно знать в одщном. метсе  |
-| [**vercel-labs/durable-harness**](https://github.com/vercel-labs/durable-harness) | ⭐ 355 | `TypeScript` | Durable coding-agent harnesses (Claude Code, Codex, OpenCode, Pi, fx) on a Workflow SDK World |
+| [**whitelonng/mancode**](https://github.com/whitelonng/mancode) | ⭐ 362 | `TypeScript` | AI coding agent harness. Five modes: practice to playoffs. Stop your AI from over-engineering. Code like a man. Elbow... |
+| [**justxor/Harness_ru**](https://github.com/justxor/Harness_ru) | ⭐ 361 | `Shell` | Полный курс по Harness 2026 на русском языке. Все что нужно знать в одщном. метсе  |
+| [**vercel-labs/durable-harness**](https://github.com/vercel-labs/durable-harness) | ⭐ 357 | `TypeScript` | Durable coding-agent harnesses (Claude Code, Codex, OpenCode, Pi, fx) on a Workflow SDK World |
 | [**sethkarten/continual-harness**](https://github.com/sethkarten/continual-harness) | ⭐ 351 | `Python` | Official repository of the paper: Continual Harness: Online Adaptation for Self-Improving Foundation Agents and PokeA... |
 | [**jha0313/harness_framework**](https://github.com/jha0313/harness_framework) | ⭐ 348 | `Python` |  |
 | [**ht426/deepseek-harness-tutorial**](https://github.com/ht426/deepseek-harness-tutorial) | ⭐ 345 |  | deepseek harness中文详细学习教程 |
-| [**revfactory/webtoon-harness**](https://github.com/revfactory/webtoon-harness) | ⭐ 342 | `HTML` | 트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스 |
+| [**revfactory/webtoon-harness**](https://github.com/revfactory/webtoon-harness) | ⭐ 343 | `HTML` | 트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스 |
 | [**callstackincubator/react-native-harness**](https://github.com/callstackincubator/react-native-harness) | ⭐ 341 | `TypeScript` | Harness brings Jest-style tests to real native environments for testing TurboModules in React Native. |
 | [**Ruhan-Wang/Harness_Handbook**](https://github.com/Ruhan-Wang/Harness_Handbook) | ⭐ 340 | `Python` |  |
-| [**dnouri/pilish**](https://github.com/dnouri/pilish) | ⭐ 334 | `Emacs Lisp` | The ergonomic agent harness for Emacs. |
-| [**iffiX/neutrino**](https://github.com/iffiX/neutrino) | ⭐ 331 | `Python` | Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat b... |
-| [**mini-yifan/deepseek-harness-orb**](https://github.com/mini-yifan/deepseek-harness-orb) | ⭐ 328 | `TypeScript` | A floating-orb remake of DeepSeek Harness: a clickable desktop orb that summons DeepSeek for chat or task execution a... |
+| [**dnouri/pilish**](https://github.com/dnouri/pilish) | ⭐ 333 | `Emacs Lisp` | The ergonomic agent harness for Emacs. |
+| [**iffiX/neutrino**](https://github.com/iffiX/neutrino) | ⭐ 332 | `Python` | Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat b... |
+| [**mini-yifan/deepseek-harness-orb**](https://github.com/mini-yifan/deepseek-harness-orb) | ⭐ 329 | `TypeScript` | A floating-orb remake of DeepSeek Harness: a clickable desktop orb that summons DeepSeek for chat or task execution a... |
 | [**kayba-ai/autoharness**](https://github.com/kayba-ai/autoharness) | ⭐ 321 | `Python` | 🔁 Improve your agent harness autonomously overnight |
-| [**stacklok/mecatl**](https://github.com/stacklok/mecatl) | ⭐ 320 | `Go` | Open source agent harness, built from the ground up for cloud-native production workloads on infrastructure you contr... |
+| [**stacklok/mecatl**](https://github.com/stacklok/mecatl) | ⭐ 321 | `Go` | Open source agent harness, built from the ground up for cloud-native production workloads on infrastructure you contr... |
 | [**ai-hpc/ai-hardware-engineer-roadmap**](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) | ⭐ 319 | `HTML` | Master AI inference, AI agent harness systems, and hardware engineering — then design a custom AI inference chip. Tha... |
-| [**jin-bo/agentao**](https://github.com/jin-bo/agentao) | ⭐ 316 | `Python` | An Eastern-philosophy-inspired CLI agent harness for personal research and data analysis assistance. |
-| [**tech-leads-club/harness-toolkit**](https://github.com/tech-leads-club/harness-toolkit) | ⭐ 316 | `TypeScript` | Steers Cursor and Claude Code agents with gates → follow-up → handoff → policy. |
-| [**QwenLM/Qwen-Live-Harness**](https://github.com/QwenLM/Qwen-Live-Harness) | ⭐ 316 | `TypeScript` | An open-source agent harness powered by the Qwen Omni Realtime API—see, hear, and act, with built-in memory. |
-| [**robzilla1738/harness-terminal**](https://github.com/robzilla1738/harness-terminal) | ⭐ 309 | `Swift` | The native macOS terminal that keeps your sessions running and tells you when a coding agent needs you. GPU-rendered,... |
+| [**jin-bo/agentao**](https://github.com/jin-bo/agentao) | ⭐ 317 | `Python` | An Eastern-philosophy-inspired CLI agent harness for personal research and data analysis assistance. |
+| [**tech-leads-club/harness-toolkit**](https://github.com/tech-leads-club/harness-toolkit) | ⭐ 317 | `TypeScript` | Steers Cursor and Claude Code agents with gates → follow-up → handoff → policy. |
+| [**QwenLM/Qwen-Live-Harness**](https://github.com/QwenLM/Qwen-Live-Harness) | ⭐ 317 | `TypeScript` | An open-source agent harness powered by the Qwen Omni Realtime API—see, hear, and act, with built-in memory. |
+| [**robzilla1738/harness-terminal**](https://github.com/robzilla1738/harness-terminal) | ⭐ 310 | `Swift` | The native macOS terminal that keeps your sessions running and tells you when a coding agent needs you. GPU-rendered,... |
 | [**betta-tech/harness-sdd**](https://github.com/betta-tech/harness-sdd) | ⭐ 309 | `Python` |  |
 | [**overment/limen**](https://github.com/overment/limen) | ⭐ 305 | `TypeScript` | A minimal one-human-many-agents harness built from files, git, and one CLI. |
-| [**actionml/harness**](https://github.com/actionml/harness) | ⭐ 298 | `Scala` | Harness is a Machine Learning/AI Server with plugins for many algorithms including the Universal Recommender. |
+| [**actionml/harness**](https://github.com/actionml/harness) | ⭐ 299 | `Scala` | Harness is a Machine Learning/AI Server with plugins for many algorithms including the Universal Recommender. |
 | [**Undertone0809/rudder**](https://github.com/Undertone0809/rudder) | ⭐ 296 | `TypeScript` | Open-source local Agent harness for self-improving agent teams: run agents, review work, and turn feedback into reusa... |
 | [**CosmosMind-ai/RSI-Harness**](https://github.com/CosmosMind-ai/RSI-Harness) | ⭐ 296 | `TypeScript` | RSIH — versionable, shareable agent harness: Pi coding agent + Genome config layer |
-| [**chokwinlee/deepseek-harness-desktop**](https://github.com/chokwinlee/deepseek-harness-desktop) | ⭐ 287 | `Kotlin` | Compact DeepSeek Harness desktop host with a native SwiftUI iPhone Remote source preview. |
+| [**chokwinlee/deepseek-harness-desktop**](https://github.com/chokwinlee/deepseek-harness-desktop) | ⭐ 288 | `Kotlin` | Compact DeepSeek Harness desktop host with a native SwiftUI iPhone Remote source preview. |
 | [**tlehman/litprog-skill**](https://github.com/tlehman/litprog-skill) | ⭐ 284 | `TypeScript` | Literate programming skill for agent harnesses like Claude Code, OpenCode and Hermes Agent |
+| [**datawhalechina/self-harness**](https://github.com/datawhalechina/self-harness) | ⭐ 282 | `Python` | 本项目是关于Harness Engineering的开源教程，旨在帮助开发者理解和掌握在大模型时代，如何为复杂、长时间运行的 AI 智能体（Agent）构建健壮的底层运行架构。 |
 | [**op7418/pilot-harness**](https://github.com/op7418/pilot-harness) | ⭐ 282 | `TypeScript` | Pilot Harness — a CodePilot-inspired desktop client and plugin suite for DeepSeek Harness on macOS, Windows, and Linux. |
 | [**Gen-Verse/Recuris**](https://github.com/Gen-Verse/Recuris) | ⭐ 282 | `Python` | Recursive Experiential–Working Memory Evolution for Long-Horizon Agent Harnesses |
-| [**datawhalechina/self-harness**](https://github.com/datawhalechina/self-harness) | ⭐ 281 | `Python` | 本项目是关于Harness Engineering的开源教程，旨在帮助开发者理解和掌握在大模型时代，如何为复杂、长时间运行的 AI 智能体（Agent）构建健壮的底层运行架构。 |
 | [**philcockfield/ui-harness**](https://github.com/philcockfield/ui-harness) | ⭐ 268 | `JavaScript` | Create, isolate and test modular UI components in React. |
 | [**xwtro0tk1t-cloud/harness**](https://github.com/xwtro0tk1t-cloud/harness) | ⭐ 263 | `Python` | Harness is an AI Agent development guardrail Meta-Skill that establishes four layers of defense for any project in on... |
 | [**asen-goat-mine/boujoy-harness**](https://github.com/asen-goat-mine/boujoy-harness) | ⭐ 259 | `JavaScript` | A knowledge-linked local AI harness with macOS support and a Windows Beta launcher. |
-| [**YYHDBL/AgentCrew**](https://github.com/YYHDBL/AgentCrew) | ⭐ 254 | `Python` | Local-first Agent Harness for long-running worker agents, coding agents, and productivity workflows. |
+| [**YYHDBL/AgentCrew**](https://github.com/YYHDBL/AgentCrew) | ⭐ 255 | `Python` | Local-first Agent Harness for long-running worker agents, coding agents, and productivity workflows. |
 | [**ProgrammerAnthony/Expert-Coding-Harness**](https://github.com/ProgrammerAnthony/Expert-Coding-Harness) | ⭐ 252 | `JavaScript` | 生产级 AI Agent 技能集，辅助AI Harness应用于企业开发，覆盖代码审查、代码安全审计、TDD、需求工程、实施计划与子代理编排、架构设计、调试、前端开发与技能创建全流程。 |
 | [**GetSmallAI/SmallHarness**](https://github.com/GetSmallAI/SmallHarness) | ⭐ 247 | `Rust` | A harness for small llms |
 | [**morganlinton/Albatross**](https://github.com/morganlinton/Albatross) | ⭐ 247 | `Rust` | Terminal-based agent harness for running small LLMs on your Mac |
 | [**paper-instruments/feather-train**](https://github.com/paper-instruments/feather-train) | ⭐ 238 | `Python` | Feather agent harness, training integrations, and evaluation tools for knowledge work |
-| [**Yanyutin753/LambChat**](https://github.com/Yanyutin753/LambChat) | ⭐ 229 | `TypeScript` | LambChat — A multi-tenant AI Agent Harness Platform. Skills + MCP dual-engine powered, built for scale and isolation.... |
+| [**Yanyutin753/LambChat**](https://github.com/Yanyutin753/LambChat) | ⭐ 230 | `TypeScript` | LambChat — A multi-tenant AI Agent Harness Platform. Skills + MCP dual-engine powered, built for scale and isolation.... |
 | [**Tianshi-Xu/Life-Harness**](https://github.com/Tianshi-Xu/Life-Harness) | ⭐ 229 | `Python` | Offical implementation of "Life-Harness" |
 | [**anothervibecoder-s/claudecode-harness**](https://github.com/anothervibecoder-s/claudecode-harness) | ⭐ 226 |  | Production-grade orchestration harness for Claude Code — Context discipline, subagents, and multi-model consensus. |
 | [**sinameraji/kimiflare**](https://github.com/sinameraji/kimiflare) | ⭐ 222 | `TypeScript` | Terminal based coding agent & harness running on your own Cloudflare account. No middleman. |
 | [**sinameraji/autopilot**](https://github.com/sinameraji/autopilot) | ⭐ 222 | `TypeScript` | Moonshot kimi k3 terminal based coding agent & harness running on your own Cloudflare account.  |
 | [**ZhuLinsen/MiniAgent**](https://github.com/ZhuLinsen/MiniAgent) | ⭐ 220 | `Python` | A tiny, plugin-first Python Agent Harness. Multi-LLM, MCP, Skills, and resumable sessions. |
 | [**Miguok/fable-harness**](https://github.com/Miguok/fable-harness) | ⭐ 206 | `Python` | Make Claude Code work like a disciplined engineer: OODA, multi-party adversarial review, tiered model routing, fail-t... |
-| [**Bino5150/lumina**](https://github.com/Bino5150/lumina) | ⭐ 203 | `Python` | A full featured, powerful, and efficient AI Agentic Harness/Desktop Agent app designed from the ground up with local ... |
+| [**Bino5150/lumina**](https://github.com/Bino5150/lumina) | ⭐ 205 | `Python` | A full featured, powerful, and efficient AI Agentic Harness/Desktop Agent app designed from the ground up with local ... |
 | [**HangYu8123/harness_coding_instructions**](https://github.com/HangYu8123/harness_coding_instructions) | ⭐ 201 | `Shell` |  |
-| [**CWNU-Open-Source-Community/Traverse-Board**](https://github.com/CWNU-Open-Source-Community/Traverse-Board) | ⭐ 197 | `Go` | (未完成）这是一个让执行可以恢复、让结果可以追溯的 Agent Harness。在深海之上，网页不可信，模型输出不可信，工具输出不可信，过去的记忆即便真实，也未必适用于现在。不要相信“它说自己做过什么”，去回顾它留下的航迹。 |
+| [**CWNU-Open-Source-Community/Traverse-Board**](https://github.com/CWNU-Open-Source-Community/Traverse-Board) | ⭐ 198 | `Go` | (未完成）这是一个让执行可以恢复、让结果可以追溯的 Agent Harness。在深海之上，网页不可信，模型输出不可信，工具输出不可信，过去的记忆即便真实，也未必适用于现在。不要相信“它说自己做过什么”，去回顾它留下的航迹。 |
 | [**zhe-qi/clhoria-template**](https://github.com/zhe-qi/clhoria-template) | ⭐ 194 | `TypeScript` | Production-ready Hono backend template that doubles as an AI agent harness — providing feedforward guides, feedback s... |
 | [**viemccoy/excalibur**](https://github.com/viemccoy/excalibur) | ⭐ 189 |  | Excalibur is a highly opinionated agent harness for the aspiring summoner. |
+| [**sungeer/hostess**](https://github.com/sungeer/hostess) | ⭐ 181 | `Python` | Mini Pi Agent Harness. |
 | [**yang1ming/android-harness**](https://github.com/yang1ming/android-harness) | ⭐ 179 | `Python` | A lightweight, ADB-first Android harness for agents, exposing stable primitives for authorized device automation, scr... |
-| [**sungeer/hostess**](https://github.com/sungeer/hostess) | ⭐ 179 | `Python` | Mini Pi Agent Harness. |
 | [**c4pt0r/pie**](https://github.com/c4pt0r/pie) | ⭐ 175 | `Rust` | Rust port of the pi agent harness — coding agent + LLM runtime stack |
 | [**aohp-os/aohp**](https://github.com/aohp-os/aohp) | ⭐ 164 | `Python` | An OS-level agent harness for personalized, efficient and secure interaction |
 | [**OpenTracy/OpenTracy**](https://github.com/OpenTracy/OpenTracy) | ⭐ 159 | `Python` | Self-improving AI agent harness — propose, eval, approve, ship. AHE autonomous loop + MCP + BYOK + eval suite. |
-| [**OpenGradient/ghost**](https://github.com/OpenGradient/ghost) | ⭐ 152 | `Python` | An incognito, unrestricted general-purpose agentic harness. |
-| [**minghinmatthewlam/openbench**](https://github.com/minghinmatthewlam/openbench) | ⭐ 141 | `G-code` | Same model, different wrapper: a from-scratch benchmark comparing coding-agent harnesses (codex, pi, opencode, cursor... |
+| [**OpenGradient/ghost**](https://github.com/OpenGradient/ghost) | ⭐ 153 | `Python` | An incognito, unrestricted general-purpose agentic harness. |
+| [**minghinmatthewlam/openbench**](https://github.com/minghinmatthewlam/openbench) | ⭐ 142 | `G-code` | Same model, different wrapper: a from-scratch benchmark comparing coding-agent harnesses (codex, pi, opencode, cursor... |
 | [**coleam00/your-claude-engineer**](https://github.com/coleam00/your-claude-engineer) | ⭐ 140 | `Python` | Demonstration of an agent harness with access to tools like Slack, GitHub, and Linear so it can act as your own compl... |
 | [**cybernetix-lab/moss-harness**](https://github.com/cybernetix-lab/moss-harness) | ⭐ 137 | `Shell` | A production-grade AI Agent Harness engineering template providing a reliable, observable, and recoverable Agent runt... |
-| [**coleam00/adversarial-dev**](https://github.com/coleam00/adversarial-dev) | ⭐ 134 | `TypeScript` | GAN-inspired three-agent harness that pits a generator against an adversarial evaluator to build applications with qu... |
-| [**mzpatrick0529-mzyh/claw-code**](https://github.com/mzpatrick0529-mzyh/claw-code) | ⭐ 133 | `Python` | Rewriting Project Claw Code — Python rewrite of Claude Code agent harness. Forked from instructkr/claw-code. |
+| [**coleam00/adversarial-dev**](https://github.com/coleam00/adversarial-dev) | ⭐ 135 | `TypeScript` | GAN-inspired three-agent harness that pits a generator against an adversarial evaluator to build applications with qu... |
+| [**mzpatrick0529-mzyh/claw-code**](https://github.com/mzpatrick0529-mzyh/claw-code) | ⭐ 134 | `Python` | Rewriting Project Claw Code — Python rewrite of Claude Code agent harness. Forked from instructkr/claw-code. |
 | [**wjn1996/HeavySkill**](https://github.com/wjn1996/HeavySkill) | ⭐ 130 | `Python` | HeavySkill: Heavy Thinking as the Inner Skill in Agentic Harness |
-| [**paxlabs-inc/machine-genome**](https://github.com/paxlabs-inc/machine-genome) | ⭐ 127 | `Go` | Machine Genome is an open identity and provenance protocol for models, agents, harnesses, datasets, and the artifacts... |
-| [**Sidiora-Labs/machine-genome**](https://github.com/Sidiora-Labs/machine-genome) | ⭐ 127 | `Go` | Machine Genome is an open identity and provenance protocol for models, agents, harnesses, datasets, and the artifacts... |
+| [**paxlabs-inc/machine-genome**](https://github.com/paxlabs-inc/machine-genome) | ⭐ 128 | `Go` | Machine Genome is an open identity and provenance protocol for models, agents, harnesses, datasets, and the artifacts... |
+| [**Sidiora-Labs/machine-genome**](https://github.com/Sidiora-Labs/machine-genome) | ⭐ 128 | `Go` | Machine Genome is an open identity and provenance protocol for models, agents, harnesses, datasets, and the artifacts... |
 | [**OnlyTerp/prompt-cache-skills**](https://github.com/OnlyTerp/prompt-cache-skills) | ⭐ 118 | `Python` | Drop-in prompt-caching fixes for the LLM agent harness you use. Point your AI coding agent at this repo and it ships ... |
 | [**av/mi**](https://github.com/av/mi) | ⭐ 107 | `JavaScript` | self-extending sandboxed agentic harness. a loop, two tools and an llm |
 | [**YPares/rigup.nix**](https://github.com/YPares/rigup.nix) | ⭐ 100 | `Nix` | AI agents and Nix: parametrable skills/instructions and tools, packaged together in a reproducible and modular fashion. |
@@ -1014,25 +1017,25 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 ## 📊 Stats
 
-- **Total repositories**: 883
+- **Total repositories**: 886
 - **Categories**: 9
-- **Top languages**: Python(316), TypeScript(203), JavaScript(83), Rust(49), Go(47), Shell(36), HTML(24), Java(12)
-- **Last updated**: 2026-12-06
+- **Top languages**: Python(318), TypeScript(204), JavaScript(83), Rust(49), Go(47), Shell(36), HTML(24), Java(12)
+- **Last updated**: 2026-12-07
 
 ### 🏆 Top 10 by Stars
 
 | Rank | Repository | Stars | Description |
 |------|-----------|-------|-------------|
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 317,352 | The agent harness performance optimization system. Skills, instincts, memory,... |
-| 2 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | ⭐ 317,350 | The agent harness performance optimization system. Skills, instincts, memory,... |
-| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 291,427 | DeepSeek Harness: Everything is a Plugin. |
-| 4 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | ⭐ 111,232 | 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternat... |
-| 5 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | ⭐ 95,218 | Leading open-source RAG engine fusing cutting-edge RAG with Agent capabilitie... |
-| 6 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | ⭐ 86,465 | The ultimate space for work and life — taking agent harness to the next level... |
-| 7 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ⭐ 86,177 | Open-source long-horizon SuperAgent harness that researches, codes, and creat... |
-| 8 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | ⭐ 82,922 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordin... |
-| 9 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81,353 | Bash is all you need — A nano claude code-like agent harness, built from 0 to 1. |
-| 10 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71,335 | omo; the best agent harness — previously oh-my-opencode. TUI for AI coding ag... |
+| 1 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | ⭐ 317,975 | The agent harness performance optimization system. Skills, instincts, memory,... |
+| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 317,974 | The agent harness performance optimization system. Skills, instincts, memory,... |
+| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 291,820 | DeepSeek Harness: Everything is a Plugin. |
+| 4 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | ⭐ 111,387 | 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternat... |
+| 5 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | ⭐ 95,270 | Leading open-source RAG engine fusing cutting-edge RAG with Agent capabilitie... |
+| 6 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | ⭐ 86,492 | The ultimate space for work and life — taking agent harness to the next level... |
+| 7 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ⭐ 86,214 | Open-source long-horizon SuperAgent harness that researches, codes, and creat... |
+| 8 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | ⭐ 83,057 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordin... |
+| 9 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81,391 | Bash is all you need — A nano claude code-like agent harness, built from 0 to 1. |
+| 10 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71,354 | omo; the best agent harness — previously oh-my-opencode. TUI for AI coding ag... |
 
 ---
 
