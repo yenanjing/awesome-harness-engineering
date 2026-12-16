@@ -11,6 +11,17 @@
     "category": "🤖 Agent Harness Frameworks"
   },
   {
+  "name": "incordai/Watchman",
+  "url": "https://github.com/incordai/Watchman",
+  "description": "Local-first AI agent harness with multi-model orchestration, persistent project memory, intelligent execution guards, automated auditing, context optimization and headless SDKs.",
+  "stars": 17,
+  "forks": 8,
+  "language": "Rust",
+  "topics": "agent-harness,agent-memory,agent-orchestration,ai-agents,ai-coding,claude-code,codex,coding-agent,developer-tools,local-first,multi-agent,rust,tauri",
+  "updated": "2026-12-15T00:00:00Z",
+  "category": "🤖 Agent Harness Frameworks"
+}
+  {
     "name": "lobehub/lobehub",
     "url": "https://github.com/lobehub/lobehub",
     "description": "The ultimate space for work and life — taking agent harness to the next level with multi-agent collaboration and effortless agent team design.",
