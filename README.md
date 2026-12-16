@@ -389,6 +389,7 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**vitaliikapliuk/modelharness**](https://github.com/vitaliikapliuk/modelharness) | ⭐ 27 | `Python` | Make every model cheaper or better. Zero-config behavioral harness for Claude Code, with a reproducible 408-run bench... |
 | [**havingautism/Codemini-CLI**](https://github.com/havingautism/Codemini-CLI) | ⭐ 25 | `JavaScript` | Terminal-first AI workspace with coding agents, workflows and built-in web UI. |
 
+| [**flatlogic/cadground**](https://github.com/flatlogic/cadground) | ⭐ 136 | `TypeScript` | 3D agent harness with a virtual drone, scan measurements and editable CAD checked against captured geometry. |
 ---
 
 ## 🚀 CI/CD & DevOps Platforms
