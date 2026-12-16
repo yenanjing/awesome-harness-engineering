@@ -1040,9 +1040,9 @@ This list curates the best open-source projects in the harness engineering ecosy
 
 ## 📊 Stats
 
-- **Total repositories**: 908
+- **Total repositories**: 909
 - **Categories**: 9
-- **Top languages**: Python(328), TypeScript(210), JavaScript(85), Rust(52), Go(48), Shell(36), HTML(24), Java(12)
+- **Top languages**: Python(328), TypeScript(211), JavaScript(85), Rust(52), Go(48), Shell(36), HTML(24), Java(12)
 - **Last updated**: 2026-12-16
 
 ### 🏆 Top 10 by Stars
