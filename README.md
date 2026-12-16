@@ -1033,6 +1033,7 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**sfw/loom**](https://github.com/sfw/loom) | ⭐ 82 | `Python` | AI harness that decomposes work, drives execution through a verification harness, and keeps models on track with stru... |
 | [**fly-apps/bumblebee-model-harness**](https://github.com/fly-apps/bumblebee-model-harness) | ⭐ 54 | `Elixir` | Minimal Elixir application that hosts AI models on Fly.io GPUs for improved development experiences. |
 | [**microsoft/az-oai-chatgpt-streamlit-harness**](https://github.com/microsoft/az-oai-chatgpt-streamlit-harness) | ⭐ 52 | `Jupyter Notebook` | Fully Python-based Streamlit development harness for ChatGPT hosted in Azure OpenAI Service. |
+| [**LambdaTest/embody**](https://github.com/LambdaTest/embody) | ⭐ 5 | `JavaScript` | Docs, agent skills and setup CLI for TestMu Embody, a hosted MCP server that leases real phones, Macs and Linux desktop... |
 
 ---
 
