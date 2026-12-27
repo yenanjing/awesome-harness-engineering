@@ -399,6 +399,7 @@ This list curates the best open-source projects in the harness engineering ecosy
 | [**simple-agent-lab/simple-long-horizon-agent**](https://github.com/simple-agent-lab/simple-long-horizon-agent) | ⭐ 37 | `Python` | Simple Long Horizon Agent - A simple yet effective AI agent for learning, experimentation, and long horizon work. |
 | [**vitaliikapliuk/modelharness**](https://github.com/vitaliikapliuk/modelharness) | ⭐ 27 | `Python` | Make every model cheaper or better. Zero-config behavioral harness for Claude Code, with a reproducible 408-run bench... |
 | [**havingautism/Codemini-CLI**](https://github.com/havingautism/Codemini-CLI) | ⭐ 24 | `JavaScript` | Terminal-first AI workspace with coding agents, workflows and built-in web UI. |
+| [**pnetcloud/plex-ai**](https://github.com/pnetcloud/plex-ai) | ⭐ 187 | `Python` | Configures coding-agent teams with per-role model profiles and validates task handoffs across Codex, Claude Code, and Antigravity. |
 
 ---
 
