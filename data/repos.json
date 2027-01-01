@@ -10043,6 +10043,17 @@
     "category": "🔧 Miscellaneous Harness Projects"
   },
   {
+    "name": "LambdaTest/embody",
+    "url": "https://github.com/LambdaTest/embody",
+    "description": "TestMu Embody: give your AI agent its own machine. Real iPhones and Android phones, Android emulators, Macs with the iOS Simulator, Linux desktops and cloud browsers (Chrome over CDP), through one hosted MCP server. Docs, agent skills and the issue tracker.",
+    "stars": 5,
+    "forks": 1,
+    "language": "JavaScript",
+    "topics": "agent-skills,ai-agents,android,android-emulator,browser-automation,claude-code,codex,cursor,ios,ios-simulator,lambdatest,linux,mcp,mcp-server,mobile-testing,model-context-protocol,real-devices,remote-browser,testmu-ai,testmu-embody",
+    "updated": "2026-12-16T09:49:13Z",
+    "category": "🔧 Miscellaneous Harness Projects"
+  },
+  {
     "name": "folke/zaly",
     "url": "https://github.com/folke/zaly",
     "description": "Code your coding agent",
